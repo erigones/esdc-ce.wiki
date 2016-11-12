@@ -24,6 +24,8 @@ All development is done on [Github](https://github.com/erigones/esdc-ce), create
 
 ## Development environment
 
+### Quick start
+
 The esdc-ce project requires following application to be up and running, ideally on a CentOS 7 machine:
 
 - [[PostgreSQL/PgBouncer|esdc-postgresql]]
@@ -38,3 +40,5 @@ With all the required applications running you should be able to deploy the proj
 And run a development web server:
 
     bin/ctl.sh runserver
+
+Of course, this kind of setup does not allow you to work with virtual machines or other objects on a compute node. For this, you will also require a running ErigonOS compute node.
