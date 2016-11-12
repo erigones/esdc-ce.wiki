@@ -10,7 +10,7 @@ You can help out by spreading the word about Danube Cloud, or join our community
 
 ### Update documentation
 
-[The official user guide](https://github.com/erigones/esdc-docs) is used to guide users the right way. If you don't know how to do something, we probably missed it in the user guide. Documentation is a never ending process so we welcome any improvement suggestions, feel free to create issues in [the esdc-docs bug tracker](https://github.com/erigones/esdc-docs/issues).
+The [official user guide](https://github.com/erigones/esdc-docs) is used to guide users the right way. If you don't know how to do something, we probably missed it in the user guide. Documentation is a never ending process so we welcome any improvement suggestions, feel free to create issues in the [esdc-docs bug tracker](https://github.com/erigones/esdc-docs/issues).
 
 ### Suggest an improvement, or report a bug
 
@@ -34,3 +34,7 @@ With all the required applications running you should be able to deploy the proj
 
     bin/ctl.sh init_envs
     bin/ctl.sh deploy
+
+And run a development web server:
+
+    bin/ctl.sh runserver
