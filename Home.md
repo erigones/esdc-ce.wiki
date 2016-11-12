@@ -1,6 +1,6 @@
 # Danube Cloud Community Edition
 
-- [[Project Overview|overview]]
+- [[Project Overview]]
 
 - [[Download]]
 
