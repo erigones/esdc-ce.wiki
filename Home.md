@@ -4,6 +4,6 @@
 
 - [[Download]]
 
-- [[Development]]
+- [[Development and Contribution Guide|Development]]
 
 
