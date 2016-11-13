@@ -14,11 +14,11 @@ esdc-ce uses Django settings to modify its behavior or to define constants. In y
 
 * **THIRD_PARTY_APPS_ENABLED** - global setting that can disable all third party apps at once. Constant is set to `True` by default.
 
-* **THIRD_PARTY_APPS** - global setting that defines third party apps to be loaded in the system. Generated automatically, from `core/external/apps`.
+* **THIRD_PARTY_APPS** - global setting that defines third party apps to be loaded in the system. Generated automatically from `core/external/apps`.
 
 ## App settings
 
-In your app, create a file `settings.py`, where you can specify settings that are used in your code to manipulate app functionality and define app constants. In order to be loaded by esdc-ce settings, file `settings.py` has to be copied (or symlinked) to `core/external/apps` directory and **named after your app**. **Even if your app does not have any settings, an empty file with your app's name has to be created in `core/external/apps`.**
+In your app, create a file called `settings.py`, where you can specify settings that are used in your code to manipulate app functionality and define app constants. In order to be loaded by esdc-ce settings, file `settings.py` has to be copied (or symlinked) to `core/external/apps` directory and **named after your app**. **Even if your app does not have any settings, an empty file with your app's name has to be created in `core/external/apps`.**
 
 Sample settings.py file:
 
