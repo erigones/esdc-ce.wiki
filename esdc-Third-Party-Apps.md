@@ -2,7 +2,7 @@
 
 Your can create a esdc third party app the same way as Django apps are created. In this article we will go through differences and changes that you need to do in order to load your app automatically by esdc-ce.
 
-* [esdc-ce settings](#esdc-ce settings)
+* [esdc-ce settings](#esdc-ce-settings)
 * [App settings](#app-settings)
 * [App modules and settings in esdc-ce API/GUI](#modules-and-settings-in-esdc-ce-apigui)
 * [App signals](#signals)
