@@ -4,7 +4,7 @@ Your can create a esdc third party app the same way as Django apps are created. 
 
 ## esdc-ce settings
 
-esdc-ce uses Django settings to modify its behavior or to define constants. In your app you can create the same settings and merge them into esdc-ce settings automatically. Here is brief description of settings related to third party applications:
+esdc-ce uses Django settings to modify its behavior or to define constants. In your app you can create the same settings and merge them into esdc-ce settings automatically. Here is a brief description of settings related to third party applications:
 
 * **THIRD_PARTY_APPS_ENABLED** - global setting that can disable all third party apps at once. Constant is set to `True` by default.
 
