@@ -12,7 +12,7 @@ The [official user guide](https://github.com/erigones/esdc-docs) is used to guid
 
 ## Suggest an improvement, or report a bug
 
-All issues are handled in the [esdc-ce issue tracker](https://github.com/erigones/esdc-ce/issues), if you've found a bug please create an issue for it. For security related issues please send GPG encrypted email to bugs@erigones.com, by using our [public GPG key](Erigones-GPG).
+All issues are handled in the [esdc-ce issue tracker](https://github.com/erigones/esdc-ce/issues), if you've found a bug please create an issue for it. For security related issues please send GPG encrypted emails to bugs@erigones.com, by using our [public GPG key](Erigones-GPG).
 
 If there is something you are missing, and wish to be implemented in Danube Cloud, feel free to create an issue and mark it as an enhancement.
 
