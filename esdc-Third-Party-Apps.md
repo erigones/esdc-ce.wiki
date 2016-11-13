@@ -4,8 +4,9 @@ Your can create a esdc third party app the same way as Django apps are created. 
 
 * [esdc-ce settings](#esdc-ce settings)
 * [App settings](#app-settings)
-* [Modules and settings in esdc-ce API/GUI](#modules-and-settings-in-esdc-ce-apigui)
+* [App modules and settings in esdc-ce API/GUI](#modules-and-settings-in-esdc-ce-apigui)
 * [App signals](#signals)
+* [App tasks](#tasks)
 
 ## esdc-ce settings
 
