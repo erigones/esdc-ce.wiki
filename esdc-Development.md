@@ -33,4 +33,6 @@ And run the development web server:
 
 **NOTE:** Any custom configuration should be placed in `core/local_settings.py` or `core/celery/local_settings.py`.
 
+If you intend to integrate some bigger functionality into esdc, please create a separate [esdc third party app](esdc-third-party-apps) for that.
+
 > Of course, this kind of setup does not allow you to work with virtual machines or other objects on a compute node. For this, you will also require a running ErigonOS compute node.
