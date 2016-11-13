@@ -27,7 +27,7 @@ With all the required applications running and dependencies installed you should
     bin/ctl.sh init_envs
     bin/ctl.sh deploy
 
-And run a development web server:
+And run the development web server:
 
     bin/ctl.sh runserver
 
