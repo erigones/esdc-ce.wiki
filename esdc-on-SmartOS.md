@@ -1,4 +1,4 @@
-# How to install erigonesd on SmartOS a.k.a How to create an Danube Cloud compute node
+# How to install erigonesd on SmartOS a.k.a How to create a Danube Cloud compute node
 
 OK, You have a SmartOS machine up and running and want to install the erigonesd daemon in order to be able to manage the compute node from Danube Cloud.
 
