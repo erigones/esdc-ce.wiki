@@ -28,7 +28,7 @@ YOUR_APP_FUNCTIONALITY_SUBSET_KEY = ''
 OTHER_FUNCTIONALITY_SETTING = 'some constant used in app'
 ```
 
-## Modules and settings in esdc-ce GUI
+## Modules and settings in esdc-ce
 
 esdc-ce will search for `dc_settings.py` in the root directory of your application. This file is optional, but if you decide to create it, it has to have certain structure, in order to work properly. Values from this file will be used to generate modules and settings in **Datacenter > Settings**. Values defined in `core/external/apps` files will be automatically displayed here (or `local_settings.py` values, if you have overridden default third party apps modules and settings values). 
 
