@@ -26,7 +26,7 @@ PgBouncer is a connection pooler.   http://pgfoundry.org/projects/pgbouncer/
 
 ### PostgreSQL
 
-[See postgresql.conf wiki page for more info](postgresql.conf)
+[See postgresql.conf wiki page for more info](esdc-postgresql.conf)
 
 - `/var/lib/pgsql/9.5/data/postgresql.conf` (only changed parameters)
     ```
