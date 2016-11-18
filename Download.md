@@ -1,6 +1,6 @@
 # Download Danube Cloud Community Edition
 
-> All Danube Cloud Community Edition USB images can be downloaded from http://download.erigones.org/esdc/
+> All Danube Cloud Community Edition USB images can be downloaded from http://download.erigones.org/esdc/usb
 
 ## Latest stable version
 
