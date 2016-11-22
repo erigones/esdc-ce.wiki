@@ -87,6 +87,7 @@ PgBouncer is a connection pooler.   http://pgfoundry.org/projects/pgbouncer/
     ; all databases (this is all you need in [databases]
     * =
 
+    [pgbouncer]
     listen_addr = *
     listen_port = 6432
 
