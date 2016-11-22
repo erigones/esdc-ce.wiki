@@ -10,6 +10,11 @@ You can help out by spreading the word about Danube Cloud, or join our community
 
 The [official user guide](https://github.com/erigones/esdc-docs) is used to guide users the right way. If you don't know how to do something, we probably missed it in the user guide. Documentation is a never ending process so we welcome any improvement suggestions, feel free to create issues in the [esdc-docs bug tracker](https://github.com/erigones/esdc-docs/issues).
 
+## Create VM images
+
+[Our image repository](https://images.erigones.org) currently consists only of few basic VM images. If you create an image and think that others could also benefit from using it, just give us a shout, and we will be happy to add your image to our repository. You may also be interested in our [image machinery](https://github.com/erigones/esdc-factory), which we use to maintain our images (appliances).
+
+
 ## Suggest an improvement, or report a bug
 
 All issues are handled in the [esdc-ce issue tracker](https://github.com/erigones/esdc-ce/issues), if you've found a bug please create an issue for it. For security related issues please send GPG encrypted emails to bugs@erigones.com, by using our [public GPG key](Erigones-GPG).
