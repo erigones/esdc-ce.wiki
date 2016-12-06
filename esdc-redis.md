@@ -25,7 +25,7 @@ REDISPASS="S3cr3tP4ssw0rd"
 vim /etc/redis.conf
                     #1. comment out bind option
                     #2. set requirepass ${REDISPASS}
-                    #3. comment out _save_ lines (in SNAPSHOTTING section)
+                    #3. comment out save lines (in SNAPSHOTTING section)
 
 # edit iptables to add line for opening redis port
 # add following line:
