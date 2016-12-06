@@ -21,15 +21,20 @@ yum install redis
 
 ```
 REDISPASS="S3cr3tP4ssw0rd"
-
+```
+```
 vim /etc/redis.conf
+```
                     #1. comment out bind option
                     #2. set requirepass ${REDISPASS}
                     #3. comment out save lines (in SNAPSHOTTING section)
 
 # edit iptables to add line for opening redis port
 # add following line:
-# -A INPUT -m state --state NEW -m tcp -p tcp --dport 6379 -j ACCEPT
+```
+-A INPUT -m state --state NEW -m tcp -p tcp --dport 6379 -j ACCEPT
+```
+```
 vim /etc/sysconfig/iptables ; 
 systemctl restart iptables  # allow port 6379 for compute nodes 
 ```
