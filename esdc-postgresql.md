@@ -36,7 +36,7 @@ PgBouncer is a connection pooler.   http://pgfoundry.org/projects/pgbouncer/
     ```
 
 - `/var/lib/pgsql/9.5/data/pg_hba.conf`  
-    Please make sure that you either replace your default contents with the settings below, or make sure that you configure `pg_hba.conf` in such way that that postgres user has all neccessary authentifications to work with DB.
+    Please make sure that you either **replace** your default contents with the settings below, or make sure that you configure `pg_hba.conf` in such way that that postgres user has all neccessary authentifications to work with DB.
     ```
     TYPE  DATABASE        USER            ADDRESS                 METHOD
     local   all             postgres                                ident map=superuser
