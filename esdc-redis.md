@@ -23,9 +23,9 @@ yum install redis
 REDISPASS="S3cr3tP4ssw0rd"
 vim /etc/redis.conf
 ```
-                    #1. comment out bind option
-                    #2. set requirepass ${REDISPASS}
-                    #3. comment out save lines (in SNAPSHOTTING section)
+1. Comment out bind option
+2. Set requirepass ${REDISPASS}
+3. Comment out save lines (in SNAPSHOTTING section)
 
 ### Edit iptables to add line for opening redis port
 ```
