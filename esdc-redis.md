@@ -27,12 +27,16 @@ vim /etc/redis.conf
                     #2. set requirepass ${REDISPASS}
                     #3. comment out save lines (in SNAPSHOTTING section)
 
-# Edit iptables to add line for opening redis port
-Add following line:
-`-A INPUT -m state --state NEW -m tcp -p tcp --dport 6379 -j ACCEPT`
-
+### Edit iptables to add line for opening redis port
 ```
-vim /etc/sysconfig/iptables ;
+vim /etc/sysconfig/iptables
+```
+Add following line:
+```
+-A INPUT -m state --state NEW -m tcp -p tcp --dport 6379 -j ACCEPT
+```
+Then restart iptables
+```
 systemctl restart iptables  # allow port 6379 for compute nodes 
 ```
 
