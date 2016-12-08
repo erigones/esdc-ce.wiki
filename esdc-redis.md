@@ -3,7 +3,7 @@
 Redis is an advanced key-value store.  
 http://redis.io/
 
-> **Note:** This guide is made for a development environment on **CentOS 7**.
+> **Note:** This guide is made for a development environment based on **CentOS 7**.
 
 ## Install
 
