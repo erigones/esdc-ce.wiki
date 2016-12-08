@@ -3,7 +3,7 @@
 RabbitMQ is open source message broker software that implements the Advanced Message Queuing Protocol (AMQP) standard. It is used by Celery as a message broker.  
 http://www.rabbitmq.com/
 
-> **Note:** This guide is made for a development environment on **CentOS 7**.
+> **Note:** This guide is made for a development environment based on **CentOS 7**.
 
 
 ## Install
