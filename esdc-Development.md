@@ -17,7 +17,7 @@ Your workstation will also require some packages to be installed (dependencies f
 - gcc, make
 - libevent and libevent-devel in CentOS/Fedora (libevent-dev in Ubuntu) for gevent
 - PostgreSQL postgresql-devel in CentOS/Fedora (libpq-dev in Ubuntu) for psycopg2
-- zlib-devel (zlib1g-dev in Ubuntu) for PIL
+- zlib-devel and libjpeg-turbo-devel (zlib1g-dev in Ubuntu) for PIL
 - GeoIP package (GeoIP in CentoOS/Fedora, geoip-bin in Ubuntu). Ubuntu users need to update setting.py (local_settings.py) value for GEOIP_LIBRARY_PATH to '/usr/lib/x86_64-linux-gnu/libGeoIP.so.1' and in Fedora GEOIP_LIBRARY_PATH to '/usr/lib64/libGeoIP.so.1'
 - libxslt-devel libxml2-devel (libxslt1-dev libxml2-dev in Ubuntu)
 
