@@ -4,8 +4,8 @@
 
 > All Danube Cloud Community Edition USB images can be also downloaded via https://danubecloud.com/demo/, where you can sign up and receive additional news and stay in touch for future support.
 
-* [2.3.1](#2.3.1)
-* [2.3.0](#2.3.0)
+* [2.3.1](#231)
+* [2.3.0](#230)
 * [unstable](#latest-development-version)
 
 ## 2.3.1
