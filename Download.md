@@ -10,9 +10,23 @@ The USB image must be properly [copied onto an empty USB flash drive](https://do
 
 Please do read the user guide before using Danube Cloud: https://docs.danubecloud.org/
 
+* [unstable](#latest-development-version)
 * [2.3.1](#231)
 * [2.3.0](#230)
-* [unstable](#latest-development-version)
+
+
+## Latest development version
+
+### Head node USB image
+
+- USB image: http://download.erigones.org/esdc/usb/nightly/esdc-ce-hn-latest.img.gz
+- Release notes and checksum: http://download.erigones.org/esdc/usb/nightly/esdc-ce-hn-latest.notes
+
+### Compute node USB image
+
+- USB image: http://download.erigones.org/esdc/usb/nightly/esdc-ce-cn-latest.img.gz
+- Release notes and checksum: http://download.erigones.org/esdc/usb/nightly/esdc-ce-cn-latest.notes
+
 
 ## 2.3.1
 
@@ -38,14 +52,4 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 - USB image: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.0.img.gz
 - Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.0.notes
 
-## Latest development version
 
-### Head node USB image
-
-- USB image: http://download.erigones.org/esdc/usb/nightly/esdc-ce-hn-latest.img.gz
-- Release notes and checksum: http://download.erigones.org/esdc/usb/nightly/esdc-ce-hn-latest.notes
-
-### Compute node USB image
-
-- USB image: http://download.erigones.org/esdc/usb/nightly/esdc-ce-cn-latest.img.gz
-- Release notes and checksum: http://download.erigones.org/esdc/usb/nightly/esdc-ce-cn-latest.notes
