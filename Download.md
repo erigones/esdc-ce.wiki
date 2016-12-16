@@ -4,6 +4,10 @@
 
 > All Danube Cloud Community Edition USB images can be also downloaded via https://danubecloud.com/demo/, where you can sign up and receive additional news and stay in touch for future support.
 
+The USB image must be properly [copied onto an empty USB flash drive](https://docs.danubecloud.org/user-guide/install/before.html#creating-a-bootable-usb-flash-drive) and can be [installed](https://docs.danubecloud.org/user-guide/install/head-node.html) on a physical server with a Intel (R) CPU with VT-x and EPT support.
+
+Please do read the user guide before using Danube Cloud: https://docs.danubecloud.org/
+
 * [2.3.1](#231)
 * [2.3.0](#230)
 * [unstable](#latest-development-version)
