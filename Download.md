@@ -4,6 +4,9 @@
 
 > All Danube Cloud Community Edition USB images can be also downloaded via https://danubecloud.com/demo/, where you can sign up and receive additional news and stay in touch for future support.
 
+* [2.3.1](#2.3.1)
+* [2.3.0](#2.3.0)
+* [unstable](#latest-development-version)
 
 ## 2.3.1
 
@@ -40,19 +43,3 @@
 
 - USB image: http://download.erigones.org/esdc/usb/nightly/esdc-ce-cn-latest.img.gz
 - Release notes and checksum: http://download.erigones.org/esdc/usb/nightly/esdc-ce-cn-latest.notes
-
-
-
-
-
-Your unique link will point to a directory where you can download:
-* Latest stable version
-  * Head node USB image
-  * Head node release notes and checksum
-  * Compute node USB image
-  * Compute node release notes and checksum
-* Latest development version
-  * Head node USB image
-  * Head node release notes and checksum
-  * Compute node USB image
-  * Compute node release notes and checksum
