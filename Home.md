@@ -6,7 +6,7 @@
 
 - [[Download]]
 
-- [[Quick-Start]]
+- [[Quick Start|Quick-Start]]
 
 - [[Development and Contribution Guide|Development]]
 
