@@ -32,12 +32,12 @@ US mirror:
 ### Compute node USB image
 
 EU mirror:
-- USB image: http://us-east.download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.img.gz
+- USB image: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.img.gz
 - Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.notes
 
 US mirror:
 - USB image: http://us-east.download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.img.gz
-- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.notes
+- Release notes and checksum: http://us-east.download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.notes
 
 
 ## 2.3.1
