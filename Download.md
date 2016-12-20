@@ -10,6 +10,7 @@ The USB image must be properly [copied onto an empty USB flash drive](https://do
 
 Please do read the user guide before using Danube Cloud: https://docs.danubecloud.org/
 
+# Versions
 * [2.3.2](#232)
 * ~~[2.3.1](#231)~~
 * ~~[2.3.0](#230)~~
@@ -19,12 +20,23 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 ### Head node USB image
 
+EU mirror:
 - USB image: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.3.2.img.gz
 - Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.3.2.notes
 
+US mirror:
+- USB image: http://us-east.download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.3.2.img.gz
+- Release notes and checksum: http://us-east.download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.3.2.notes
+
+
 ### Compute node USB image
 
-- USB image: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.img.gz
+EU mirror:
+- USB image: http://us-east.download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.img.gz
+- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.notes
+
+US mirror:
+- USB image: http://us-east.download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.img.gz
 - Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.notes
 
 
