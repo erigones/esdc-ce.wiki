@@ -62,7 +62,7 @@ DEBUG = True
 #### JavaScript
 
 - 2 spaces
-- using style similar to Python (underscores)
+- style similar to Python (underscores)
 
 #### Shell
 
