@@ -1,7 +1,7 @@
 # esdc-ce Development
 
 * [Quick start](#quick-start)
-* [Rules](#rules)
+* [Programming rules](#rules)
 
 
 ## Quick start
