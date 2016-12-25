@@ -24,11 +24,7 @@ If there is something you are missing, and wish to be implemented in Danube Clou
 
 All development is done on [Github](https://github.com/erigones/esdc-ce), create your own [fork](https://github.com/erigones/esdc-ce/fork), [bootstrap your development environment](esdc-development#quick-start) and you are ready to write some code. Once you are happy with your changes create a [pull request](https://help.github.com/articles/using-pull-requests) and we will review and merge it as soon as we can. To make our review easier please do all your work in a separate [branch](https://git-scm.com/book/en/v1/Git-Branching), if there is a bug for your change ideally include the bug number in the branch name.
 
-### Style convention
-
-While contributing, try to stick to these rules:
-* Use PEP-8 style guide with one exception - 120 character line length
-* Write Python 2.7 and 3.5 compatible code
+[Programming rules and style conventions](esdc-Development#rules)
 
 ## Contributing code to other esdc-* repositories
 
