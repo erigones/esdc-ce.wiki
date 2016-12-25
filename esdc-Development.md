@@ -33,10 +33,11 @@ And run the development web server:
 
 **NOTE:** Any custom configuration should be placed in `core/local_settings.py` or `core/celery/local_config.py`.
 
-**EXAMPLE local_settings.py**:
-    ```python
-    DEBUG=True
-    ```
+**EXAMPLE local_settings.py**
+
+```python
+DEBUG = True
+```
 
 **NOTE:** If you intend to integrate some bigger functionality into esdc, please create a separate [esdc third party app](esdc-third-party-apps) for that.
 
