@@ -1,5 +1,9 @@
 # esdc-ce Development
 
+* [Quick start](#quick-start)
+* [Rules](#rules)
+
+
 ## Quick start
 
 The esdc-ce project requires following application to be up and running, ideally on a CentOS 7 machine:
@@ -42,3 +46,33 @@ DEBUG = True
 **NOTE:** If you intend to integrate some bigger functionality into esdc, please create a separate [esdc third party app](esdc-third-party-apps) for that.
 
 > Of course, this kind of setup does not allow you to work with virtual machines or other objects on a compute node. For this, you will also require a running ErigonOS compute node.
+
+
+## Rules
+
+### Programming Style
+
+#### Python
+
+- Python 2.7 and >=3.5 compatible code
+- PEP8
+- 120 character line length
+- 4 spaces
+
+#### JavaScript
+
+- 2 spaces
+- using style similar to Python (underscores)
+
+#### Shell
+
+- bash >= 3.1
+- tabs
+
+### Imports and Dependencies
+
+We may split this projects into smaller microservice-like projects in the future. Because of that, it is important to keep some parts (modules) separated.
+
+- **core** namespace: do not import anything from other namespaces here. This module should not depend on any other module in the project.
+
+- **que** namespace: do not import anything from other namespaces here, except the *core* module. This module may depend only on the *core* module in the project.
