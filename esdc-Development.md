@@ -1,7 +1,7 @@
 # esdc-ce Development
 
 * [Quick start](#quick-start)
-* [Programming rules and style](#rules)
+* [Programming rules and style conventions](#programming-rules)
 
 
 ## Quick start
@@ -48,9 +48,9 @@ DEBUG = True
 > Of course, this kind of setup does not allow you to work with virtual machines or other objects on a compute node. For this, you will also require a running ErigonOS compute node.
 
 
-## Rules
+## Programming Rules
 
-### Programming Style
+### Coding Conventions
 
 #### Python
 
