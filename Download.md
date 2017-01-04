@@ -20,24 +20,13 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 ### Head node USB image
 
-EU mirror:
 - USB image: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.3.2.img.gz
 - Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.3.2.notes
 
-US mirror:
-- USB image: http://us-east.download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.3.2.img.gz
-- Release notes and checksum: http://us-east.download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.3.2.notes
-
-
 ### Compute node USB image
 
-EU mirror:
 - USB image: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.img.gz
 - Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.notes
-
-US mirror:
-- USB image: http://us-east.download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.img.gz
-- Release notes and checksum: http://us-east.download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.3.2.notes
 
 
 ## 2.3.1
