@@ -1,7 +1,7 @@
 # PostgreSQL + PgBouncer
 
 PostgreSQL is our database of choice.   http://www.postgresql.org/  
-PgBouncer is a connection pooler.   http://pgfoundry.org/projects/pgbouncer/  
+PgBouncer is a connection pooler.   https://pgbouncer.github.io/  
 **It is very important to access the database only via pgbouncer.**  
 
 > **Note:** This guide is made for a development environment based on **CentOS 7**. PostgreSQL and PgBouncer are installed on a zone in production.
