@@ -4,9 +4,9 @@
 
 * [[Contribution Guide]]
 
-* [[Danube Cloud Architecture]]
+* [[Danube Cloud Architecture|esdc-architecture]]
 
-* [[Danube Cloud Task Queue]]
+* [[Danube Cloud Task Queue|esdc-task-queue]]
 
 * [[Development Environment|esdc-development]]
 
