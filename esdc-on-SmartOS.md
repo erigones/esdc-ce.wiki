@@ -52,8 +52,8 @@ OK, You have a SmartOS machine up and running and want to install the erigonesd 
     mkdir -p  $ERIGONES_HOME
     git clone https://github.com/erigones/esdc-ce.git  $ERIGONES_HOME
 
-    $ERIGONES_HOME/bin/fab.sh init_envs   # Initialize Python environments
-    $ERIGONES_HOME/bin/fab.sh deploy --node  # Install all required Python dependencies into Python envs
+    $ERIGONES_HOME/bin/ctl.sh init_envs   # Initialize Python environments
+    $ERIGONES_HOME/bin/ctl.sh deploy --node  # Install all required Python dependencies into Python envs
     ```
 
 7. Configure Danube Cloud in `/opt/erigones/core/celery/local_config.py` (create new file):
