@@ -2,7 +2,7 @@
 - [User Guide](https://docs.danubecloud.org)
 - [[Download]]
 - [[Development and Contributing|Development]]
-  - [[Project Structure|Project-Overview]]
+  - [[Project Overview]]
   - [[Contribution Guide]]
   - [[Danube Cloud Architecture|esdc-architecture]]
   - [[Danube Cloud Task Queue|esdc-task-queue]]
