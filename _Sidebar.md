@@ -1,3 +1,6 @@
+- [Homepage](https://danubecloud.org)
+- [User guide](https://docs.danubecloud.org)
+- [[Download]]
 - [[Development and Contributing|Development]]
   - [[Project Structure|Project-Overview]]
   - [[Contribution Guide]]
