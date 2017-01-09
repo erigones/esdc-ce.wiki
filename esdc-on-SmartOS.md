@@ -66,3 +66,16 @@ OK, You have a SmartOS machine up and running and want to install the erigonesd 
     ```
     for i in /opt/custom/smf/*.xml; do svccfg import $i; done
     ```
+
+
+# erigonesd configuration
+
+## Change erigonesd worker log level on SmartOS node
+
+```
+svccfg -s erigonesd:fast setprop config/loglevel = DEBUG
+svcadm refresh erigonesd:fast
+
+svccfg -s erigonesd:slow setprop config/loglevel = DEBUG
+svcadm refresh erigonesd:slow
+```
