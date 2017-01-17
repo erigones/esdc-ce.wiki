@@ -99,7 +99,15 @@ You will need to manually fetch source code for the following components:
 - erigones/smartos-live
 - erigones/esdc-erigonos-overlay
 
+We do it like this:
 
+    mkdir dc
+    cd dc
+    git clone https://github.com/erigones/smartos-live.git
+    cd smartos-live/overlay
+    git clone https://github.com/erigones/esdc-erigonos-overlay.git erigonos
+    cd ..
+    ./configure
 
 ## Build process
 
@@ -107,7 +115,21 @@ You will need to manually fetch source code for the following components:
 Build process is quite straightforward: You just need to run several **gmake** commands according to the target you want to achieve. In order to build Danube Cloud platform and boot images, following steps are to be taken:
 
 
-    gmake world
-    gmake live
+    gmake world |& tee -a .gmakeworld-out.txt
+    gmake live |& tee -a .gmakelive-out.txt
 
 
+After several hours, the process should finish. Check log files (their location will be displayed in the meantime).
+
+Resulting images will be under **output/** directory. Platform image will have the name of **platform-_buildstamp_.tgz** and boot image will be **boot-_buildstamp_.tgz**.
+
+You can parametrize the resulting filenames using two environment variables:
+
+- INTERIM_RELEASE
+- VERSION_ADDENDUM
+- MAX_JOBS
+
+If **INTERIM_RELEASE** is set to a value other than _empty_ or **0**, resulting filenames will have format **platform-_branch_-_fullcommithash_.tgz** and **boot-_branch_-_fullcommithash_.tgz**. Setting **VERSION_ADDENDUM** will additionally append **+_${VERSION_ADDENDUM}_** to the end of the file name (either with or without **INTERIM_RELEASE**).
+
+
+Variable **MAX_JOBS** controls how many _gmake_ processes will be spawned. For zones with less than 16GB of memory, default is **8** and for zones with more memory, default is **128**. Setting this manually will override the default.
