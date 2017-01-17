@@ -8,10 +8,9 @@ You will need **base-multiarch-lts** zone version **14.4.2** (UUID _e69a0918-055
 ## The process
 
 ### Create build zone
-Danube Cloud (and SmartOS) is built inside a zone. How to create the zone? It is easy.
+Danube Cloud (and SmartOS) is built inside a zone. For the zone to be created, you need to verify that you have Joyent package source configured in **imgadm**:
 
-**Verify that you have Joyent package source configured in imgadm**:
-    imgadm sources
+    # imgadm sources
 
 You should see the output similar to following:
 
@@ -21,6 +20,10 @@ You should see the output similar to following:
 If you do not have _images.joyent.com_ source configured, just add it (at this step you will need to have working Internet connection):
 
     # imgadm sources -a https://images.joyent.com/
+
+Now the **base-multiarch-lts** version **14.4.2** can be imported:
+
+    # imgadm import e69a0918-055d-11e5-8912-e3ceb6df4cf8
 
 
 Then you can create a _joyent_-branded VM inside your node (as mentioned above, either SmartOS or Danube Cloud) like following:
@@ -92,9 +95,9 @@ Install bootstrap tools
 
 ## Getting the source code
 
-Danube Cloud working directory (you will need at least 40G of disk space (see above.)
+For Danube Cloud working directory you will need at least 40G of disk space (see above.)
 
-You will need to manually fetch source code for the following components:
+Bootstrap the working directory with source code for the following components:
 
 - erigones/smartos-live
 - erigones/esdc-erigonos-overlay
@@ -103,7 +106,7 @@ We do it like this:
 
     $ mkdir dc
     $ cd dc
-    $ git clone https://github.com/erigones/smartos-live.git
+    $ git clone https://github.com/erigones/smartos-live.git smartos-live
     $ cd smartos-live/overlay
     $ git clone https://github.com/erigones/esdc-erigonos-overlay.git erigonos
     $ cd ..
