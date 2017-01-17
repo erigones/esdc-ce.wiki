@@ -13,3 +13,5 @@
 * [[esdc Third Party Apps|esdc-Third-Party-Apps]]
 
 * [[Installing esdc (erigonesd) on SmartOS|esdc-on-SmartOS]]
+
+* [[Platform build how-to]]
