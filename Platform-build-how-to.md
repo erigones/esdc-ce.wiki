@@ -109,6 +109,8 @@ We do it like this:
     cd ..
     ./configure
 
+**configure** will download and install all the packages and sources required for further build steps.
+
 ## Build process
 
 
