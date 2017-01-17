@@ -9,3 +9,4 @@
   - [[Development Environment|esdc-development]]
   - [[esdc apps|esdc-Third-Party-Apps]]
   - [[esdc on SmartOS|esdc-on-SmartOS]]
+  - [[Platform build how-to]]
