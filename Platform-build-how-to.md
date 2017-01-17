@@ -15,12 +15,12 @@ Danube Cloud (and SmartOS) is built inside a zone. How to create the zone? It is
 
 You should see the output similar to following:
 
-    [root@smartos-dev ~]# imgadm sources
+    # imgadm sources
     https://images.joyent.com
 
 If you do not have _images.joyent.com_ source configured, just add it (at this step you will need to have working Internet connection):
 
-    [root@smartos-dev ~]# imgadm sources -a https://images.joyent.com/
+    # imgadm sources -a https://images.joyent.com/
 
 
 Then you can create a _joyent_-branded VM inside your node (as mentioned above, either SmartOS or Danube Cloud) like following:
@@ -73,22 +73,22 @@ When you successfully deployed your build zone and logged into it, you are advis
 Create build user (non-root)
 
 
-    groupadd builder
-    useradd -d /home/builder -m -s /bin/bash -c 'Builder' -g builder builder
-    passwd builder
+    # groupadd builder
+    # useradd -d /home/builder -m -s /bin/bash -c 'Builder' -g builder builder
+    # passwd builder
 
 
 Make the user "Primary Administrator" (to allow **pfexec su -** work)
 
 
-    usermod -P "Primary Administrator" builder
+    # usermod -P "Primary Administrator" builder
 
 
 Install bootstrap tools
 
 
-    pkgin up
-    pkgin in git
+    # pkgin up
+    # pkgin in git
 
 ## Getting the source code
 
@@ -101,13 +101,13 @@ You will need to manually fetch source code for the following components:
 
 We do it like this:
 
-    mkdir dc
-    cd dc
-    git clone https://github.com/erigones/smartos-live.git
-    cd smartos-live/overlay
-    git clone https://github.com/erigones/esdc-erigonos-overlay.git erigonos
-    cd ..
-    ./configure
+    $ mkdir dc
+    $ cd dc
+    $ git clone https://github.com/erigones/smartos-live.git
+    $ cd smartos-live/overlay
+    $ git clone https://github.com/erigones/esdc-erigonos-overlay.git erigonos
+    $ cd ..
+    $ ./configure
 
 **configure** will download and install all the packages and sources required for further build steps.
 
@@ -117,8 +117,8 @@ We do it like this:
 Build process is quite straightforward: You just need to run several **gmake** commands according to the target you want to achieve. In order to build Danube Cloud platform and boot images, following steps are to be taken:
 
 
-    gmake world |& tee -a .gmakeworld-out.txt
-    gmake live |& tee -a .gmakelive-out.txt
+    $ gmake world |& tee -a .gmakeworld-out.txt
+    $ gmake live |& tee -a .gmakelive-out.txt
 
 
 After several hours, the process should finish. Check log files (their location will be displayed in the meantime).
