@@ -1,1 +1,1 @@
-# Simpel iSCSI target and initiator
+# Simple iSCSI target and initiator
