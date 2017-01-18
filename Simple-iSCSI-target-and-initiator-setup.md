@@ -6,7 +6,7 @@ We will use FreeBSD and its CAM Target Layer (CTL) as an iSCSI target.
 
 The example FreeBSD installation will have the IP address **192.168.1.32**
 
-Verify that you see all the block devices intended for iSCSI LUNs to be created. You can make use of zvol-baced LUNs, generic block device-backed LUNs or file-backed LUNs.
+Verify that you see all the block devices intended for iSCSI LUNs to be created. You can make use of zvol-backed LUNs, generic block device-backed LUNs or file-backed LUNs.
 
 If you intend to use zvol-backed LUNs, then:
 
