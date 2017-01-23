@@ -10,3 +10,4 @@
   - [[esdc apps|esdc-Third-Party-Apps]]
   - [[esdc on SmartOS|esdc-on-SmartOS]]
   - [[Platform build how-to]]
+  - [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
