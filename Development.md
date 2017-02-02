@@ -16,6 +16,4 @@
 
 * [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
 
-## Building Danube Cloud
-
-* [[Platform build how-to]]
+* [[Building Danube Cloud|building-danube-cloud]]
