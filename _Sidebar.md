@@ -9,4 +9,5 @@
   - [[Development Environment|esdc-development]]
   - [[esdc apps|esdc-Third-Party-Apps]]
   - [[esdc on SmartOS|esdc-on-SmartOS]]
+  - [[Building Danube Cloud|building-danube-cloud]]
   - [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
