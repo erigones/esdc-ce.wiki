@@ -10,7 +10,7 @@
 
 - [[Quick Start|Quick-Start]]
 
-- [[Usage and HOWTOs|Howtos]]
+- [[Usage and HOWTOs|Documentation]]
 
 - [[Development and Contribution Guide|Development]]
 
