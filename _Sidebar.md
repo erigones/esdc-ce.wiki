@@ -2,6 +2,11 @@
 - [User Guide](https://docs.danubecloud.org)
 - [[Download]]
 - [[Changelog]]
+- [[Usage and HOWTOs|Documentation]]
+  - [User guide](https://docs.danubecloud.org/user-guide/)
+  - [API reference](https://docs.danubecloud.org/api-reference/)
+  - [*es* - Danube Cloud CLI](https://docs.danubecloud.org/api-reference/es.html)
+  - [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
 - [[Development and Contributing|Development]]
   - [[Project Overview]]
   - [[Contribution Guide]]
@@ -11,4 +16,4 @@
   - [[esdc apps|esdc-Third-Party-Apps]]
   - [[esdc on SmartOS|esdc-on-SmartOS]]
   - [[Building Danube Cloud|building-danube-cloud]]
-  - [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
+  
