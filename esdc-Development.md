@@ -57,17 +57,21 @@ DEBUG = True
 - Python 2.7 and >=3.5 compatible code
 - PEP8
 - 120 character line length
-- 4 spaces
+- 4 spaces indentation
 
 #### JavaScript
 
-- 2 spaces
+- 2 spaces indentation
 - style similar to Python (underscores)
+
+### HTML/CSS
+
+- 2 spaces indentation
 
 #### Shell
 
 - bash >= 3.1
-- tabs
+- tabs indentation
 
 ### Imports and Dependencies
 
