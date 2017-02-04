@@ -1,5 +1,7 @@
 ## Using Danube Cloud
 
+- [[Quick Start|Quick-Start]]
+
 - [User guide](https://docs.danubecloud.org/user-guide/)
 
 - [API reference](https://docs.danubecloud.org/api-reference/)
