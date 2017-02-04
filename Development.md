@@ -14,6 +14,4 @@
 
 * [[Installing esdc (erigonesd) on SmartOS|esdc-on-SmartOS]]
 
-* [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
-
 * [[Building Danube Cloud|building-danube-cloud]]
