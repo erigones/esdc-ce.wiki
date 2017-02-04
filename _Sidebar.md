@@ -1,9 +1,8 @@
 - [Homepage](https://danubecloud.org)
-- [User Guide](https://docs.danubecloud.org)
 - [[Download]]
 - [[Changelog]]
 - [[Usage and HOWTOs|Documentation]]
-  - [User guide](https://docs.danubecloud.org/user-guide/)
+  - [User Guide](https://docs.danubecloud.org/user-guide/)
   - [API reference](https://docs.danubecloud.org/api-reference/)
   - [*es* - Danube Cloud CLI](https://docs.danubecloud.org/api-reference/es.html)
   - [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
