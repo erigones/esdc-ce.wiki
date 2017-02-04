@@ -2,6 +2,7 @@
 - [[Download]]
 - [[Changelog]]
 - [[Usage and HOWTOs|Documentation]]
+  - [[Quick Start|Quick-Start]]
   - [User Guide](https://docs.danubecloud.org/user-guide/)
   - [API Reference](https://docs.danubecloud.org/api-reference/)
   - [*es* - Danube Cloud CLI](https://docs.danubecloud.org/api-reference/es.html)
