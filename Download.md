@@ -10,7 +10,7 @@ The USB image must be properly [copied to an empty USB flash drive](https://docs
 
 Please do read the user guide before using Danube Cloud: https://docs.danubecloud.org/
 
-# [[Changelog]]
+### [[Changelog]]
 
 # Versions
 
