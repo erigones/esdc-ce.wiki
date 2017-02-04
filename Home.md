@@ -6,6 +6,8 @@
 
 - [[Download]]
 
+- [[Changelog]]
+
 - [[Quick Start|Quick-Start]]
 
 - [[Development and Contribution Guide|Development]]
