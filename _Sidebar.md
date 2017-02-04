@@ -1,5 +1,6 @@
 - [Homepage](https://danubecloud.org)
-- [[Download]] & [[Changelog]]
+- [[Download]]
+- [[Changelog]]
 - [[Usage and HOWTOs|Documentation]]
   - [User Guide](https://docs.danubecloud.org/user-guide/)
   - [API reference](https://docs.danubecloud.org/api-reference/)
