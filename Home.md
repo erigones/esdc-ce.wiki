@@ -10,6 +10,8 @@
 
 - [[Quick Start|Quick-Start]]
 
+- [[Usage and HOWTOs|Howtos]]
+
 - [[Development and Contribution Guide|Development]]
 
 ### Links
