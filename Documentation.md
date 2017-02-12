@@ -9,7 +9,7 @@
   - [Web Management Console](https://docs.danubecloud.org/user-guide/gui/)
   - [Integrated Monitoring](https://docs.danubecloud.org/user-guide/monitoring/)
   - [Compute node storage/ZFS documentation](https://docs.danubecloud.org/user-guide/storage/)
-  - (Compute node network configuration)[https://docs.danubecloud.org/user-guide/network/]
+  - [Compute node network configuration](https://docs.danubecloud.org/user-guide/network/)
   - [Compute node troubleshooting](https://docs.danubecloud.org/user-guide/erigonos/)
   - [Official HOWTOs](https://docs.danubecloud.org/user-guide/howto/)
 
