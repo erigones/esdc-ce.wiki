@@ -4,7 +4,7 @@
 - [[Usage and HOWTOs|Documentation]]
   - [[Quick Start|Quick-Start]]
   - [User Guide](https://docs.danubecloud.org/user-guide/)
-    - <sub>[Installation](https://docs.danubecloud.org/user-guide/install/)</sub>
+    - <sup>[Installation](https://docs.danubecloud.org/user-guide/install/)</sup>
     - [Maintenance](https://docs.danubecloud.org/user-guide/maintenance/)
     - [Web Management Console](https://docs.danubecloud.org/user-guide/gui/)
     - [Integrated Monitoring](https://docs.danubecloud.org/user-guide/monitoring/)
