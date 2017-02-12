@@ -4,6 +4,14 @@
 - [[Usage and HOWTOs|Documentation]]
   - [[Quick Start|Quick-Start]]
   - [User Guide](https://docs.danubecloud.org/user-guide/)
+    - [Installation](https://docs.danubecloud.org/user-guide/install/)
+    - [Maintenance](https://docs.danubecloud.org/user-guide/maintenance/)
+    - [Web Management Console](https://docs.danubecloud.org/user-guide/gui/)
+    - [Integrated Monitoring](https://docs.danubecloud.org/user-guide/monitoring/)
+    - [Compute node storage/ZFS documentation](https://docs.danubecloud.org/user-guide/storage/)
+    - [Compute node network configuration](https://docs.danubecloud.org/user-guide/network/)
+    - [Compute node troubleshooting](https://docs.danubecloud.org/user-guide/erigonos/)
+    - [Official HOWTOs](https://docs.danubecloud.org/user-guide/howto/)
   - [API Reference](https://docs.danubecloud.org/api-reference/)
   - [*es* - Danube Cloud CLI](https://docs.danubecloud.org/api-reference/es.html)
   - [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
