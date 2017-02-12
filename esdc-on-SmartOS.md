@@ -13,19 +13,19 @@ cp /root/.ssh/* /usbkey/confing.inc/
 
 ### 2. Install required OS dependencies
 
-### a) In case you have already installed [pkgin on SmartOS](https://wiki.smartos.org/display/DOC/Installing+pkgin) you have to install the required OS dependencies manually:
+#### a) In case you have already installed [pkgin on SmartOS](https://wiki.smartos.org/display/DOC/Installing+pkgin) you have to install the required OS dependencies manually:
 
-        cd /
-        curl http://pkgsrc.joyent.com/packages/SmartOS/bootstrap/bootstrap-2015Q4-x86_64.tar.gz | gzcat | gtar -C / -xf -
-        pkg_admin rebuild
-        pkgin -y update
-        pkgin -y full-upgrade
-        pkgin -y install gcc49 gmake autoconf git-base python27 py27-virtualenv
+    cd /
+    curl http://pkgsrc.joyent.com/packages/SmartOS/bootstrap/bootstrap-2015Q4-x86_64.tar.gz | gzcat | gtar -C / -xf -
+    pkg_admin rebuild
+    pkgin -y update
+    pkgin -y full-upgrade
+    pkgin -y install gcc49 gmake autoconf git-base python27 py27-virtualenv
 
 #### b) In case you haven't installed [pkgin on SmartOS](https://wiki.smartos.org/display/DOC/Installing+pkgin) and /opt/local does not exists, you can install our /opt/local archive:
 
-        cd /
-        curl http://download.erigones.org/esdc/factory/archives/local-2015Q4-latest.tar.gz | gzcat | gtar -C / -xf -
+    cd /
+    curl http://download.erigones.org/esdc/factory/archives/local-2015Q4-latest.tar.gz | gzcat | gtar -C / -xf -
 
 ### 3. Install monitoring agent and monitoring scripts by unpacking the Danube Cloud monitoring archive:
 
