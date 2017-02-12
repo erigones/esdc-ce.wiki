@@ -4,14 +4,14 @@
 - [[Usage and HOWTOs|Documentation]]
   - [[Quick Start|Quick-Start]]
   - [User Guide](https://docs.danubecloud.org/user-guide/)
-    - <sup><sub>[Installation](https://docs.danubecloud.org/user-guide/install/)</sub></sup>
-    - [Maintenance](https://docs.danubecloud.org/user-guide/maintenance/)
-    - [Web Management Console](https://docs.danubecloud.org/user-guide/gui/)
-    - [Integrated Monitoring](https://docs.danubecloud.org/user-guide/monitoring/)
-    - [CN Storage/ZFS](https://docs.danubecloud.org/user-guide/storage/)
-    - [CN Networking](https://docs.danubecloud.org/user-guide/network/)
-    - [CN Troubleshooting](https://docs.danubecloud.org/user-guide/erigonos/)
-    - [Official HOWTOs](https://docs.danubecloud.org/user-guide/howto/)
+    - <sup>[Installation](https://docs.danubecloud.org/user-guide/install/)</sup>
+    - <sup>[Maintenance](https://docs.danubecloud.org/user-guide/maintenance/)</sup>
+    - <sup>[Web Management Console](https://docs.danubecloud.org/user-guide/gui/)</sup>
+    - <sup>[Integrated Monitoring](https://docs.danubecloud.org/user-guide/monitoring/)</sup>
+    - <sup>[CN Storage/ZFS](https://docs.danubecloud.org/user-guide/storage/)</sup>
+    - <sup>[CN Networking](https://docs.danubecloud.org/user-guide/network/)</sup>
+    - <sup>[CN Troubleshooting](https://docs.danubecloud.org/user-guide/erigonos/)</sup>
+    - <sup>[Official HOWTOs](https://docs.danubecloud.org/user-guide/howto/)</sup>
   - [API Reference](https://docs.danubecloud.org/api-reference/)
   - [*es* - Danube Cloud CLI](https://docs.danubecloud.org/api-reference/es.html)
   - [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
