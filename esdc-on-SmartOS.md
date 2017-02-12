@@ -59,6 +59,7 @@ git clone https://github.com/erigones/esdc-ce.git  $ERIGONES_HOME
 
 $ERIGONES_HOME/bin/ctl.sh init_envs   # Initialize Python environments
 $ERIGONES_HOME/bin/ctl.sh deploy --node  # Install all required Python dependencies into Python envs
+cp $ERIGONES_HOME/etc/init.d/erigonesd.xml /opt/custom/smf/
 ```
 
 ### 7. Configure Danube Cloud in `/opt/erigones/core/celery/local_config.py` (create new file):
