@@ -8,9 +8,9 @@
     - <sup>[Maintenance](https://docs.danubecloud.org/user-guide/maintenance/)</sup>
     - <sup>[Web Management Console](https://docs.danubecloud.org/user-guide/gui/)</sup>
     - <sup>[Integrated Monitoring](https://docs.danubecloud.org/user-guide/monitoring/)</sup>
-    - <sup>[CN Storage/ZFS](https://docs.danubecloud.org/user-guide/storage/)</sup>
-    - <sup>[CN Networking](https://docs.danubecloud.org/user-guide/network/)</sup>
-    - <sup>[CN Troubleshooting](https://docs.danubecloud.org/user-guide/erigonos/)</sup>
+    - <sup>[Compute Node Storage/ZFS](https://docs.danubecloud.org/user-guide/storage/)</sup>
+    - <sup>[Compute Node Networking](https://docs.danubecloud.org/user-guide/network/)</sup>
+    - <sup>[Compute Node Troubleshooting](https://docs.danubecloud.org/user-guide/erigonos/)</sup>
     - <sup>[Official HOWTOs](https://docs.danubecloud.org/user-guide/howto/)</sup>
   - [API Reference](https://docs.danubecloud.org/api-reference/)
   - [*es* - Danube Cloud CLI](https://docs.danubecloud.org/api-reference/es.html)
