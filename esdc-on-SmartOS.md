@@ -65,7 +65,7 @@ cp $ERIGONES_HOME/etc/init.d/erigonesd.xml /opt/custom/smf/
 ### 7. Configure Danube Cloud in `/opt/erigones/core/celery/local_config.py` (create new file):
 
 ```
-BROKER_URL = 'amqp://erigones:<password>@<ip>:5672/erigones'
+BROKER_URL = 'amqp://esdc:<password>@<ip>:5672/erigones'
 CELERY_RESULT_BACKEND = 'redis://:<password>@<ip>:6379/0'
 ```
 
