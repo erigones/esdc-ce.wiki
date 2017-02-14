@@ -68,7 +68,7 @@ You will be greeted with a GRUB boot menu. Select the first option. Next you wil
 - **Default DNS search domain**: usually the same as your domain name  
 - **Management IP**: IP address of the management VM
 - **Configuration master password**: will be required during compute node installation
-- **Disk pool configuration**: [Configuration of the mail zpool](https://docs.danubecloud.org/user-guide/storage/storage_redundancy.html) (called *zones*)
+- **Disk pool configuration**: [Configuration of the main zpool](https://docs.danubecloud.org/user-guide/storage/storage_redundancy.html) (called *zones*)
 - **Administrator's email address**:
 
 
