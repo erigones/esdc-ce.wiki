@@ -1,5 +1,5 @@
-Danube Cloud Quick Start Guide: Head node installation
-======================================================
+# Danube Cloud Quick Start Guide: Head node installation
+
 
 This tutorial should get you from zero, to running your own Danube Cloud Community Edition head node.
 
@@ -14,8 +14,8 @@ To set up Danube Cloud Head node you will need the following items:
 3. Head node image
 4. Configuration information for your new Head node (see list below)
 
-Physical server
-===============
+## Physical server
+
 
 Before you start you should check your hardware against our [requirements](https://docs.danubecloud.org/user-guide/install/requirements.html) and [HW compatibility list](https://docs.danubecloud.org/user-guide/_downloads/hcl.html).
 However, any reasonably new server should work.
@@ -25,8 +25,8 @@ However, any reasonably new server should work.
 - **Hard drives**: SSD, SAS, SATA. Preferably without any hardware RAID (ZFS likes to have direct access to disks).
 
 
-USB drive preparation
-=====================
+## USB drive preparation
+
 
 _We assume you are using a Linux machine to prepare the bootable USB drive. To prepare the bootable USB drive on different operating systems check our [USB preparation guide](https://docs.danubecloud.org/user-guide/install/before.html#creating-a-bootable-usb-flash-drive)._  
 
@@ -48,8 +48,7 @@ Copy the image to your USB
 This may take a while.  
 
 
-Installation
-============
+## Installation
 
 Once the `dd` command has finished copying the image, take the USB to your server, plug it in and start/restart the server.
 You will be greeted with a GRUB boot menu. Select the first option. Next you will enter the configuration dialog, where you will be asked to provide Head node configuration information.
@@ -57,8 +56,7 @@ You will be greeted with a GRUB boot menu. Select the first option. Next you wil
 >In case you are re-installing a server with Danube Cloud or SmartOS, you should read the [re-installation section in our User Guide](https://docs.danubecloud.org/user-guide/install/before.html#head-or-compute-node-factory-reset).
 
 
-Configuration
--------------
+### Configuration
 
 - **Data Center name**: name of your data center
 - **Network card**: which interface will be used for [admin network](https://docs.danubecloud.org/user-guide/install/before.html#preparing-your-network-infrastructure)
@@ -78,8 +76,8 @@ Configuration
 > During installation you will be asked whether to install to HDD or not. The HDD configuration is out of the scope of this quick-start guide. Please consult the official [User Guide for more information](https://docs.danubecloud.org/user-guide/install/head-node.html).
 
 
-Post-installation
-=================
+## Post-installation
+
 
 At the end of the installation, information about your current Danube Cloud configuration will be displayed.
 The important information, that you need to save for future use, is the monitoring username/password.  
