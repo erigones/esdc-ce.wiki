@@ -43,7 +43,7 @@ Check the SHA1 of your `.img.gz` against corresponding `.notes` file <http://dow
 
 Copy the image to your USB
 ```
-# dd bs=1MB if=esdc-ee-hn-2.3.0.img of=/dev/sdX
+# dd bs=1MB if=esdc-ee-hn-2.4.0.img of=/dev/sdX
 ```
 This may take a while.  
 
