@@ -1,7 +1,7 @@
 - [Homepage](https://danubecloud.org)
 - [[Download]]
 - [[Changelog]]
-- [[Usage and HOWTOs|Documentation]]
+- [[Documentation and HOWTOs|Documentation]]
   - [[Quick Start|Quick-Start]]
   - [User Guide](https://docs.danubecloud.org/user-guide/)
     - <sup>[Installation](https://docs.danubecloud.org/user-guide/install/)</sup>
