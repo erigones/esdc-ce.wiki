@@ -1,4 +1,4 @@
-Danube Cloud quick start guide: Head node installation
+Danube Cloud Quick Start Guide: Head node installation
 ======================================================
 
 This tutorial should get you from zero, to running your own Danube Cloud Community Edition head node.
