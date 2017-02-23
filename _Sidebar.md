@@ -1,6 +1,6 @@
 - [Homepage](https://danubecloud.org)
 - [[Download]]
-- [[Changelog]]
+- [[Release Notes]]
 - [[Usage and HOWTOs|Documentation]]
   - [[Quick Start|Quick-Start]]
   - [User Guide](https://docs.danubecloud.org/user-guide/)
