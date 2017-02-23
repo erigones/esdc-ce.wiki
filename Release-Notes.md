@@ -1,7 +1,7 @@
 ## [2.4.0](Download#240)
 
 This is the first release, which was fully developed as an open source project.  
-The most visible changes were improvements of UX in the GUI (most notably design changes and uniformization of buttons). Furthermore, the API now supports SmartOS' `nics.*.allowed_ips` feature. And of course, lots of small features and fixes - see changelogs for details.
+The most visible changes are improvements of the UX in the GUI (UI elements are used consistently across the web interface). Furthermore, API now supports SmartOS' `nics.*.allowed_ips` feature. And of course, we released lots of small features and fixes - see changelogs for details.
 
 ### [Download](Download#240)
 
