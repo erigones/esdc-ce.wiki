@@ -6,9 +6,7 @@
 
 - [[Download]]
 
-- [[Release Notes]]
-
-- [[Changelog]]
+- [[Release Notes]] & [[Changelog]]
 
 - [[Quick Start|Quick-Start]]
 
