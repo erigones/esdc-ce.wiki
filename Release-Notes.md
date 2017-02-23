@@ -6,6 +6,6 @@ This is the first release, which was fully developed as an open source project. 
 
 ### Changelogs
 
-- [esdc-ce - 2.4.0 changed of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#240-released-on-2017-02-22)
+- [esdc-ce - 2.4.0 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#240-released-on-2017-02-22)
 - [USB image 2.4.0 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#240-released-on-2017-02-22)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
