@@ -6,4 +6,4 @@ Currently, there isn't any global changelog and the changes are being documented
 
 - [USB image](https://github.com/erigones/esdc-factory) (changes in the installer and USB image build scripts) - [esdc-factory/docs/usb-image.rst#changelog](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#changelog)
 
-Also see [Release Notes]
+Also see [release notes](Release-Notes).
