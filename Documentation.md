@@ -20,3 +20,5 @@
 ## HOWTOs
 
 - [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
+
+- [[Building VM images using esdc-factory|building-vm-images-using-esdc-factory]]
