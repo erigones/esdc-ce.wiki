@@ -14,7 +14,6 @@
     - <sup>[Official HOWTOs](https://docs.danubecloud.org/user-guide/howto/)</sup>
   - [API Reference](https://docs.danubecloud.org/api-reference/)
   - [*es* - Danube Cloud CLI](https://docs.danubecloud.org/api-reference/es.html)
-
 - [[Development and Contributing|Development]]
   - [[Project Overview]]
   - [[Contribution Guide]]
