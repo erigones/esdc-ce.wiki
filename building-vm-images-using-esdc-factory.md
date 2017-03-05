@@ -79,9 +79,7 @@ You have to adjust these configuration variables to reflect your reality:
  - `build_image_password: 'passw0rd'` - Password set for the root user in base images
  - `build_disk_compression: lz4`
  - `build_nic_tag: admin` - NIC tag of the interface on _buildhost_ which will be used by VMs to access the network
-
-          - The network configuration below depends on your network setup
-
+   - The network configuration below depends on your network setup
  - `build_gateway: 192.168.23.1` - Network gateway of VMs for the time of image building
  - `build_netmask: 255.255.255.0` - Network mask of VMs for the time of image building
  - `build_resolvers: [ '8.8.8.8', '8.8.4.4']`
