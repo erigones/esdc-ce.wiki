@@ -1,6 +1,6 @@
 ## [2.5.0](Download#250)
 
-**Codename: **
+**Codename: Donaueschingen**
 
 This release adds compute node monitoring graphs into the API and GUI. CPU, Memory & swap, storage and network graphs are available per each compute node and can be used to determine usage and performance problems on physical servers. There are also several smaller bug fixes and features, including support for Windows 2016.
 
