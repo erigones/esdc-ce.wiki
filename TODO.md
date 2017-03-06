@@ -1,6 +1,5 @@
 ## Small issues
 
-- More information (i) help texts near input fields (e.g. one can use "G" for gigabytes in disk size input) (janci)
 - Rename "offline" status (-status 1) to "maintenance" (janci)
 - Refocus the form on checkbox when there is an error with form (observed when creating SuperAdmin and leaving DC bound checked) (miro)
 - Zabbix templates suggestions (janci)
