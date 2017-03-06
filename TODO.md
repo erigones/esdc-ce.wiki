@@ -1,15 +1,14 @@
 ## Small issues
 
-- Rename "offline" status (-status 1) to "maintenance" (janci)
-- Refocus the form on checkbox when there is an error with form (observed when creating SuperAdmin and leaving DC bound checked) (miro)
-- Zabbix templates suggestions (janci)
+
+
 - Default values are wrong after pressing `no` in the confirmation dialog installer for `mgmt_admin_ip` and `admin_email` (palo)
 - esdc-docs: quick start guide + why should you use Danube Cloud (janci)
 - Document usbkey/config (janci)
 - Fix blank page on 403 (Forbidden) (palo)
 - Replace raw SQL with [Django Query Expressions](https://docs.djangoproject.com/en/1.8/ref/models/expressions/) (palo)
 - A better explanation of the ACL/permission system or change names of permissions and distinguish between roles and permissions. Add some user stories (miro)
-- Create image from snapshot: compression options (level, type) (janci)
+
 - User editable user notes for VM and node (wiki?) - can be stored in existing json fields (dano)
 - Add Twilio as SMS provider (ricco)
 - Add 428 HTTP status code into sphinxcontrib-httpdomain (dano)
