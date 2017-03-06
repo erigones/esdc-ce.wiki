@@ -1,21 +1,10 @@
 ## Small issues
 
-
-
-- Default values are wrong after pressing `no` in the confirmation dialog installer for `mgmt_admin_ip` and `admin_email` (palo)
-- esdc-docs: quick start guide + why should you use Danube Cloud (janci)
-- Document usbkey/config (janci)
-- Fix blank page on 403 (Forbidden) (palo)
-- Replace raw SQL with [Django Query Expressions](https://docs.djangoproject.com/en/1.8/ref/models/expressions/) (palo)
-- A better explanation of the ACL/permission system or change names of permissions and distinguish between roles and permissions. Add some user stories (miro)
-
-- User editable user notes for VM and node (wiki?) - can be stored in existing json fields (dano)
 - Add Twilio as SMS provider (ricco)
 - Add 428 HTTP status code into sphinxcontrib-httpdomain (dano)
 
 ## Big issues
 
-- Fix/Add node zpool VFS metrics (IO count) (dano, janci)
 - Upgrade our zones to 2016Q4 (dano)
 - Simple virtual datacenter wizard (ricco)
 - Simple virtual datacenter removal (detaching shouldn't be done piece by piece) (?)
