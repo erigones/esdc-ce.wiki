@@ -10,12 +10,11 @@ The USB image must be properly [copied to an empty USB flash drive](https://docs
 
 Please do read the user guide before using Danube Cloud: https://docs.danubecloud.org/
 
-### [[Changelog]]
 
 # Versions
 
 * [2.5.0](#250)
-* [2.4.0](#240)
+* ~~[2.4.0](#240)~~
 * ~~[2.3.3](#233)~~
 * ~~[2.3.2](#232)~~
 * ~~[2.3.1](#231)~~
@@ -24,10 +23,22 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 ## 2.5.0
 
-Build in progress...
+[[Release notes|release-notes#250]]
+
+### Head node USB image
+
+- USB Image: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.5.0.img.gz
+- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.5.0.notes
+
+### Compute node USB image
+
+- USB Image: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.5.0.img.gz
+- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.5.0.notes
 
 
 ## 2.4.0
+
+[[Release notes|release-notes#240]]
 
 ### Head node USB image
 
