@@ -1,1 +1,0 @@
-* add AD auth support
