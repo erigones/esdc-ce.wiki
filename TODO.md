@@ -2,6 +2,7 @@
 
 - Add Twilio as SMS provider (ricco)
 - Add 428 HTTP status code into sphinxcontrib-httpdomain (dano)
+- Add AD auth support (janci)
 
 ## Big issues
 
@@ -19,7 +20,6 @@
 - VM configuration cloning (dano)
 - Clone snapshot into new/other VM (dano)
 - In GUI the VM filter in secondary menu should support server names as well as tags (current behavior) (miro)
-- Add AD auth support (janci)
 - Two Factor Authentication (ricco)
 - VM template management (dano)
 - Upload ISO images via GUI (dano)
