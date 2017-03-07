@@ -19,6 +19,7 @@
 - VM configuration cloning (dano)
 - Clone snapshot into new/other VM (dano)
 - In GUI the VM filter in secondary menu should support server names as well as tags (current behavior) (miro)
+- Add AD auth support
 - Two Factor Authentication (ricco)
 - VM template management (dano)
 - Upload ISO images via GUI (dano)
