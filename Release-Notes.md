@@ -1,4 +1,4 @@
-## [2.5](Download#251)
+# [2.5](Download#251)
 
 **Codename: Donaueschingen**
 
@@ -13,7 +13,7 @@ This release adds compute node monitoring graphs into the API and GUI. CPU, Memo
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
 
 
-## [2.4](Download#240)
+# [2.4](Download#240)
 
 **Codename: Schwarzwald**
 
