@@ -34,3 +34,4 @@
 - Switch to vmadm `nics.*.ips` and `nics.*.gateways` attributes (dano, miro)
 
 ## Unidentifed/NEW issues
+- Add metadata column to bulk VM import using xls file
