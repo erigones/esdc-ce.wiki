@@ -33,6 +33,6 @@
 - Replace hostnames with UUIDs in GUI HTML IDs (dano)
 - Switch to vmadm `nics.*.ips` and `nics.*.gateways` attributes (dano, miro)
 
-## Unidentifed/NEW issues
-- Add metadata column to bulk VM import using xls file
-- Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data.
+## Unidentified/NEW issues
+- Add metadata column to bulk VM import using xls file (janci)
+- Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data (palo)
