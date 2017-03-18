@@ -6,13 +6,16 @@
 
 ## Big issues
 
+- Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data (palo)
+- Add metadata column to bulk VM import using xls file (janci)
 - Upgrade our zones to 2016Q4 (dano)
 - Simple virtual datacenter wizard (ricco)
 - Simple virtual datacenter removal (detaching shouldn't be done piece by piece) (?)
 - GUI: /system/{Overview|Maintenance (Update/SSLcert)|Configuration} (dano)
 - Force Shutdown VM from VM list (janci)
 - Restore backup to new VM (janci) https://github.com/erigones/esdc-ce/issues/59
-- NEW qemu / KVM branch
+- NEW qemu / KVM2 branch (dano)
+- Live migration (janci)
 - Switch Django AutoField to BigAutoField in some models (dano) 
 - Authentication using client SSL certificate (otis)
 - Support for a graceful shutdown from UPS (NetworkUPSTools, APCUPSD, ...) (?)
@@ -32,7 +35,6 @@
 - Create VM snapshots from the server list, so they can be synchronized.. e.g: app+db consistency (janci)
 - Replace hostnames with UUIDs in GUI HTML IDs (dano)
 - Switch to vmadm `nics.*.ips` and `nics.*.gateways` attributes (dano, miro)
+- Zabbix webcheck integration (dano)
 
 ## Unidentified/NEW issues
-- Add metadata column to bulk VM import using xls file (janci)
-- Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data (palo)
