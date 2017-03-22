@@ -3,6 +3,7 @@
 - Add Twilio as SMS provider (ricco)
 - Add 428 HTTP status code into sphinxcontrib-httpdomain (dano)
 - Add AD/LDAP auth support (janci)
+- Improve Sphinx documentation search (palo)
 
 ## Big issues
 
