@@ -27,7 +27,7 @@
 - Two Factor Authentication (ricco)
 - VM template management (dano)
 - Upload ISO images via GUI (dano)
-- Upload VM images via GUI (janci); Bonus: auto convert of vmdk or vdi images after upload
+- Upload VM images via GUI/API (janci); Bonus: auto convert of vmdk or vdi images after upload
 - PXE support (service/zone on headnode) (otis)
 - Add Gmail-like keyboard shortcuts to GUI (miro)
 - Debug data collector (collect anonymized information from log files and command output) (otis)
