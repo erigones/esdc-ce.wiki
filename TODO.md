@@ -7,6 +7,7 @@
 
 ## Big issues
 
+- Add support for VM user groups (janci)
 - Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data (palo)
 - Add metadata column to bulk VM import using xls file (janci)
 - Upgrade our zones to 2016Q4 (dano)
