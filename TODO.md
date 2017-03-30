@@ -39,3 +39,5 @@
 - Zabbix webcheck integration (dano)
 
 ## Unidentified/NEW issues
+
+- Allow multiple VM replicas (EE, janci, dano)
