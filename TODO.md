@@ -48,3 +48,4 @@
 - Document disaster recovery procedure (script) for failed headnode scenario (janci)
   - Restore mgmt VM first (should update itself in DB)
 - Remove settings.VMS_INTERNAL (dano)
+   - How to migrate mgmt VM to another node?
