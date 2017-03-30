@@ -45,3 +45,4 @@
 
 - Allow multiple VM replicas (EE, janci, dano)
 - Remove headnode concept from user guide (janci)
+- Document disaster recovery procedure (script) for failed headnode scenario (janci)
