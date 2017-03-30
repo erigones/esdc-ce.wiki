@@ -9,6 +9,8 @@
 
 ## Big issues
 
+- Add progress bar for image import (into image server, onto compute node) (janci)
+- Add progress bar for VM migration (janci) 
 - Add support for VM user groups (janci)
 - Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data (palo)
 - Add metadata column to bulk VM import using xls file (janci)
