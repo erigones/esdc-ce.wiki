@@ -5,6 +5,7 @@
 - Add AD/LDAP auth support (janci)
 - Improve Sphinx documentation search (palo)
 - Improve VM import (create import script and update user guide) (janci)
+   - include image conversion script directly to image server (janci)
 
 ## Big issues
 
