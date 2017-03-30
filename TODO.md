@@ -4,6 +4,7 @@
 - Add 428 HTTP status code into sphinxcontrib-httpdomain (dano)
 - Add AD/LDAP auth support (janci)
 - Improve Sphinx documentation search (palo)
+- Improve VM import (create import script and update user guide) (janci)
 
 ## Big issues
 
