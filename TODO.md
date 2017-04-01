@@ -52,3 +52,4 @@
 - Remove settings.VMS_INTERNAL (dano)
    - How to migrate mgmt VM to another node?
 - Improve installer (janci, TBD)
+- Safe node colors (dano)
