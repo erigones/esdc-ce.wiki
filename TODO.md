@@ -1,5 +1,6 @@
 ## Small issues
 
+- Safe node colors (dano)
 - Add Twilio as SMS provider (ricco)
 - Add 428 HTTP status code into sphinxcontrib-httpdomain (dano)
 - Add AD/LDAP auth support (janci)
@@ -46,10 +47,8 @@
 ## Unidentified/NEW issues
 
 - Allow multiple VM replicas (EE, janci, dano)
-- Remove headnode concept from user guide (janci)
 - Document disaster recovery procedure (script) for failed headnode scenario (janci)
   - Restore mgmt VM first (should update itself in DB)
 - Remove settings.VMS_INTERNAL (dano)
    - How to migrate mgmt VM to another node?
 - Improve installer (janci, TBD)
-- Safe node colors (dano)
