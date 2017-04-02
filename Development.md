@@ -1,5 +1,9 @@
 # Danube Cloud Development and Contribution Guide
 
+* View all Danube Cloud (Erigones) issues: https://github.com/issues?q=is%3Aopen+org%3Aerigones+
+   - uppercase label = affected module/part (e.g. API, GUI, INSTALLER)
+   - lowercase label = issue characteristic (e.g. bug, enhacement, documentation)
+
 * [[Project Overview]]
 
 * [[Contribution Guide]]
