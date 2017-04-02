@@ -7,6 +7,7 @@
 - Improve VM import (create import script and update user guide) (janci)
    - include image conversion script directly to image server (janci) - related to #140
 - GUI: /system/{Overview|Maintenance (Update/SSLcert)|Configuration} (dano)
+- INSTALLER improvements (janci, TBD)
 
 ## Small issues
 
@@ -19,7 +20,6 @@
 
 ## Big issues
 
-- INSTALLER improvements (janci, TBD)
 - Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data (palo)
 - Add support for VM user groups (janci)
 - Force Shutdown VM from VM list (janci)
