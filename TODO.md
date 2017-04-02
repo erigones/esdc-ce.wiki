@@ -20,6 +20,7 @@
 
 ## Big issues
 
+- Build PFSense image - [inspiration](https://nullworks.wordpress.com/2013/12/19/pfsense-on-smartos-kvm-zone/) (janci)
 - Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data (palo)
 - Add support for VM user groups (janci)
 - Force Shutdown VM from VM list (janci)
