@@ -1,13 +1,11 @@
-## In progress
+## In progress (incoming issue or PR)
 
 - Document disaster recovery procedure (script) for failed headnode scenario (janci)
-  - Restore mgmt VM first (should update itself in DB)
+  - Restore mgmt VM first (should update itself in DB) (dano)
 - Remove settings.VMS_INTERNAL (dano)
-   - How to migrate mgmt VM to another node?
+   - How to migrate mgmt VM to another node? (dano)
 - Improve VM import (create import script and update user guide) (janci)
-   - include image conversion script directly to image server (janci)
-- Improve installer (janci, TBD)
-- PXE zone, Access zone (janci)
+   - include image conversion script directly to image server (janci) - related to #140
 - GUI: /system/{Overview|Maintenance (Update/SSLcert)|Configuration} (dano)
 
 ## Small issues
@@ -21,7 +19,7 @@
 
 ## Big issues
 
-- Upgrade our zones to 2016Q4 (dano)
+- INSTALLER improvements (janci, TBD)
 - Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data (palo)
 - Add support for VM user groups (janci)
 - Force Shutdown VM from VM list (janci)
