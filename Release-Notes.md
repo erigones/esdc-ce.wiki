@@ -1,7 +1,7 @@
 # [2.5](Download#251)
 
-- **Codename: Donaueschingen**
-- **2.5.1 released on**: 2017-03-07
+- Codename: **Donaueschingen**
+- **2.5.1** released on: **2017-03-07**
 
 This release adds compute node monitoring graphs into the API and GUI. CPU, Memory & swap, storage and network graphs are available per each compute node and can be used to determine usage and performance problems on physical servers. There are also several smaller bug fixes and features, including support for Windows 2016.
 
@@ -16,8 +16,8 @@ This release adds compute node monitoring graphs into the API and GUI. CPU, Memo
 
 # [2.4](Download#240)
 
-- **Codename: Schwarzwald**
-- **2.5.1 released on**: 2017-02-22
+- Codename: **Schwarzwald**
+- **2.5.1** released on: **2017-02-22**
 
 This is the first release, which was fully developed as an open source project.  
 The most visible changes are improvements of the UX in the GUI (UI elements are used consistently across the web interface). Furthermore, API now supports SmartOS' `nics.*.allowed_ips` feature. And of course, we released lots of small features and fixes - see changelogs for details.
