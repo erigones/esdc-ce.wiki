@@ -8,6 +8,7 @@
    - include image conversion script directly to image server (janci) - related to #140
 - GUI: /system/{Overview|Maintenance (Update/SSLcert)|Configuration} (dano)
 - INSTALLER improvements (janci, TBD)
+  - allow creating multiple networks, aggregations and nic tags at install time (janci)
 
 ## Small issues
 
@@ -24,7 +25,6 @@
 - Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data (palo)
 - Add support for VM user groups (janci)
 - Force Shutdown VM from VM list (janci)
-- INSTALLER: allow creating multiple networks and aggregations at install time (janci)
 - Replace hostnames with UUIDs in GUI HTML IDs (dano)
 - Switch to vmadm `nics.*.ips` and `nics.*.gateways` attributes (dano, miro)
 - Add metadata column to bulk VM import using xls file (janci)
@@ -52,5 +52,5 @@
 - Add progress bar for VM migration (janci) 
 
 ## Unidentified/NEW issues
-
+- add OVH api support (janci)
 
