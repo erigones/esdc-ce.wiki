@@ -8,7 +8,7 @@
 - Improve VM import (create import script and update user guide) (janci)
    - include image conversion script directly to image server (janci) - related to #140
 - GUI: /system/{Overview|Maintenance (Update/SSLcert)|Configuration} (dano)
-- INSTALLER improvements (janci, TBD)
+- INSTALLER improvements (janci)
   - allow creating multiple networks, aggregations and nic tags at install time (janci)
 
 ## Small issues
