@@ -21,4 +21,6 @@
 
 * [[Building Danube Cloud|building-danube-cloud]]
 
+* [[Python requirements|python-requirements]]
+
 * [[TODO]]
