@@ -1,11 +1,11 @@
-# [2.5](Download#251)
+# [2.5](Download#252)
 
 - Codename: **Donaueschingen**
-- **2.5.1** released on: **2017-03-07**
+- **2.5.2** released on: **2017-04-11**
 
-This release adds compute node monitoring graphs into the API and GUI. CPU, Memory & swap, storage and network graphs are available per each compute node and can be used to determine usage and performance problems on physical servers. There are also several smaller bug fixes and features, including support for Windows 2016.
+This release adds compute node monitoring graphs into the API and GUI. CPU, Memory & swap, storage and network graphs are available per each compute node and can be used to determine usage and performance problems on physical servers. There are also several smaller bug fixes and features, including support for Windows 2016. The 2.5.2 minor release fixes many small bugs mostly related to monitoring and graphs.
 
-### [Download](Download#251)
+### [Download](Download#252)
 
 ### Changelogs
 
