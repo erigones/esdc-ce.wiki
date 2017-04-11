@@ -9,8 +9,8 @@ This release adds compute node monitoring graphs into the API and GUI. CPU, Memo
 
 ### Changelogs
 
-- [esdc-ce - 2.5 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#251-released-on-2017-03-07)
-- [USB image 2.5 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#251-released-on-2017-03-07)
+- [esdc-ce - 2.5 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#252-released-on-2017-04-11)
+- [USB image 2.5 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#252-released-on-2017-04-11)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
 
 
