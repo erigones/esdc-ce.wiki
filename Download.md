@@ -13,6 +13,7 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 # Versions
 
+* [2.5.2](#252)
 * [2.5.1](#251)
 * ~~[2.5.0](#250)~~
 * ~~[2.4.0](#240)~~
@@ -22,20 +23,21 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 * ~~[2.3.0](#230)~~
 
 
-## 2.5.1
+## 2.5.2
 
 [[Release notes|release-notes#25]]
 
 ### Head node USB image
 
-- USB Image: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.5.1.img.gz
-- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.5.1.notes
+- USB Image: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.5.2.img.gz
+- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.5.2.notes
 
 ### Compute node USB image
 
-- USB Image: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.5.1.img.gz
-- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.5.1.notes
+- USB Image: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.5.2.img.gz
+- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.5.2.notes
 
+#### 2.5.1
 #### 2.5.0
 #### 2.4.0
 #### 2.3.3
