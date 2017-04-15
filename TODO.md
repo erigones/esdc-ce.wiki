@@ -1,27 +1,22 @@
 ## In progress (incoming issue or PR)
 
-- Document disaster recovery procedure (script) for failed headnode scenario (janci)
-  - Restore mgmt VM first (should update itself in DB) (dano)
-- Remove settings.VMS_INTERNAL (dano)
-   - How to migrate mgmt VM to another node? (dano)
-   - Re-add node SSH keys to internal VM
-- Improve VM import (create import script and update user guide) (janci)
-   - include image conversion script directly to image server (janci) - related to #140
 - GUI: /system/{Overview|Maintenance (Update/SSLcert)|Configuration} (dano)
-- INSTALLER improvements (janci)
-  - allow creating multiple networks, aggregations and nic tags at install time (janci)
 
 ## Small issues
 
+- How to migrate mgmt VM to another node; How to restore mgmt VM; How to add node SSH keys to internal VMs? (dano)
 - Allow multiple VM replicas (EE, janci, dano)
 - Safe node colors (dano)
 - Add Twilio as SMS provider (ricco)
 - Add 428 HTTP status code into sphinxcontrib-httpdomain (dano)
 - Add AD/LDAP auth support (janci)
 - Improve Sphinx documentation search (palo)
+- Improve VM import (create import script and update user guide) (janci)
+   - include image conversion script directly to image server (janci) - related to #140
 
 ## Big issues
 
+- INSTALLER: allow creating multiple networks, aggregations and nic tags at install time (janci)
 - Build PFSense image - [inspiration](https://nullworks.wordpress.com/2013/12/19/pfsense-on-smartos-kvm-zone/) and [bonus objective](https://github.com/ndejong/pfsense_fauxapi) (janci)
 - Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data (palo)
 - Add support for VM user groups (janci)
