@@ -4,6 +4,7 @@
 
 ## Small issues
 
+- Upgrade mbuffer (dano)
 - How to migrate mgmt VM to another node; How to restore mgmt VM; How to add node SSH keys to internal VMs? (dano)
 - Allow multiple VM replicas (EE, janci, dano)
 - Safe node colors (dano)
