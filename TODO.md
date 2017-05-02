@@ -4,7 +4,7 @@
 
 ## Small issues
 
-- How to migrate mgmt VM to another node; How to restore mgmt VM; How to add node SSH keys to internal VMs? (dano)
+- How to migrate mgmt VM to another node; How to restore mgmt VM; How to add node SSH keys to internal VMs? What about indestructible datasets? (dano)
 - Allow multiple VM replicas (EE, janci, dano)
 - Safe node colors (dano)
 - Add Twilio as SMS provider (ricco)
