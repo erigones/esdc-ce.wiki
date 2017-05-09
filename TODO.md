@@ -1,7 +1,3 @@
-## In progress (incoming issue or PR)
-
-- GUI: /system/{Overview|Maintenance (Update/SSLcert)|Configuration} (dano)
-
 ## Small issues
 
 - Allow multiple VM replicas (EE, janci, dano)
@@ -47,6 +43,7 @@
 - Add progress bar for VM migration (janci)
 - [Fix DELETE /task/(task_id)](https://github.com/erigones/esdc-ce/issues/42) (palo, dano)
 - Document `answers.json` install file (dano)
+- Dashboard (dano)
 
 ## Unidentified/NEW issues
 - add OVH api support (janci)
