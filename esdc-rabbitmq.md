@@ -32,7 +32,7 @@ vim /etc/sysconfig/iptables
 systemctl restart iptables  # allow port 5672 for compute nodes
 
 # in case you use firewalld, ignore above and run commands below:
-firewall-cmd --add-port=6379/tcp --permanent
+firewall-cmd --add-port=5672/tcp --permanent
 firewall-cmd --reload
 ```
 
