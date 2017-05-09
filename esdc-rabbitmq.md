@@ -30,6 +30,10 @@ rabbitmqctl set_permissions -p esdc esdc ".*" ".*" ".*"
 # -A INPUT -m state --state NEW -m tcp -p tcp --dport 5672 -j ACCEPT
 vim /etc/sysconfig/iptables 
 systemctl restart iptables  # allow port 5672 for compute nodes
+
+# in case you use firewalld, ignore above and run commands below:
+firewall-cmd --add-port=6379/tcp --permanent
+firewall-cmd --reload
 ```
 
 
