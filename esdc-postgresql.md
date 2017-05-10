@@ -21,9 +21,9 @@ PgBouncer is a connection pooler.   https://pgbouncer.github.io/
     LC_ALL="en_US.UTF-8"
     /usr/pgsql-9.5/bin/postgresql95-setup initdb
     ```
-- Update `$PATH` for user under which you will install esdc-ce `/home/$USER/.bash_profile` (only changed parameters):
+- Add `/usr/pgsql-9.5/bin` into `$PATH`. You can update `~/.bash_profile` or `~/.bashrc` to make the change persistent:
     ```
-    PATH=$PATH:$HOME/.local/bin:$HOME/bin:/usr/pgsql-9.5/bin
+    PATH="${PATH}:/usr/pgsql-9.5/bin"
     ```
 
 ## Configure
