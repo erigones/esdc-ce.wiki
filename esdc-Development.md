@@ -81,12 +81,12 @@ We may split this projects into smaller microservice-like projects in the future
 
 - **que** namespace: do not import anything from other namespaces here, except the *core* module. This module may depend only on the *core* module in the project.
 
-#### Testing
+### Testing
 
 To handle regressions, there is the [esdc-tests](https://github.com/erigones/esdc-tests) project for API integration tests. Also the standard Django unittest framework may be used.
 It is always welcome to provide tests together with the pull request to demonstrate that a change or new feature works as intended.
 
-### Best practice
+#### Best practice
 
 Due to the nature of project, we prefer to preserve database (and the rest of the environment) between tests. Therefore, tests should clean after themselves and should not behave destructively towards the environment.
 
