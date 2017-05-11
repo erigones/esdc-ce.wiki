@@ -18,7 +18,7 @@ Your workstation will also require some packages to be installed (dependencies f
 - python-devel on Centos/Fedora (python-pip, python-virtualenv, libffi-dev and python-dev in Ubuntu)
 - libffi-devel
 - openssl-devel
-- gcc, make
+- gcc, make, patch
 - libevent and libevent-devel in CentOS/Fedora (libevent-dev in Ubuntu) for gevent
 - PostgreSQL postgresql-devel in CentOS/Fedora (libpq-dev in Ubuntu) for psycopg2
 - zlib-devel and libjpeg-turbo-devel (zlib1g-dev in Ubuntu) for PIL
