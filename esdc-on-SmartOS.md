@@ -42,6 +42,7 @@ vim /opt/zabbix/etc/zabbix_agentd.conf
 zfs create -o mountpoint=/iso zones/iso
 zfs create -o compression=lz4 zones/backups/ds
 zfs create -o compression=lz4 zones/backups/file
+zfs create -o compression=lz4 zones/backups/manifests
 ```
 
 ### 5. Download [System Rescue CD](https://www.system-rescue-cd.org/) into /iso/rescuecd.iso:
