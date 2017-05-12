@@ -6,7 +6,7 @@ This tutorial should get you from zero, to running your own Danube Cloud Communi
 > Head node is the first server in your Danube Cloud data center, every other server is a compute node.
 
 You might have already checked out our [GitHub repository](https://github.com/erigones/esdc-ce/wiki) and found out that the Danube Cloud consists of [many components](https://github.com/erigones/esdc-ce/wiki/Project-Overview).
-DON'T PANIC :) you don't need to assemble the components by yourself, unless you are interested in [contributing or extending Danube Cloud](https://github.com/erigones/esdc-ce/wiki/Contribution-Guide) with your own 
+DON'T PANIC :) you don't need to assemble the components by yourself, unless you are interested in [contributing or extending Danube Cloud](https://github.com/erigones/esdc-ce/wiki/Contribution-Guide) with your own.
 To set up Danube Cloud Head node you will need the following items:
 
 1. One free range physical server (you need to be able to plug in prepared USB installation media)
