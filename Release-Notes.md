@@ -1,11 +1,11 @@
-# [2.5](Download#252)
+# [2.5](Download#253)
 
 - Codename: **Donaueschingen**
 - **2.5.3** released on: **2017-05-16**
 
 This release adds compute node monitoring graphs into the API and GUI. CPU, Memory & swap, storage and network graphs are available per each compute node and can be used to determine usage and performance problems on physical servers. There are also several smaller bug fixes and features, including support for Windows 2016. The 2.5.2 minor release fixes many small bugs mostly related to monitoring and graphs. The 2.5.3 release has added support for restoring service VMs, which is important for a complete disaster recovery of a Danube Cloud installation (assuming that all VMs are backed up).
 
-### [Download](Download#252)
+### [Download](Download#253)
 
 ### Changelogs
 
