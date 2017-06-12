@@ -20,9 +20,13 @@ blabla
 
 blabla
 
-## Part 5: Metadata
+## Part 5: Goodies:
 
-blabla
+### Image creation
+
+### Metadata
+
+### Danube Cloud :)
 
 
 
