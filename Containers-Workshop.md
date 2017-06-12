@@ -20,7 +20,7 @@ blabla
 
 blabla
 
-## Part 5: Goodies:
+## Part 5: Goodies
 
 ### Image creation
 
