@@ -160,7 +160,7 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
 - rollback to snapshot
   - `vmadm rollback-snapshot <vm_uuid> <snapshot_name>`
 - delete a container snapshot
-  - `vmadm delete-snapshot <vm_uuid> <snapshot_name>
+  - `vmadm delete-snapshot <vm_uuid> <snapshot_name>`
 
 ### General ZFS listing
 
