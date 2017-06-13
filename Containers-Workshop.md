@@ -77,8 +77,8 @@ All virtual machines (including containers) are managed via the **`vmadm`** comm
 In order to create a VM (container), we will need to create a JSON-formatted (VM manifest) file with its configuration.
 
 1. create json manifest
-  - Basic example: ###### TODO
-  - Extended example: ###### TODO
+  - Basic example: https://danubecloud.org/files/create_zone.json
+  - Extended example: https://danubecloud.org/files/create_zone_advanced.json
 2. run vmadm
   - `vmadm create -f my_container.json`
 
@@ -105,7 +105,7 @@ All VM settings are documented in `man vmadm`.
   - `vmadm delete <vm_uuid>`
 - update container properties
   - `vmadm update <vm_uuid> -f <update.json>`
-  - Example update.json: #####
+  - Example update.json: https://danubecloud.org/files/update_nic.json
 
 ## Part 3: Inside Containers
 
