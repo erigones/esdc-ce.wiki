@@ -194,8 +194,8 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
 - create a virtual switch (=etherstub)
   - `dladm create-etherstub myswitch0`
 - assign etherstub into vm
-  - `vmadm update <vm_uuid> -f addnic.json`
-  - Example addnic.json: #####
+  - `vmadm update <vm_uuid> -f add_nic.json`
+  - Example add_nic.json: `wget https://danubecloud.org/files/add_nic.json`
   - `vmadm reboot <vm_uuid>`
 
 ### Metadata
