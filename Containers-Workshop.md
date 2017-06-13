@@ -171,7 +171,9 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
 - list filesystems and snapshots of a container
   - `zfs list -t all | grep <vm_uuid>`
 - access to files of specific container snapshot
-  - `######`
+  - from inside container: `ls -l /checkpoints/<snapshot_name>`
+  - from compute node: `ls -l /zones/<vm_uuid>/.zfs/snapshot/vmsnap-<snapshot_name>`
+
 
 ## Part 5: Goodies
 
@@ -183,7 +185,7 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
 - create image from container with clean script before snapshotting
   - `imgadm create -s <local_clean_script> <vm_uuid> name=<new_image_name> version=<version>`
   - `imgadm create -s imgprep.sh b7c38d98-c15c-4416-b42b-5dd74ea6907f name=mycontainer version=1.0.0`
-  - Example imgprep.sh: #######
+  - Example imgprep.sh: `wget https://danubecloud.org/files/imgprep.sh`
 - import created image to local imgadm store (manifest and file)
   - `imgadm install -m mycontainer-1.0.0.imgmanifest -f mycontainer-1.0.0.zfs`
 
