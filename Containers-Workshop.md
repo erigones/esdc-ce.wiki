@@ -7,6 +7,7 @@
 3. [Inside Containers](#part-3-inside-containers)
 4. [ZFS and Snapshots](#part-4-zfs-and-snapshots)
 5. [Goodies](#part-5-goodies)
+6. [Links](#links)
 
 
 ## Part 0: Orientation
