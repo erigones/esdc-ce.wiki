@@ -63,7 +63,7 @@ We will start by importing some base container images. You can use following com
 - get info about local image
   - `imgadm get <image_uuid>`
 
-Images are imported from an image repository. Your SmartOS machine has one (local) image repository configured for the purposes of this workshop.
+Images are imported from an image repository. Your SmartOS machine has one remote image repository configured for the purposes of this workshop.
 
 - list/manage image repositories
    - `imgadm sources`
