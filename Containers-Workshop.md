@@ -15,7 +15,7 @@
 - **You must be connected to the WiFi: `Danube Cloud`**
 - WiFi password: `esdc3000`
 
-You will have to connect to a SmartOS server (compute node) via SSH. The workshop instructor will dedicate one compute node to you or your team. All tasks will be performed on the SmartOS compute node.
+You will have to connect to a SmartOS server (compute node) via SSH. The workshop instructor will dedicate one compute node to you or your team. All tasks will be performed on one of the following SmartOS compute nodes:
 
 <pre>
 node-01          10.100.200.61          login: root/root
