@@ -34,7 +34,7 @@ blabla
   - `vmadm reboot <vm_uuid>`
 - get container properties (json definition)
   - `vmadm get <vm_uuid>`
-- get container nic setting
+- get container network setting
   - `vmadm get <vm_uuid> | json nics`
   - `vmadm get <vm_uuid> | json nics.0.ip`
 
@@ -42,12 +42,12 @@ blabla
 - delete a container
   - `vmadm delete <vm_uuid>`
 - update container properties
-  - `vmadm update <vm_uuid> -f <update.json>
+  - `vmadm update <vm_uuid> -f <update.json>`
   - Example update.json: #####
 
 ## Part 3: Inside Containers
 
-- log into container
+- log into the container
   - `zlogin <vm_uuid>`
   - `zlogin -C <vm_uuid>`
   - `ssh root@$(vmadm get <vm_uuid> | json nics.0.ip)`
@@ -83,6 +83,12 @@ blabla
 - import created image to local imgadm store (manifest and file)
   - `imgadm install -m mycontainer-1.0.0.imgmanifest -f mycontainer-1.0.0.zfs`
 
+### Internal virtual network switch
+- create a virtual switch (=etherstub)
+  - `dladm create-etherstub myswitch0`
+- assign etherstub into vm
+  - 
+
 ### Metadata
 
 ### Danube Cloud :)
@@ -92,21 +98,19 @@ blabla
 ## Terminology
 
 
-- node = compute node
-- compute node: 
-- container = zone
-- zone:
-- VM:
-- image:
-- pool = storage = zpool
-- zpool:
-
+- node = compute node = physical server with SmartOS installed
+- container = zone = virtualized environment created using `vmadm`
+- VM = virtual machine (means zone/container or full KVM virtual machine)
+- image = preinstalled OS
+- pool = storage = zpool = a group of disks (with RAID or single disk) managed by ZFS filesystem
+- etherstub = internal virtual switch without access to physical network that can interconnect containers
 
 ## Links
 
-- Danube Cloud compute node (ErigonOS/SmartOS) Troubleshooting: https://docs.danubecloud.org/user-guide/erigonos/index.html
 - Danube Cloud User Guide: https://docs.danubecloud.org
 - Danube Cloud Quick Start Guide: https://github.com/erigones/esdc-ce/wiki/Quick-Start
 - Danube Cloud Community Edition homepage: https://danubecloud.org/
 - Danube Cloud Enterprise Edition homepage: https://danubecloud.com/
 - Danube Cloud Development and Contributing: https://github.com/erigones/esdc-ce/wiki/Development
+- Danube Cloud compute node (ErigonOS/SmartOS) Troubleshooting: https://docs.danubecloud.org/user-guide/erigonos/index.html
+- SmartOS vmadm examples: https://wiki.smartos.org/display/DOC/Using+vmadm+to+manage+virtual+machines
