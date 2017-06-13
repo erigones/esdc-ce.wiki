@@ -185,7 +185,7 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
 - create another VM manifest with following properties updated:
    - `"brand": "lx"`,
    - `"image_uuid": "<lx-dataset image>"`,
-   - `"kernel_version" :""`,
+   - `"kernel_version" :"4.2"`,
    - IP address
 - create VM using `vmadm create -f ...`
 
