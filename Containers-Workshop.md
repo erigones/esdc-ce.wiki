@@ -2,7 +2,23 @@
 
 ## Part 0: Orientation
 
-blabla
+<pre>
+node-01          10.100.200.61          login: root/root
+node-02          10.100.200.71          login: root/root
+node-03          10.100.200.81          login: root/root
+node-04          10.100.200.91          login: root/root
+node-05          10.100.200.101         login: root/root
+node-06          10.100.200.111         login: root/root
+node-07          10.100.200.121         login: root/root
+node-08          10.100.200.131         login: root/root
+node-09          10.100.200.141         login: root/root
+node-10          10.100.200.151         login: root/root
+node-11          10.100.200.161         login: root/root
+node-12          10.100.200.171         login: root/root
+node-13          10.100.200.181         login: root/root
+node-14          10.100.200.191         login: root/root
+node-15          10.100.200.201         login: root/root
+</pre>
 
 ## Part 1: Container Images
 
@@ -87,7 +103,9 @@ blabla
 - create a virtual switch (=etherstub)
   - `dladm create-etherstub myswitch0`
 - assign etherstub into vm
-  - 
+  - `vmadm update <vm_uuid> -f addnic.json`
+  - Example addnic.json: #####
+  - `vmadm reboot <vm_uuid>`
 
 ### Metadata
 
@@ -96,7 +114,6 @@ blabla
 
 
 ## Terminology
-
 
 - node = compute node = physical server with SmartOS installed
 - container = zone = virtualized environment created using `vmadm`
