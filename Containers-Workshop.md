@@ -117,7 +117,6 @@ All VM settings are documented in `man vmadm`.
 
 - log into the container, one of:
   - `zlogin <vm_uuid>`
-  - `zlogin -C <vm_uuid>`
   - `ssh root@$(vmadm get <vm_uuid> | json nics.0.ip)`
 
 ### Package management
