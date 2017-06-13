@@ -212,7 +212,28 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
 
 ### Metadata
 
-TODO
+VM metadata is a simple yet powerful functionality used to pass information from the compute node to the VM (container/KVM) and vice versa.
+
+- VM metadata are configured via the VM manifest property `customer_metadata` on the compute node:
+  - VM manifest:
+    ```
+    {
+     ...
+     "customer_metadata": {
+        "install_packages": "nginx,mariadb,zsh",
+        "info": "blabla"
+     }
+    }
+    ```
+  - update metadata on an already existent VM:
+    - `echo '{ "set_customer_metadata": {"foo": "bar"} }' | vmadm update <vm_uuid>`
+
+- Inside a VM you can use the [mdata-client](https://github.com/joyent/mdata-client) tools to list, read, set and delete VM metadata:
+  - `mdata-list`
+  - `mdata-get <key>`
+  - `mdata-delete <key>`
+  - `mdata-put <key> <value>`
+    - The `mdata-put` and `mdata-delete` operations will update the VM manifest on the node (`vmadm get <vm_uuid>`) 
 
 ### Danube Cloud :)
 
