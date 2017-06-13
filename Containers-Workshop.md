@@ -2,6 +2,11 @@
 
 ## Part 0: Orientation
 
+- **You must be connected to the WiFi: `Danube Cloud`**
+- WiFi password: `esdc3000`
+
+You will have to connect to a SmartOS server (compute node) via SSH. The workshop instructor will dedicate one compute node to you or your team. All tasks will be performed on the SmartOS compute node.
+
 <pre>
 node-01          10.100.200.61          login: root/root
 node-02          10.100.200.71          login: root/root
@@ -20,27 +25,57 @@ node-14          10.100.200.191         login: root/root
 node-15          10.100.200.201         login: root/root
 </pre>
 
+### Terminology
+
+- node = compute node = physical server with SmartOS installed
+- container = zone = virtualized environment created using `vmadm`
+- VM = virtual machine (means both, zone/container or full KVM virtual machine); VM types:
+    - OS type = container/zone running SmartOS (SunOS) inside
+    - LX type = container/zone running Linux
+    - KVM = standard virtual machine (full HW virtualization)
+- image = preinstalled OS
+- pool = storage = zpool = a group of disks (with RAID or single disk) managed by ZFS filesystem
+- etherstub = internal virtual switch without access to physical network that can interconnect containers
+- VM manifest = VM configuration in JSON format
+
+
 ## Part 1: Container Images
+
+We will start by importing some base container images. You can use following commands to work with images on a SmartOS system:
 
 - list all local OS images (empty at first)
   - `imgadm list`
 - list remote OS images
   - `imgadm avail`
+  - `imgadm avail type=zone-dataset` - **We will use zone-dataset type images**
 - import remote image
   - `imgadm import <image_uuid>`
 - get info about local image
   - `imgadm get <image_uuid>`
 
+Images are imported from an image repository. Your SmartOS machine has one (local) image repository configured for the purposes of this workshop.
+
+- list/manage image repositories
+   - `imgadm sources`
+
 ## Part 2: Containers Management
 
+All virtual machines (including containers) are managed via the **`vmadm`** command.
+
 ### Creating containers
-- create json manifest
-  - Basic example: ######
-  - Extended example: ######
-- run vmadm
+
+In order to create a VM (container), we will need to create a JSON-formatted (VM manifest) file with its configuration.
+
+1. create json manifest
+  - Basic example: ###### TODO
+  - Extended example: ###### TODO
+2. run vmadm
   - `vmadm create -f my_container.json`
 
+All VM settings are documented in `man vmadm`.
+
 ### Listing containers
+
 - list all containers (with vm uuid)
   - `vmadm list`
 - start/stop/reboot container
@@ -48,13 +83,14 @@ node-15          10.100.200.201         login: root/root
   - `vmadm stop <vm_uuid>`
   - `vmadm stop -f <vm_uuid>`
   - `vmadm reboot <vm_uuid>`
-- get container properties (json definition)
+- get container properties (json manifest)
   - `vmadm get <vm_uuid>`
 - get container network setting
   - `vmadm get <vm_uuid> | json nics`
   - `vmadm get <vm_uuid> | json nics.0.ip`
 
 ### Changing containers
+
 - delete a container
   - `vmadm delete <vm_uuid>`
 - update container properties
@@ -63,23 +99,45 @@ node-15          10.100.200.201         login: root/root
 
 ## Part 3: Inside Containers
 
-- log into the container
+- log into the container, one of:
   - `zlogin <vm_uuid>`
   - `zlogin -C <vm_uuid>`
   - `ssh root@$(vmadm get <vm_uuid> | json nics.0.ip)`
 
-- package management
-  - pkgin 
+### Package management
+
+Packages on a SmartOS zone are managed using the `pkgin` command.
+
+- list installed packages
+  - `pkgin list` 
+- find package name
+  - `pkgin search <pattern>` - search for a package
+  - `pkgin avail` - list all available package
+- install package
+  - `pkgin install <package>`
+      - e.g.: `pkgin install nginx`
+- remove package
+  - `pkgin remove <package>`
+- update package DB and packages
+  - `pkgin update` - update pkgin DB
+  - `pkgin upgrade <package>` - upgrade package
+
+
+### Service management
 
 ## Part 4: ZFS and snapshots
 
 ### Snapshots of containers
+
 - create container snapshot
   - `vmadm create-snapshot <vm_uuid> <snapshot_name>`
 - rollback to snapshot
   - `vmadm rollback-snapshot <vm_uuid> <snapshot_name>`
+- delete a container snapshot
+  - `vmadm delete-snapshot <vm_uuid> <snapshot_name>
 
 ### General ZFS listing
+
 - list all zfs filesystems
   - `zfs list`
 - list all snapshots in system
@@ -92,6 +150,7 @@ node-15          10.100.200.201         login: root/root
 ## Part 5: Goodies
 
 ### Image creation
+
 - create image from container
   - `imgadm create <vm_uuid> name=<new_image_name> version=<version>`
   - `imgadm create b7c38d98-c15c-4416-b42b-5dd74ea6907f name=mycontainer version=1.0.0`
@@ -103,6 +162,7 @@ node-15          10.100.200.201         login: root/root
   - `imgadm install -m mycontainer-1.0.0.imgmanifest -f mycontainer-1.0.0.zfs`
 
 ### Internal virtual network switch
+
 - create a virtual switch (=etherstub)
   - `dladm create-etherstub myswitch0`
 - assign etherstub into vm
@@ -112,18 +172,11 @@ node-15          10.100.200.201         login: root/root
 
 ### Metadata
 
+TODO
+
 ### Danube Cloud :)
 
-
-
-## Terminology
-
-- node = compute node = physical server with SmartOS installed
-- container = zone = virtualized environment created using `vmadm`
-- VM = virtual machine (means zone/container or full KVM virtual machine)
-- image = preinstalled OS
-- pool = storage = zpool = a group of disks (with RAID or single disk) managed by ZFS filesystem
-- etherstub = internal virtual switch without access to physical network that can interconnect containers
+Demo.
 
 ## Links
 
