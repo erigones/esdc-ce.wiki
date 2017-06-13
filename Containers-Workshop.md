@@ -131,8 +131,19 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
   - `pkgin update` - update pkgin DB
   - `pkgin upgrade <package>` - upgrade package
 
+- **NOTE:** Packages are installed into the `/opt/local` prefix. For all packages installed via pkgin, the configuration folder is located in `/opt/local/etc`.
 
 ### Service management
+
+- list system services
+  - `svcs` - list online services
+  - `svcs -a` - show all services
+  - `svcs -x` - display services in problem state
+- start/stop services
+  - `svcadm enable <service_name>`
+  - `svcadm disable <service_name>`
+  - `svcadm restart <service_name>`
+
 
 ## Part 4: ZFS and snapshots
 
@@ -196,3 +207,4 @@ Demo.
 - Danube Cloud Development and Contributing: https://github.com/erigones/esdc-ce/wiki/Development
 - Danube Cloud compute node (ErigonOS/SmartOS) Troubleshooting: https://docs.danubecloud.org/user-guide/erigonos/index.html
 - SmartOS vmadm examples: https://wiki.smartos.org/display/DOC/Using+vmadm+to+manage+virtual+machines
+- Linux to SmartOS Cheat Sheet: https://wiki.smartos.org/display/DOC/The+Linux-to-SmartOS+Cheat+Sheet
