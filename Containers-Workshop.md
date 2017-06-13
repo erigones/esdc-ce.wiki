@@ -228,7 +228,7 @@ VM metadata is a simple yet powerful functionality used to pass information from
   - update metadata on an already existent VM:
     - `echo '{ "set_customer_metadata": {"foo": "bar"} }' | vmadm update <vm_uuid>`
 
-- Inside a VM you can use the [mdata-client](https://github.com/joyent/mdata-client) tools to list, read, set and delete VM metadata:
+- inside a VM you can use the [mdata-client](https://github.com/joyent/mdata-client) tools to list, read, set and delete VM metadata:
   - `mdata-list`
   - `mdata-get <key>`
   - `mdata-delete <key>`
