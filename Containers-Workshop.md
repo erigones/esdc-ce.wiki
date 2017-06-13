@@ -57,7 +57,7 @@ We will start by importing some base container images. You can use following com
   - `imgadm list`
 - list remote OS images
   - `imgadm avail`
-  - `imgadm avail type=zone-dataset` - **We will use zone-dataset type images**
+  - `imgadm avail type=zone-dataset` - **We will use type=zone-dataset images**
 - import remote image
   - `imgadm import <image_uuid>`
 - get info about local image
