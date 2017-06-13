@@ -1,5 +1,14 @@
 # Danube Cloud Containers Workshop
 
+0. [Orientation](#part-0-orientation)
+   - [Terminology](#terminology)
+1. [Container Images](#part-1-container-images)
+2. [Container Management](#part-2-container-management)
+3. [Inside Containers](#part-3-inside-containers)
+4. [ZFS and Snapshots](#part-4-zfs-and-snapshots)
+5. [Goodies](#part-5-goodies)
+
+
 ## Part 0: Orientation
 
 - **You must be connected to the WiFi: `Danube Cloud`**
@@ -58,7 +67,7 @@ Images are imported from an image repository. Your SmartOS machine has one (loca
 - list/manage image repositories
    - `imgadm sources`
 
-## Part 2: Containers Management
+## Part 2: Container Management
 
 All virtual machines (including containers) are managed via the **`vmadm`** command.
 
