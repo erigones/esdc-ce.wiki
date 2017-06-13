@@ -68,6 +68,9 @@ node-15          10.100.200.201         login: root/root
   - `zlogin -C <vm_uuid>`
   - `ssh root@$(vmadm get <vm_uuid> | json nics.0.ip)`
 
+- package management
+  - pkgin 
+
 ## Part 4: ZFS and snapshots
 
 ### Snapshots of containers
