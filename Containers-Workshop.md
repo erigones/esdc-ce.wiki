@@ -78,8 +78,13 @@ In order to create a VM (container), we will need to create a JSON-formatted (VM
 
 1. create json manifest
     - Basic example: `wget https://danubecloud.org/files/create_zone.json`
-    - Extended example: `wget https://danubecloud.org/files/create_zone_advanced.json`
-2. run vmadm
+    - Extended example: `wget https://danubecloud.org/files/create_zone_advanced.json
+2. edit json manifest using your favorite editor (vim, joe, nano):
+    - `vim create_zone.json`
+        - At least change the IP address in the nics property.
+        - **NOTE:** You can **only** use eight IP address immediately following the IP address of your node
+            - e.g. node:`10.100.200.81`, usable IP addresses:`10.100.200.82 - 10.100.200.89`
+3. run vmadm
     - `vmadm create -f my_container.json`
 
 All VM settings are documented in `man vmadm`.
