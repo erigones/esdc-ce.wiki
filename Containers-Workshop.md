@@ -177,6 +177,17 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
 
 ## Part 5: Goodies
 
+### Linux containers
+
+- choose and import an LX image
+   - `imgadm avail type=lx-dataset`
+   - `imgadm import <image_uuid>`
+- create another VM manifest with following properties updated:
+   - `"brand": "lx"`,
+   - `"image_uuid": "<lx-dataset image>"`,
+   - IP address
+- create VM using `vmadm create -f ...`
+
 ### Image creation
 
 - create image from container
