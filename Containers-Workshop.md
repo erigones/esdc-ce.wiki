@@ -111,7 +111,7 @@ All VM settings are documented in `man vmadm`.
   - `vmadm delete <vm_uuid>`
 - update container properties
   - `vmadm update <vm_uuid> -f <update.json>`
-  - Example update.json: https://danubecloud.org/files/update_nic.json
+  - Example update.json: `wget https://danubecloud.org/files/update_nic.json`
 
 ## Part 3: Inside Containers
 
