@@ -210,7 +210,7 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
   - Example add_nic.json: `wget https://danubecloud.org/files/add_nic.json`
   - `vmadm reboot <vm_uuid>`
 
-### Metadata
+### VM metadata
 
 VM metadata is a simple yet powerful functionality used to pass information from the compute node to the VM (container/KVM) and vice versa.
 
