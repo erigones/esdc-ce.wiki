@@ -60,6 +60,7 @@ We will start by importing some base container images. You can use following com
   - `imgadm avail type=zone-dataset` - **We will use type=zone-dataset images**
 - import remote image
   - `imgadm import <image_uuid>`
+    - e.g. `imgadm import f2f58063-7ee2-4d48-8904-d55bddbc601f`
 - get info about local image
   - `imgadm get <image_uuid>`
 
@@ -78,7 +79,7 @@ In order to create a VM (container), we will need to create a JSON-formatted (VM
 
 1. create json manifest
     - Basic example: `wget https://danubecloud.org/files/create_zone.json`
-    - Extended example: `wget https://danubecloud.org/files/create_zone_advanced.json
+    - Extended example: `wget https://danubecloud.org/files/create_zone_advanced.json`
 2. edit json manifest using your favorite editor (vim, joe, nano):
     - `vim create_zone.json`
         - At least change the IP address in the nics property.
