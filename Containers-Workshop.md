@@ -27,35 +27,48 @@ blabla
 ### Listing containers
 - list all containers (with vm uuid)
   - `vmadm list`
+- start/stop/reboot container
+  - `vmadm start <vm_uuid>`
+  - `vmadm stop <vm_uuid>`
+  - `vmadm stop -f <vm_uuid>`
+  - `vmadm reboot <vm_uuid>`
 - get container properties (json definition)
-  - 
+  - `vmadm get <vm_uuid>`
 - get container nic setting
   - `vmadm get <vm_uuid> | json nics`
   - `vmadm get <vm_uuid> | json nics.0.ip`
 
+### Changing containers
+- delete a container
+  - `vmadm delete <vm_uuid>`
+- update container properties
+  - `vmadm update <vm_uuid> -f <update.json>
+  - Example update.json: #####
+
 ## Part 3: Inside Containers
 
-- login into container
+- log into container
   - `zlogin <vm_uuid>`
-  - `zlogin `
+  - `zlogin -C <vm_uuid>`
+  - `ssh root@$(vmadm get <vm_uuid> | json nics.0.ip)`
 
-## Part 4: ZFS
+## Part 4: ZFS and snapshots
+
+### Snapshots of containers
+- create container snapshot
+  - `vmadm create-snapshot <vm_uuid> <snapshot_name>`
+- rollback to snapshot
+  - `vmadm rollback-snapshot <vm_uuid> <snapshot_name>`
+
 ### General ZFS listing
 - list all zfs filesystems
   - `zfs list`
 - list all snapshots in system
   - `zfs list -t snapshots`
-- list filesystem and snapshots for specific container
+- list filesystems and snapshots of a container
   - `zfs list -t all | grep <vm_uuid>`
-
-### Snapshots of containers
-- create container snapshot
-  - `imgadm create <vm_uuid> name=<new_image_name> version=<version>`
-  - `imgadm create b7c38d98-c15c-4416-b42b-5dd74ea6907f name=mycontainer version=1.0.0`
-- create container snapshot with clean script
-  - `imgadm create -s <local_clean_script> <vm_uuid> name=<new_image_name> version=<version>`
-  - `imgadm create -s imgprep.sh b7c38d98-c15c-4416-b42b-5dd74ea6907f name=mycontainer version=1.0.0`
-  - Example imgprep.sh: #######
+- access to files of specific container snapshot
+  - `######`
 
 ## Part 5: Goodies
 
