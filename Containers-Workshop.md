@@ -37,16 +37,16 @@ node-15          10.100.200.201         login: root/root
 
 ### Terminology
 
-- node = compute node = physical server with SmartOS installed
-- container = zone = virtualized environment created using `vmadm`
-- VM = virtual machine (means both, zone/container or full KVM virtual machine); VM types:
-    - OS type = container/zone running SmartOS (SunOS) inside
-    - LX type = container/zone running Linux
-    - KVM = standard virtual machine (full HW virtualization)
-- image = preinstalled OS
-- pool = storage = zpool = a group of disks (with RAID or single disk) managed by ZFS filesystem
-- etherstub = internal virtual switch without access to physical network that can interconnect containers
-- VM manifest = VM configuration in JSON format
+- **node = compute node** = physical server with SmartOS installed
+- **container = zone** = virtualized environment created using `vmadm`
+- **VM = virtual machine** (means both, zone/container or full KVM virtual machine); VM types:
+    - *OS type* = container/zone running SmartOS (SunOS) inside
+    - *LX type* = container/zone running Linux
+    - *KVM* = standard virtual machine (full HW virtualization)
+- **image** = preinstalled OS
+- **pool = storage = zpool** = a group of disks (with RAID or single disk) managed by ZFS filesystem
+- **etherstub** = internal virtual switch without access to physical network that can interconnect containers
+- **VM manifest** = VM configuration in JSON format
 
 
 ## Part 1: Container Images
