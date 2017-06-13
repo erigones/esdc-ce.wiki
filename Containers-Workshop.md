@@ -74,7 +74,7 @@ All virtual machines (including containers) are managed via the **`vmadm`** comm
 
 ### Creating containers
 
-In order to create a VM (container), we will need to create a JSON-formatted (VM manifest) file with its configuration.
+In order to create a VM (container), we will need to create a JSON-formatted (VM manifest) file with the VM's configuration.
 
 1. create json manifest
   - Basic example: https://danubecloud.org/files/create_zone.json
