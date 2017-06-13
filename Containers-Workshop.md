@@ -86,7 +86,7 @@ In order to create a VM (container), we will need to create a JSON-formatted (VM
         - **NOTE:** You can **only** use eight IP address immediately following the IP address of your node;
             - e.g. node:`10.100.200.81`, usable IP addresses:`10.100.200.82 - 10.100.200.89`
 3. run vmadm
-    - `vmadm create -f my_container.json`
+    - `vmadm create -f create_zone.json`
 
 All VM settings are documented in `man vmadm`.
 
