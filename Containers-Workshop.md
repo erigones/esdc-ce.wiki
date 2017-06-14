@@ -182,6 +182,7 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
 - choose and import an LX image
    - `imgadm avail type=lx-dataset`
    - `imgadm import <image_uuid>`
+      - e.g. `imgadm import e74a9cd0-f2d0-11e6-8b69-b3acf2ef87f7 # debian-8`
 - create another VM manifest with following properties updated:
    - `"brand": "lx"`,
    - `"image_uuid": "<lx-dataset image>"`,
