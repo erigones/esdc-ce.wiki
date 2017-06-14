@@ -167,7 +167,7 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
 - list all zfs filesystems
   - `zfs list`
 - list all snapshots in system
-  - `zfs list -t snapshots`
+  - `zfs list -t snapshot`
 - list filesystems and snapshots of a container
   - `zfs list -t all | grep <vm_uuid>`
 - access to files of specific container snapshot
