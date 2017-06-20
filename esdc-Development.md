@@ -75,11 +75,13 @@ DEBUG = True
 
 ### Imports and Dependencies
 
-We may split this projects into smaller microservice-like projects in the future. Because of that, it is important to keep some parts (modules) separated.
+We may split this project into smaller microservice-like projects in the future. Because of that, it is important to keep some parts (modules) separated.
 
 - **core** namespace: do not import anything from other namespaces here. This module should not depend on any other module in the project.
 
 - **que** namespace: do not import anything from other namespaces here, except the *core* module. This module may depend only on the *core* module in the project.
+
+- **Django models**: do not import *api*, *gui* and other high-level functions/classes in models.
 
 ## Testing
 
