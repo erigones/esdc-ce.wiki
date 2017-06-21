@@ -96,3 +96,34 @@ The unittest-based tests are usually run with the following command:
 ```
     bin/ctl.sh test --keepdb
 ```
+You have to alter your local_settings.py so that database configuration contain the following line:
+```
+        'TEST': {'NAME': 'esdc'}
+```
+For example:
+```
+DATABASES = {
+    'esdc': {
+        'ENGINE': 'transaction_hooks.backends.postgresql_psycopg2',
+        'NAME': 'esdc',
+        'USER': 'esdc',
+        'PASSWORD': 'asfNASFlakfnlaf',
+        'HOST': '127.0.0.1',
+        'PORT': '6432',
+        'TEST': {
+            'NAME': 'esdc'
+        }
+    },
+    'pdns': {
+        'ENGINE': 'transaction_hooks.backends.postgresql_psycopg2',
+        'NAME': 'pdns',
+        'USER': 'esdc',
+        'PASSWORD': 'AFnaLKNGalknfslkfn',
+        'HOST': '127.0.0.1',
+        'PORT': '6432',
+        'TEST': {
+            'NAME': 'pdns'
+        }
+    },
+}
+```
