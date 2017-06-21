@@ -90,7 +90,7 @@ It is always welcome to provide tests together with the pull request to demonstr
 
 ### Best practice
 
-Due to the nature of project, we prefer to preserve database (and the rest of the environment) between tests. Therefore, tests should clean after themselves and should not behave destructively towards the environment.
+Due to the nature of project, we prefer to preserve the database (and the rest of the environment) between tests. Therefore, tests should clean after themselves and should not behave destructively towards the environment.
 
 The unittest-based tests are usually run with the following command:
 ```
@@ -127,3 +127,4 @@ DATABASES = {
     },
 }
 ```
+Yes, this is your local development environment, not ad-hoc created testing environment that you are using to run tests. For example zabbix api is not mocked so the tests are really communicating with it.
