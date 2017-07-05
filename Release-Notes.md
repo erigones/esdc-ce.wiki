@@ -55,7 +55,7 @@ The most visible changes are improvements of the UX in the GUI (UI elements are 
 
 # [2.3](Download#233)
 
-- Codename: **<none>**
+- Codename: **none**
 - Platform: 20161111T125226Z
 - **2.3.3** released on: **2017-02-04**
 - 2.3.2 released on: 2016-12-17
