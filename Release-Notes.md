@@ -53,7 +53,7 @@ The most visible changes are improvements of the UX in the GUI (UI elements are 
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
 
 
-# [2.3]](Download#233)
+# [2.3](Download#233)
 
 - Codename: **<none>**
 - Platform: 20161111T125226Z
