@@ -4,9 +4,16 @@
 - Platform: 20170624T192838Z (upstream/release-20170622)
 - **2.6.0** released on: **TBD**
 
-This version is not yet released and is currently in an alpha stage (finishing development and started testing).
+This version is not yet released and is currently in an beta stage (finished development and started testing).
 
-### ~~[Download](Download#260)~~
+The 2.6.0 release includes an updated SmartOS platform image, which has many new features: new installer (NTP server option, admin vlan ID, configuration of other NIC tags), new network boot options and updated pkgsrc release (2016Q4). Our changes to the SmartOS platform were refactored in a way that should allow us to merge upstream releases more easily. 
+
+The Danube Cloud web management portal received new interesting features such as: comparative VM graphs per compute node (CPU, memory, disk), customizable shutdown timeout for KVM guests, ability to disable reservation of replicated VM resources, as well as experimental support Linux zones.
+
+The monitoring (Zabbix) synchronization code was completely refactored for potential future support of another monitoring backends. The Zabbix backend now synchronizes users and user groups from the Danube Cloud management to the Zabbix server, which is a necessary precondition for future integration of alerting configuration.
+
+
+### [Download](Download#260)
 
 ### Changelogs
 
