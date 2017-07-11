@@ -1,6 +1,6 @@
 # [2.6](Download#260)
 
-- Codename: **TBD**
+- Codename: **Tuttlingen**
 - Platform: 20170624T192838Z (upstream/release-20170622)
 - **2.6.0** released on: **TBD**
 
@@ -62,7 +62,7 @@ The most visible changes are improvements of the UX in the GUI (UI elements are 
 
 # [2.3](Download#233)
 
-- Codename: **none**
+- Codename: **Erigones SDDC -> Danube Cloud**
 - Platform: 20161111T125226Z
 - **2.3.3** released on: **2017-02-04**
 - 2.3.2 released on: 2016-12-17
