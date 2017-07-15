@@ -44,7 +44,3 @@
 - [Fix DELETE /task/(task_id)](https://github.com/erigones/esdc-ce/issues/42) (palo, dano)
 - Document `answers.json` install file (dano)
 - Dashboard (dano)
-
-## Unidentified/NEW issues
-- add OVH api support (janci)
-
