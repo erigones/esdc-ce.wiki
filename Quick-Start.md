@@ -31,7 +31,7 @@ However, any reasonably new server should work.
 
 _We assume you are using a Linux machine to prepare the bootable USB drive. To prepare the bootable USB drive on different operating systems check our [USB preparation guide](https://docs.danubecloud.org/user-guide/install/before.html#creating-a-bootable-usb-flash-drive)._  
 
-First download the latest First compute node (hn) image from <http://download.erigones.org/esdc/usb/stable/>. 
+First, download the latest First compute node (hn) image from <http://download.erigones.org/esdc/usb/stable/>. 
 Note that First compute node images have a `esdc-ce-hn-*` prefix as opposed to normal Compute nodes, which are denoted by `esdc-ce-cn-*`.
 
 ```
