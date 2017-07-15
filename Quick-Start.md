@@ -9,7 +9,7 @@ You might have already checked out our [GitHub repository](https://github.com/er
 DON'T PANIC :) you don't need to assemble the components by yourself, unless you are interested in [contributing or extending Danube Cloud](https://github.com/erigones/esdc-ce/wiki/Contribution-Guide) with your own.
 To set up a Danube Cloud compute node you will need the following items:
 
-1. One free range physical server (you need to be able to plug in prepared USB installation media)
+1. One free range physical server connected to a network (NTP, DNS)
 2. USB drive with at least 4GB capacity
 3. First compute node image
 4. Configuration information for your new Compute node (see list below)
@@ -23,6 +23,7 @@ However, any reasonably new server should work.
 - **CPU**: Intel with VT-x and EPT support
 - **RAM**: minimum of 4GB
 - **Hard drives**: SSD, SAS, SATA. Preferably without any hardware RAID (ZFS likes to have direct access to disks).
+- **Network**: internet connection or access to your local DNS and NTP server (advanced installation)
 
 
 ## USB drive preparation
@@ -30,8 +31,8 @@ However, any reasonably new server should work.
 
 _We assume you are using a Linux machine to prepare the bootable USB drive. To prepare the bootable USB drive on different operating systems check our [USB preparation guide](https://docs.danubecloud.org/user-guide/install/before.html#creating-a-bootable-usb-flash-drive)._  
 
-First download the latest Head node image from <http://download.erigones.org/esdc/usb/stable/>. 
-Note that Head node images have a `esdc-ce-hn-*` prefix as opposed to Compute nodes, which are denoted by `esdc-ce-cn-*`.
+First download the latest First compute node (hn) image from <http://download.erigones.org/esdc/usb/stable/>. 
+Note that First compute node images have a `esdc-ce-hn-*` prefix as opposed to normal Compute nodes, which are denoted by `esdc-ce-cn-*`.
 
 ```
 $ wget http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-latest.img.gz
@@ -51,19 +52,18 @@ This may take a while.
 ## Installation
 
 Once the `dd` command has finished copying the image, take the USB to your server, plug it in and start/restart the server.
-You will be greeted with a GRUB boot menu. Select the first option. Next you will enter the configuration dialog, where you will be asked to provide Head node configuration information.
+You will be greeted with a GRUB boot menu. Select the first option. Next you will enter the configuration dialog, where you will be asked to provide compute node node configuration information.
 
->In case you are re-installing a server with Danube Cloud or SmartOS, you should read the [re-installation section in our User Guide](https://docs.danubecloud.org/user-guide/install/before.html#head-or-compute-node-factory-reset).
+>In case you are re-installing a server with Danube Cloud or SmartOS, you should read the [re-installation section in our User Guide](https://docs.danubecloud.org/user-guide/install/before.html#compute-node-factory-reset).
 
 
 ### Configuration
 
 - **Data Center name**: name of your data center
-- **Network card**: which interface will be used for [admin network](https://docs.danubecloud.org/user-guide/install/before.html#preparing-your-network-infrastructure)
-- **Admin Network IP**: IP of the Head Node on admin network
-- **Admin Network mask**: size of you admin network
+- **Network card**: which interface will be used for the [admin network](https://docs.danubecloud.org/user-guide/install/before.html#preparing-your-network-infrastructure)
+- **Admin Network IP**: IP of the compute node on the admin network
+- **Admin Network mask**: size of your admin network
 - **Default gateway**: default gateway on your admin network  
-- **DNS servers**: your DNS servers (e.g.: 8.8.8.8)
 - **Domain name**: the domain name of your compute node
 - **Default DNS search domain**: usually the same as your domain name  
 - **Management IP**: IP address of the management VM
@@ -73,7 +73,7 @@ You will be greeted with a GRUB boot menu. Select the first option. Next you wil
 
 
 
-> During installation you will be asked whether to install to HDD or not. The HDD configuration is out of the scope of this quick-start guide. Please consult the official [User Guide for more information](https://docs.danubecloud.org/user-guide/install/head-node.html).
+> During installation you will be asked whether to install to HDD or not. The HDD configuration is out of the scope of this quick-start guide. Please consult the official [User Guide for more information](https://docs.danubecloud.org/user-guide/install/compute-node.html).
 
 
 ## Post-installation
