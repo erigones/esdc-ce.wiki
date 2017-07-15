@@ -63,12 +63,11 @@ You will be greeted with a GRUB boot menu. Select the first option. Next you wil
 - **Network card**: which interface will be used for the [admin network](https://docs.danubecloud.org/user-guide/install/before.html#preparing-your-network-infrastructure)
 - **Admin Network IP**: IP of the compute node on the admin network
 - **Admin Network mask**: size of your admin network
-- **Default gateway**: default gateway on your admin network  
-- **Domain name**: the domain name of your compute node
-- **Default DNS search domain**: usually the same as your domain name  
-- **Management IP**: IP address of the management VM
-- **Configuration master password**: will be required during compute node installation
+- **Default gateway**: default gateway on your admin network
 - **Disk pool configuration**: [Configuration of the main zpool](https://docs.danubecloud.org/user-guide/storage/storage_redundancy.html) (called *zones*)
+- **System hostname**: server FQDN
+- **Management IP**: IP address of the management VM
+- **Configuration master password**: will be required during installation of other compute nodes
 - **Administrator's email address**:
 
 
