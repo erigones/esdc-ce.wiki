@@ -17,10 +17,10 @@ To set up a Danube Cloud compute node you will need the following items:
 ## Physical server
 
 
-Before you start you should check your hardware against our [requirements](https://docs.danubecloud.org/user-guide/install/requirements.html) and [HW compatibility list](https://docs.danubecloud.org/user-guide/_downloads/hcl.html).
+Before you start, you should check your hardware against our [requirements](https://docs.danubecloud.org/user-guide/install/requirements.html) and [HW compatibility list](https://docs.danubecloud.org/user-guide/_downloads/hcl.html).
 However, any reasonably new server should work.
 
-- **CPU**: Intel with VT-x and EPT support
+- **CPU**: Intel x86 with VT-x and EPT support
 - **RAM**: minimum of 4GB
 - **Hard drives**: SSD, SAS, SATA. Preferably without any hardware RAID (ZFS likes to have direct access to disks).
 - **Network**: internet connection or access to your local DNS and NTP server (advanced installation)
