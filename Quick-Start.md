@@ -22,7 +22,7 @@ However, any reasonably new server should work.
 
 - **CPU**: Intel x86 with VT-x and EPT support
 - **RAM**: minimum of 4GB
-- **Hard drives**: SSD, SAS, SATA. Preferably without any hardware RAID (ZFS likes to have direct access to disks).
+- **Hard drives**: SSD, SAS, SATA. Preferably without any hardware RAID (ZFS likes to have direct access to disks)
 - **Network**: internet connection or access to your local DNS and NTP server (advanced installation)
 
 
