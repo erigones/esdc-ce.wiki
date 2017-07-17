@@ -1,7 +1,7 @@
 # Danube Cloud Quick Start Guide: First compute node installation
 
 
-This tutorial should get you from zero, to running your first Danube Cloud Community Edition compute node node.
+This tutorial should get you from zero, to running your first Danube Cloud Community Edition compute node.
 
 > The first server in your Danube Cloud data center is a little bit special, and in the past it was also called "head node".
 
