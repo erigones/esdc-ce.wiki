@@ -29,13 +29,13 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 ### Head node USB image (release candidate)
 
-- USB Image: http://download.erigones.org/esdc/usb/unstable/esdc-ce-hn-2.6.0.img.gz
-- Release notes and checksum: http://download.erigones.org/esdc/usb/unstable/esdc-ce-hn-2.6.0.notes
+- USB Image: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.6.0.img.gz
+- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.6.0.notes
 
 ### Compute node USB image (release candidate)
 
-- USB Image: http://download.erigones.org/esdc/usb/unstable/esdc-ce-cn-2.6.0.img.gz
-- Release notes and checksum: http://download.erigones.org/esdc/usb/unstable/esdc-ce-cn-2.6.0.notes
+- USB Image: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.6.0.img.gz
+- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.6.0.notes
 
 
 #### 2.5.3
