@@ -21,5 +21,5 @@
 - Wiki: https://github.com/erigones/esdc-ce/wiki
 - Bug Tracker: https://github.com/erigones/esdc-ce/issues
 - Twitter: https://twitter.com/danubecloud
-- Mailing list: [danubecloud@googlegroups.com](https://groups.google.com/forum/#!forum/danubecloud)
+- Forum (Q&A): https://qa.danubecloud.org/
 - IRC: [irc.freenode.net#danubecloud](https://webchat.freenode.net/#danubecloud)
