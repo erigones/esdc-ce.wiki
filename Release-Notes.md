@@ -2,7 +2,7 @@
 
 - Codename: **Tuttlingen**
 - Platform: 20170624T192838Z (upstream/release-20170622)
-- **2.6.0** released on: **TBD**
+- **2.6.0** released on: **2017-07-21**
 
 > This version is not released yet and is currently in RC stage (finished development and started testing).
 
