@@ -21,6 +21,8 @@
 
 - [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
 
+- [[PostgreSQL partitioning on Zabbix monitoring server|Postgresql-partitioning-on-zabbix-monitoring-server]]
+
 - [[Building VM images using esdc-factory|building-vm-images-using-esdc-factory]]
 
 - [[Containers Workshop|containers-workshop|]]
