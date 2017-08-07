@@ -1,8 +1,8 @@
-# [2.6](Download#260)
+# [2.6](Download#261)
 
 - Codename: **Tuttlingen**
 - Platform: 20170624T192838Z (upstream/release-20170622)
-- **2.6.1** released on: **TBD**
+- **2.6.1** released on: **2017-08-07**
 - 2.6.0 released on: 2017-07-21 - **This version introduced a serious issue [#219](https://github.com/erigones/esdc-ce/issues/219) -> please update to 2.6.1**
 
 The 2.6 release includes an updated SmartOS platform image, which has many new features: new installer (NTP server option, admin vlan ID, configuration of other NIC tags), new PXE network boot/install options and updated pkgsrc release (2016Q4). Our changes to the SmartOS platform were refactored in a way that should allow us to merge upstream releases more easily. 
