@@ -27,4 +27,4 @@
 
 - [[Containers Workshop|containers-workshop|]]
 
--- [[IPSec on SmartOS|ipsec-on-smartos]]
+- [[IPSec on SmartOS|ipsec-on-smartos]]
