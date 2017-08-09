@@ -2,7 +2,8 @@
 
 - Codename: **Tuttlingen**
 - Platform: 20170624T192838Z (upstream/release-20170622)
-- **2.6.1** released on: **2017-08-07**
+- **2.6.2** released on: **2017-08-09**
+- 2.6.1 released on: 2017-08-07
 - 2.6.0 released on: 2017-07-21 - **This version introduced a serious bug [#219](https://github.com/erigones/esdc-ce/issues/219) -> please update to 2.6.1**
 
 The 2.6 release includes an updated SmartOS platform image, which has many new features: new installer (NTP server option, admin vlan ID, configuration of other NIC tags), new PXE network boot/install options and updated pkgsrc release (2016Q4). Our changes to the SmartOS platform were refactored in a way that should allow us to merge upstream releases more easily. 
@@ -13,12 +14,12 @@ The monitoring (Zabbix) synchronization code was completely refactored for poten
 
 > **NOTE:** After updating the mgmt software (`es set /system/update`) all compute nodes must be updated to the *2.6.x* version (`es set /system/node/<hostname>/update`).
 
-### [Download](Download#260)
+### [Download](Download#262)
 
 ### Changelogs
 
-- [esdc-ce - 2.6 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#261-released-on-2017-08--7)
-- [USB image 2.6 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#261-released-on-2017-08-07)
+- [esdc-ce - 2.6 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#262-released-on-2017-08--9)
+- [USB image 2.6 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#262-released-on-2017-08-09)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
 
 
