@@ -26,3 +26,5 @@
 - [[Building VM images using esdc-factory|building-vm-images-using-esdc-factory]]
 
 - [[Containers Workshop|containers-workshop|]]
+
+-- [[IPSec on SmartOS|ipsec-on-smartos]]
