@@ -18,7 +18,7 @@ The monitoring (Zabbix) synchronization code was completely refactored for poten
 
 ### Changelogs
 
-- [esdc-ce - 2.6 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#262-released-on-2017-08--9)
+- [esdc-ce - 2.6 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#262-released-on-2017-08-09)
 - [USB image 2.6 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#262-released-on-2017-08-09)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
 
