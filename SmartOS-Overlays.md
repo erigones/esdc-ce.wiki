@@ -21,7 +21,8 @@ Overlays can be created manually with `dladm create-overlay` command. On top of 
 However, overlays will be created automagically, if you do some preparation before you use `vmadm create -f vm_properties.json` to create VM. As it happens, `vmadm` is smart little cookie and it can create overlays during VM creation, you just have to give it some incentive :)
 
 First of all you need to define properties of the overlays to be created. This is done in `/var/run/smartdc/networking/overlay_rules.json`. The file has key-value form, where key is the name of the overlay and value is list of the parameters, that have same syntax and meaning as they have in `dladm create-overlay` command.
-*/var/run/smartdc/networking/overlay_rules.json*
+
+**/var/run/smartdc/networking/overlay_rules.json**
 ```
 {
 "my_overlay1": "-e vxlan -p vxlan/listen_ip=192.168.100.100,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay1.json -p mtu=1400",
@@ -37,7 +38,12 @@ Here is the summary of , so you don't have to go running to `man dladm`
   * vxlan/listen_ip - the IP on which vxlan overlay traffic is sent (0.0.0.0 to listen on all interfaces)
   * vxlan/listen_port - the port on which vxlan overlay traffic is sent
   * files/config - specifying file where *files* search plugin should search for ARP information
+  * mtu - describes MTU of the overlay and thus MTU on this network, VMs on this overlay may not exceed this value
 
+
+### Search plugin
+Search plugin is managed by service called `varpd` i.e. virtual ARP daemon. This service is responsible for determining where to send which packet, based on information from **files/config** file.
+If entry is added or deleted from **files/config**, the `varpd` service MUST be restart, not just reloaded (reload is not implemented in the service config).
 
 ***
 WARNING: Both files (`/var/run/smartdc/networking/overlay_rules.json` and `/var/run/smartdc/networking/my_overlay.json`) must be valid JSON files, otherwise your `varpd` service will fail to start. The error message isn't going to tell you that JSON is invalid :)
