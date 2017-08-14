@@ -22,7 +22,7 @@ However, overlays will be created automagically, if you do some preparation befo
 
 First of all you need to define properties of the overlays to be created. This is done in `/var/run/smartdc/networking/overlay_rules.json`. The file has key-value form, where key is the name of the overlay and value is list of the parameters, that have same syntax and meaning as they have in `dladm create-overlay` command.
 
-**/var/run/smartdc/networking/overlay_rules.json**
+`/var/run/smartdc/networking/overlay_rules.json` example configuration:
 ```
 {
 "my_overlay1": "-e vxlan -p vxlan/listen_ip=192.168.100.100,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay1.json -p mtu=1400",
@@ -30,7 +30,7 @@ First of all you need to define properties of the overlays to be created. This i
 "my_overlay3": "-e vxlan -p vxlan/listen_ip=0.0.0.0,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay3.json -p mtu=1400"
 }
 ```
-Here is the summary of , so you don't have to go running to `man dladm`
+Here is the summary of the used parameters, so you don't have to go running to `man dladm` :)
 
 * `-e` - encapsulation method (*vxlan* in this case)
 * `-s` - search plugin used to determine where the packet should be sent
