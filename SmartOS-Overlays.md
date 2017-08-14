@@ -17,15 +17,29 @@ The advantage is that even though all VMs are using the same hardware network de
 
 ## Creating overlays
 
-Overlays can be created manually with `dladm create-overlay` and then create VNIC on top of them and use them with your VMs. However, overlays will be created automagically, if you do some preparation before you use `vmadm create -f vm_properties.json`. As it happens, `vmadm` is smart little cookie and it can create overlays during VM creation, you just have to give it some incentive :) 
+Overlays can be created manually with `dladm create-overlay` command. On top of the overlay a vNIC is created, which is then used with VM/zone. 
+However, overlays will be created automagically, if you do some preparation before you use `vmadm create -f vm_properties.json` to create VM. As it happens, `vmadm` is smart little cookie and it can create overlays during VM creation, you just have to give it some incentive :)
 
+First of all you need to define properties of the overlays to be created. This is done in `/var/run/smartdc/networking/overlay_rules.json`. The file has key-value form, where key is the name of the overlay and value is list of the parameters, that have same syntax and meaning as they have in `dladm create-overlay` command.
+
+Here is the summary, so you don't have to go running to `man dladm`
+
+* `-e` 
+
+```
 {
-"my_overlay1": "-e vxlan -p vxlan/listen_ip=138.201.97.120,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay1.json -p mtu=1400",
-"my_overlay2": "-e vxlan -p vxlan/listen_ip=138.201.97.120,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay2.json -p mtu=1400",
-"my_overlay3": "-e vxlan -p vxlan/listen_ip=138.201.97.120,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay3.json -p mtu=1400"
+"my_overlay1": "-e vxlan -p vxlan/listen_ip=192.168.100.100,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay1.json -p mtu=1400",
+"my_overlay2": "-e vxlan -p vxlan/listen_ip=192.168.200.200,vxlan/listen_port=4791 -s files -p files/config=/var/run/smartdc/networking/my_overlay2.json -p mtu=1400",
+"my_overlay3": "-e vxlan -p vxlan/listen_ip=0.0.0.0,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay3.json -p mtu=1400"
 }
+```
 
-
+***
+NOTE: The `/var/run/smartdc/networking/overlay_rules.json` and `/var/run/smartdc/networking/my_overlay3.json` are not persistent. To make your overlays persistent over reboots place this file in `/opt/custom/networking/` and right after the system boots, but before you create any VMs, do one of the following:
+1. Create symbolic link to this file
+2. Copy file from permanent location to `/var/run/smartdc/networking/overlay_rules.json`
+3. Set Variables `OVERLAY_RULES`, `OVERLAY_RULES_FILE`, and `OVERLAY_RULES_DIR`
+***
 
 
 
