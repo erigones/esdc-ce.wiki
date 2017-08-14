@@ -21,11 +21,7 @@ Overlays can be created manually with `dladm create-overlay` command. On top of 
 However, overlays will be created automagically, if you do some preparation before you use `vmadm create -f vm_properties.json` to create VM. As it happens, `vmadm` is smart little cookie and it can create overlays during VM creation, you just have to give it some incentive :)
 
 First of all you need to define properties of the overlays to be created. This is done in `/var/run/smartdc/networking/overlay_rules.json`. The file has key-value form, where key is the name of the overlay and value is list of the parameters, that have same syntax and meaning as they have in `dladm create-overlay` command.
-
-Here is the summary, so you don't have to go running to `man dladm`
-
-* `-e` 
-
+*/var/run/smartdc/networking/overlay_rules.json*
 ```
 {
 "my_overlay1": "-e vxlan -p vxlan/listen_ip=192.168.100.100,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay1.json -p mtu=1400",
@@ -33,14 +29,36 @@ Here is the summary, so you don't have to go running to `man dladm`
 "my_overlay3": "-e vxlan -p vxlan/listen_ip=0.0.0.0,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay3.json -p mtu=1400"
 }
 ```
+Here is the summary of , so you don't have to go running to `man dladm`
+
+* `-e` - encapsulation method (*vxlan* in this case)
+* `-s` - search plugin used to determine where the packet should be sent
+* `-p` - property specifying overlay
+  * vxlan/listen_ip - the IP on which vxlan overlay traffic is sent (0.0.0.0 to listen on all interfaces)
+  * vxlan/listen_port - the port on which vxlan overlay traffic is sent
+  * files/config - specifying file where *files* search plugin should search for ARP information
+
 
 ***
-NOTE: The `/var/run/smartdc/networking/overlay_rules.json` and `/var/run/smartdc/networking/my_overlay3.json` are not persistent. To make your overlays persistent over reboots place this file in `/opt/custom/networking/` and right after the system boots, but before you create any VMs, do one of the following:
+WARNING: Both files (`/var/run/smartdc/networking/overlay_rules.json` and `/var/run/smartdc/networking/my_overlay.json`) must be valid JSON files, otherwise your `varpd` service will fail to start. The error message isn't going to tell you that JSON is invalid :)
+Check your files with `json` command on SmartOS before deploying any VMs.
+***
+
+***
+WARNING: The `/var/run/smartdc/networking/overlay_rules.json` and `/var/run/smartdc/networking/my_overlay.json` are not persistent. To make your overlays persistent over reboots place this file in `/opt/custom/networking/` and right after the system boots, but before you create any VMs, do one of the following:
 1. Create symbolic link to this file
 2. Copy file from permanent location to `/var/run/smartdc/networking/overlay_rules.json`
 3. Set Variables `OVERLAY_RULES`, `OVERLAY_RULES_FILE`, and `OVERLAY_RULES_DIR`
 ***
 
+## Connecting VM to an overlay
+
+## Adding VM to file/config
+
+## Deleting overlays
+Overlays will continue to exist even after last VM connected to the overlay is deleted/stoped. This can be problem if you want to change the properties of the connection. First stop/delete all VMs connected to overlays, then do:
+```
+dladm delete-overlay my_overlay1
+```
 
 
-# 
