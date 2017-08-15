@@ -19,7 +19,7 @@ You will have to connect to a SmartOS server (compute node) via SSH. The worksho
 
 <pre>
 node-01          10.0.1.120          login: root/esdc123
-node-02          10.0.1.120          login: root/esdc123
+node-02          10.0.1.130          login: root/esdc123
 </pre>
 
 ### Terminology
