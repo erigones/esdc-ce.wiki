@@ -47,7 +47,7 @@ We will start by importing some base container images. You can use following com
   - `imgadm avail type=zone-dataset` - **We will use type=zone-dataset images**
 - import remote image
   - `imgadm import <image_uuid>`
-    - e.g. `imgadm import f2f58063-7ee2-4d48-8904-d55bddbc601f`
+    - e.g. `imgadm import eb82f2e2-62cb-4719-a87a-a74d08d6363c`
 - get info about local image
   - `imgadm get <image_uuid>`
 
@@ -167,7 +167,7 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
 - choose and import an LX image
    - `imgadm avail type=lx-dataset`
    - `imgadm import <image_uuid>`
-      - e.g. `imgadm import e74a9cd0-f2d0-11e6-8b69-b3acf2ef87f7 # debian-8`
+      - e.g. `imgadm import 7b5981c4-1889-11e7-b4c5-3f3bdfc9b88b # ubuntu-16.04`
 - create another VM manifest with following properties updated:
    - `"brand": "lx"`,
    - `"image_uuid": "<lx-dataset image>"`,
