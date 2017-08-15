@@ -65,8 +65,8 @@ All virtual machines (including containers) are managed via the **`vmadm`** comm
 In order to create a VM (container), we will need to create a JSON-formatted (VM manifest) file with the VM's configuration.
 
 1. create json manifest
-    - Basic example: `wget https://danubecloud.org/files/create_zone.json`
-    - Extended example: `wget https://danubecloud.org/files/create_zone_advanced.json`
+    - Basic example: `wget --no-check-certificate https://danubecloud.org/files/create_zone.json`
+    - Extended example: `wget --no-check-certificate https://danubecloud.org/files/create_zone_advanced.json`
 2. edit json manifest using your favorite editor (vim, joe, nano):
     - `vim create_zone.json`
         - At least change the IP address in the nics property.
@@ -98,7 +98,7 @@ All VM settings are documented in `man vmadm`.
   - `vmadm delete <vm_uuid>`
 - update container properties
   - `vmadm update <vm_uuid> -f <update.json>`
-  - Example update.json: `wget https://danubecloud.org/files/update_nic.json`
+  - Example update.json: `wget --no-check-certificate https://danubecloud.org/files/update_nic.json`
 
 ## Part 3: Inside Containers
 
@@ -185,7 +185,7 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
 - create image from container with clean script before snapshotting
   - `imgadm create -s <local_clean_script> <vm_uuid> name=<new_image_name> version=<version>`
   - `imgadm create -s imgprep.sh b7c38d98-c15c-4416-b42b-5dd74ea6907f name=mycontainer version=1.0.0`
-  - Example imgprep.sh: `wget https://danubecloud.org/files/imgprep.sh`
+  - Example imgprep.sh: `wget --no-check-certificate https://danubecloud.org/files/imgprep.sh`
 - import created image to local imgadm store (manifest and file)
   - `imgadm install -m mycontainer-1.0.0.imgmanifest -f mycontainer-1.0.0.zfs`
 
@@ -195,7 +195,7 @@ Packages on a SmartOS zone are managed using the `pkgin` command.
   - `dladm create-etherstub myswitch0`
 - assign etherstub into vm
   - `vmadm update <vm_uuid> -f add_nic.json`
-  - Example add_nic.json: `wget https://danubecloud.org/files/add_nic.json`
+  - Example add_nic.json: `wget --no-check-certificate https://danubecloud.org/files/add_nic.json`
   - `vmadm reboot <vm_uuid>`
 
 ### VM metadata
