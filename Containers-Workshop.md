@@ -18,21 +18,8 @@
 You will have to connect to a SmartOS server (compute node) via SSH. The workshop instructor will dedicate one compute node to you or your team. All tasks will be performed on one of the following SmartOS compute nodes:
 
 <pre>
-node-01          10.100.200.61          login: root/root
-node-02          10.100.200.71          login: root/root
-node-03          10.100.200.81          login: root/root
-node-04          10.100.200.91          login: root/root
-node-05          10.100.200.101         login: root/root
-node-06          10.100.200.111         login: root/root
-node-07          10.100.200.121         login: root/root
-node-08          10.100.200.131         login: root/root
-node-09          10.100.200.141         login: root/root
-node-10          10.100.200.151         login: root/root
-node-11          10.100.200.161         login: root/root
-node-12          10.100.200.171         login: root/root
-node-13          10.100.200.181         login: root/root
-node-14          10.100.200.191         login: root/root
-node-15          10.100.200.201         login: root/root
+node-01          10.0.1.120          login: root/esdc123
+node-02          10.0.1.120          login: root/esdc123
 </pre>
 
 ### Terminology
