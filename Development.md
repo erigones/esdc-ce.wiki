@@ -3,7 +3,7 @@
 * View all Danube Cloud (Erigones) issues: https://github.com/issues?q=is%3Aopen+org%3Aerigones+
    - milestone = version
    - uppercase label = affected module/part (e.g. API, GUI, INSTALLER)
-   - lowercase label = issue characteristic (e.g. bug, enhacement, documentation)
+   - lowercase label = issue characteristic (e.g. bug, enhancement, documentation)
 
 * [[Project Overview]]
 
