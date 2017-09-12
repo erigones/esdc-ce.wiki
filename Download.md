@@ -12,7 +12,8 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 # Versions
 
-* [2.6.3](#263)
+* [2.6.4](#264)
+* ~~[2.6.3](#263)~~
 * ~~[2.6.2](#262)~~
 * ~~[2.6.1](#261)~~
 * ~~[2.6.0](#260)~~
@@ -26,7 +27,7 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 * ~~[2.3.1](#231)~~
 * ~~[2.3.0](#230)~~
 
-## 2.6.3
+## 2.6.4
 
 [[Release notes|release-notes#26]]
 
@@ -41,6 +42,7 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 - Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.6.3.notes
 
 
+#### 2.6.3
 #### 2.6.2
 #### 2.6.1
 #### 2.6.0
