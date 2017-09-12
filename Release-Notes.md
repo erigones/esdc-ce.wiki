@@ -1,8 +1,9 @@
-# [2.6](Download#263)
+# [2.6](Download#264)
 
 - Codename: **Tuttlingen**
 - Platform: 20170624T192838Z (upstream/release-20170622)
-- **2.6.3** released on: **2017-08-21**
+- **2.6.4** released on: **2017-09-11**
+- 2.6.3 released on: 2017-08-21
 - 2.6.2 released on: 2017-08-09
 - 2.6.1 released on: 2017-08-07
 - 2.6.0 released on: 2017-07-21 - **This version introduced a serious bug [#219](https://github.com/erigones/esdc-ce/issues/219) -> please update to 2.6.1 or later**
@@ -19,8 +20,8 @@ The monitoring (Zabbix) synchronization code was completely refactored for poten
 
 ### Changelogs
 
-- [esdc-ce - 2.6 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#263-released-on-2017-08-21)
-- [USB image 2.6 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#263-released-on-2017-08-21)
+- [esdc-ce - 2.6 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#264-released-on-2017-09-11)
+- [USB image 2.6 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#264-released-on-2017-09-11)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
 
 
