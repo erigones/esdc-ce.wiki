@@ -62,7 +62,12 @@ WARNING: The `/var/run/smartdc/networking/overlay_rules.json` and `/var/run/smar
 
 ## Connecting VM to an overlay
 
-Once you have created your overlays you can start connecting VMs. This is done by setting `nic_tag`
+Once you have created your overlays you can start connecting VMs. This is done by setting interface in the `nics` section of the VM definition json. It's important to set:
+* `nic_tag` - the name of your overlay
+* `ip` - IP address (VMs on the same overlay must be on the same subnet)
+* `netmask` - mask of your subnet
+* `mtu` - MTU that you set for your overlay (if set to some other value it will not work)
+
 ```
 {
  "brand": "joyent",
@@ -78,7 +83,6 @@ Once you have created your overlays you can start connecting VMs. This is done b
     "nic_tag": "fileoverlay/2233",
     "ip": "10.88.88.53",
     "netmask": "255.255.255.0",
-    "gateway": "10.88.88.1",
     "mtu": "1400"
   }
  ]
@@ -87,6 +91,7 @@ Once you have created your overlays you can start connecting VMs. This is done b
 ```
 
 ## Adding VM to file/config
+
 
 ## Deleting overlays
 Overlays will continue to exist even after last VM connected to the overlay is deleted/stoped. This can be problem if you want to change the properties of the connection. First stop/delete all VMs connected to overlays, then do:
