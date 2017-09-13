@@ -40,10 +40,13 @@ Here is the summary of the used parameters, so you don't have to go running to `
   * files/config - specifying file where *files* search plugin should search for ARP information
   * mtu - describes MTU of the overlay and thus MTU on this network, VMs on this overlay may not exceed this value
 
+### The `0.0.0.0` interface
+
+The fact that you can define overlay on all interfaces means that you can have VMs on internal network communicating with VMs on SmartOS hosts that are located elsewhere on the Internet. To keep communication private deploy IPSec. For tutorial how to do this on SmartOS see [Enabling IPSec on SmartOS](https://github.com/erigones/esdc-ce/wiki/Enabling-IPSec-on-SmartOS).
 
 ### Search plugin
-Search plugin is managed by service called `varpd` i.e. virtual ARP daemon. This service is responsible for determining where to send which packet, based on information from **files/config** file.
-If entry is added or deleted from **files/config**, the `varpd` service MUST be restart, not just reloaded (reload is not implemented in the service config).
+Search plugin is managed by the service called `varpd` i.e. virtual ARP daemon. This service is responsible for determining where to send which packet, based on information from **files/config** file.
+If the entry is added or deleted from **files/config**, the `varpd` service MUST be restarted, not just refreshed (refresh is not implemented in the service config anyhow, but svcadm refresh network/varpd will not fail).
 
 ***
 WARNING: Both files (`/var/run/smartdc/networking/overlay_rules.json` and `/var/run/smartdc/networking/my_overlay.json`) must be valid JSON files, otherwise your `varpd` service will fail to start. The error message isn't going to tell you that JSON is invalid :)
@@ -58,6 +61,30 @@ WARNING: The `/var/run/smartdc/networking/overlay_rules.json` and `/var/run/smar
 ***
 
 ## Connecting VM to an overlay
+
+Once you have created your overlays you can start connecting VMs. This is done by setting `nic_tag`
+```
+{
+ "brand": "joyent",
+ "image_uuid": "643de2c0-672e-11e7-9a3f-ff62fd3708f8",
+ "alias": "test02",
+ "hostname": "test02",
+ "max_physical_memory": 512,
+ "quota": 20,
+ "resolvers": ["8.8.8.8"],
+ "nics": [
+  {
+    "interface": "net0",
+    "nic_tag": "fileoverlay/2233",
+    "ip": "10.88.88.53",
+    "netmask": "255.255.255.0",
+    "gateway": "10.88.88.1",
+    "mtu": "1400"
+  }
+ ]
+}
+
+```
 
 ## Adding VM to file/config
 
