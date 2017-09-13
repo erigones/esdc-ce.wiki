@@ -54,7 +54,7 @@ Check your files with `json` command on SmartOS before deploying any VMs.
 WARNING: The `/var/run/smartdc/networking/overlay_rules.json` and `/var/run/smartdc/networking/my_overlay.json` are not persistent. To make your overlays persistent over reboots place this file in `/opt/custom/networking/` and right after the system boots, but before you create any VMs, do one of the following:
 1. Create symbolic link to this file
 2. Copy file from permanent location to `/var/run/smartdc/networking/overlay_rules.json`
-3. Set Variables `OVERLAY_RULES`, `OVERLAY_RULES_FILE`, and `OVERLAY_RULES_DIR`
+3. ~Set Variables `OVERLAY_RULES`, `OVERLAY_RULES_FILE`, and `OVERLAY_RULES_DIR`~ This is not an option, since some tools (e.g. `nictagadm`) have hard-coded path to the overlay_fules.json file. Thus they will not be able to list overlays defined in some other file location.
 ***
 
 ## Connecting VM to an overlay
