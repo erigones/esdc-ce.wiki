@@ -15,9 +15,11 @@ The advantage is that even though all VMs are using the same hardware network de
 
 # Working with overlays
 
+> Unless stated otherwise everything here is done in the Global zone.
+
 ## Creating overlays
 
-Overlays can be created manually with `dladm create-overlay` command. On top of the overlay a vNIC is created, which is then used with VM/zone. 
+Overlays can be created manually with `dladm create-overlay` command. On top of this overlay a vNIC is created, which is then used by VMs/zones. 
 However, overlays will be created automagically, if you do some preparation before you use `vmadm create -f vm_properties.json` to create VM. As it happens, `vmadm` is smart little cookie and it can create overlays during VM creation, you just have to give it some incentive :)
 
 First of all you need to define properties of the overlays to be created. This is done in `/var/run/smartdc/networking/overlay_rules.json`. The file has key-value form, where key is the name of the overlay and value is list of the parameters, that have same syntax and meaning as they have in `dladm create-overlay` command.
@@ -66,7 +68,7 @@ Once you have created your overlays you can start connecting VMs. This is done b
 * `nic_tag` - the name of your overlay
 * `ip` - IP address (VMs on the same overlay must be on the same subnet)
 * `netmask` - mask of your subnet
-* `mtu` - MTU that you set for your overlay (if set to some other value it will not work)
+* `mtu` - MTU must be that of the overlay set in overlay_rules.json (if set to some other value it will not work)
 
 ```
 {
@@ -90,8 +92,31 @@ Once you have created your overlays you can start connecting VMs. This is done b
 
 ```
 
+VM is created the usual way, with the command:
+```
+vmadm create -f vm_properties.json
+```
+
 ## Adding VM to file/config
 
+When your VM is up and running, you need to tell other VMs how to reach it. This is done by creating/editing `/var/run/smartdc/networking/fileoverlay.json`, which was specified in the `overlay_file.json` definition file. 
+It's important to know: 
+* the file MUST be valid JSON, otherwise `varpd` service will not read it properly. 
+* new VM entry must be added on every SmartOS host, which has the overlay defined (on the host with the VM you don't have to add this entry, however it doesn't hurt to do so :) )
+
+The entries have following structure: 
+```
+"XX:XX:XX:XX:XX:XX":{
+     "arp": "10.88.88.88",
+     "ip": "10.0.60.188",
+     "port": 4789
+     }
+```
+Values:
+* "XX:XX:XX:XX:XX:XX" - MAC address of the new VM 
+* "arp" - IP address of the VM
+* "ip" - IP address of the host on which overlay is listening i.e. `vxlan/listen_ip` from overlay_file.json
+* "port" - `vxlan/listen_port` defined for the overlay from overlay_file.json 
 
 ## Deleting overlays
 Overlays will continue to exist even after last VM connected to the overlay is deleted/stoped. This can be problem if you want to change the properties of the connection. First stop/delete all VMs connected to overlays, then do:
