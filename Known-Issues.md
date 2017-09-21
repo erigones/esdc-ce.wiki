@@ -17,7 +17,7 @@ The new cloud-init package reads the interface name from the VM configuration on
 ### Fix
 
 The fix is simple and visible in the commit [erigones/esdc-factory#a94130d6](https://github.com/erigones/esdc-factory/commit/a94130d6226708abb2cdde7e756f74dfe9536429).
-After updating to cloud-init >= 0.7.7, just edit the `/etc/rc.d/rc.local` around line 154, so that the grep also includes `^net`. After the change, the affected line should look like this:
+After updating to cloud-init >= 0.7.7, just edit the `/etc/rc.d/rc.local` around line 7, so that the grep also includes `^net`. After the change, the affected line should look like this:
 
 ```bash
 interfaces="$(ifconfig -a | grep -E '^eth|^net' | awk -F: '{print $1}')"
