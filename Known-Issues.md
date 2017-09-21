@@ -4,10 +4,27 @@ After updating the cloud-init package to version >=0.7.7, which is used in our o
 
 The new cloud-init package reads the interface name from the VM configuration on SmartOS. The default name of network interfaces in KVM virtual machines in Danube Cloud is **`net<id>`**. However, the old cloud-init ignored this and usually the NICs were named **`eth<id>`** in your Linux guest OS. Our old CentOS images have a network auto-configuration in `/etc/rc.local`, which expects only interfaces named **`eth<id>`**.
 
-### Affected Danube Cloud images and appliances
+#### Affected Danube Cloud appliances
 
 - [esdc-mgmt](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst#esdc-mgmt) <= 2.6.4
 - [esdc-mon](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst#esdc-mon) <= 2.6.4
 - [centos-7](https://github.com/erigones/esdc-factory/blob/master/docs/contrib/centos-7.rst) <= 20170724
 - [centos7-desktop](https://github.com/erigones/esdc-factory/blob/master/docs/contrib/centos7-desktop.rst) <= 20170724
 - [gitlab-ce](https://github.com/erigones/esdc-factory/blob/master/docs/contrib/gitlab-ce.rst) <= 20170724
+
+#### Fix
+
+The fix is simple: https://github.com/erigones/esdc-factory/commit/a94130d6226708abb2cdde7e756f74dfe9536429.
+After updating to cloud-init >= 0.7.8, just edit the @/etc/rc.local@ around line 154, so that the grep also includes `^net`. After the change the affected line should like this:
+
+```
+interfaces="$(ifconfig -a | grep -E '^eth|^net' | awk -F: '{print $1}')"
+```
+
+Also don't forge to add the executable flag to `/etc/rc.local`:
+
+```
+chmod +x /etc/rc.d/rc.local
+````
+
+After a reboot, expect that your network interfaces will be renamed to **`net<id>`**.
