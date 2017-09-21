@@ -27,6 +27,6 @@ Also don't forget to add the executable flag to `/etc/rc.local`:
 chmod +x /etc/rc.d/rc.local
 ````
 
-After a reboot, expect that your network interfaces will be renamed to **`net<id>`**.
+**After a reboot, expect that your network interfaces will be renamed to `net<id>`**.
 
 If you've already rebooted and cannot access your VM, you can log in via the Danube Cloud HTML console and perform the fix there.
