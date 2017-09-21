@@ -1,1 +1,3 @@
-TODO
+## Network down in VMs after update of cloud-init or CentOS
+
+After updating the cloud-init package to version >=0.7.8, which is used in our official CentOS images, the **network interface name in your VMs may change**. The new cloud-init package reads the interface name from the VM configuration. The default name of network interfaces in KVM virtual machines in Danube Cloud is **`net<id>`**. However the old cloud-init ignored this and usually the NIC was named **`eth<id>`** in your Linux guest OS. Our old CentOS images have a network auto-configuration in @/etc/rc.local@, which expects only interfaces named **`eth<id>`**.
