@@ -17,6 +17,10 @@
 
 - [*es* - command line interface for Danube Cloud](https://docs.danubecloud.org/api-reference/es.html)
 
+- [[Known Issues|known-issues]]
+
+- [[FAQ]]
+
 ## HOWTOs
 
 - [[Simple iSCSI initiator and target|Simple-iSCSI-target-and-initiator-setup]]
