@@ -4,7 +4,7 @@ After updating the cloud-init package to version >=0.7.7, which is used in our o
 
 ### Cause
 
-The new cloud-init package reads the interface name from the VM configuration on SmartOS. The default name of network interfaces in KVM virtual machines in Danube Cloud is **`net<id>`**. However, the old cloud-init ignored this and usually the NICs were named **`eth<id>`** in your Linux guest OS. Our old CentOS images have a network auto-configuration in `/etc/rc.local`, which expects only interfaces named **`eth<id>`**.
+The new cloud-init package reads the interface name from the VM configuration on SmartOS. The default name of network interfaces in KVM virtual machines in Danube Cloud is **`net<id>`**. However, the old cloud-init ignored this and usually the NICs were named **`eth<id>`** in your Linux guest OS. Our old CentOS images have a network auto-configuration in `/etc/rc.d/rc.local`, which expects only interfaces named **`eth<id>`**.
 
 ### Affected Danube Cloud appliances
 
@@ -17,13 +17,13 @@ The new cloud-init package reads the interface name from the VM configuration on
 ### Fix
 
 The fix is simple and visible in the commit [erigones/esdc-factory#a94130d6](https://github.com/erigones/esdc-factory/commit/a94130d6226708abb2cdde7e756f74dfe9536429).
-After updating to cloud-init >= 0.7.7, just edit the `/etc/rc.local` around line 154, so that the grep also includes `^net`. After the change, the affected line should look like this:
+After updating to cloud-init >= 0.7.7, just edit the `/etc/rc.d/rc.local` around line 154, so that the grep also includes `^net`. After the change, the affected line should look like this:
 
 ```bash
 interfaces="$(ifconfig -a | grep -E '^eth|^net' | awk -F: '{print $1}')"
 ```
 
-Also don't forget to add the executable flag to `/etc/rc.local`:
+Also don't forget to add the executable flag to `/etc/rc.d/rc.local`:
 
 ```bash
 chmod +x /etc/rc.d/rc.local
