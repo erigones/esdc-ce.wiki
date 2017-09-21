@@ -19,9 +19,9 @@ Generated key which is used to verify, if a callback response comes from you Dan
 
 The callback response will contain a random token and a verification string. You should generate your own verification string by attaching the callback key after the random token and create an MD5 hash from the string. If your MD5 hash matches the verification string you can be sure the callback came from your Danube Cloud system.
 
-## How to upload a custom ISO images?
+## How to upload a custom ISO image?
 
-Unfortunately, this feature is not built in Danube Cloud yet, but Danube Cloud supports custom ISO images. These images need to be distributed manually onto your compute node(s) into the `/iso` folder.
+Unfortunately, this feature is not built into Danube Cloud yet, but Danube Cloud supports custom ISO images. These images need to be distributed manually onto your compute node(s) into the `/iso` folder.
 
 ## How to enable built-in monitoring and better alerts and graphs?
 
