@@ -3,7 +3,7 @@
 - [[Release Notes]]
 - [[Usage and HOWTOs|Documentation]]
   - [[Quick Start|Quick-Start]]
-  - **[User Guide](https://docs.danubecloud.org/user-guide/)**
+  - *[User Guide](https://docs.danubecloud.org/user-guide/)*
     - <sup>[Installation](https://docs.danubecloud.org/user-guide/install/)</sup>
     - <sup>[Maintenance](https://docs.danubecloud.org/user-guide/maintenance/)</sup>
     - <sup>[Web Management Console](https://docs.danubecloud.org/user-guide/gui/)</sup>
@@ -12,7 +12,7 @@
     - <sup>[Compute Node Networking](https://docs.danubecloud.org/user-guide/network/)</sup>
     - <sup>[Compute Node Troubleshooting](https://docs.danubecloud.org/user-guide/erigonos/)</sup>
     - <sup>[Official HOWTOs](https://docs.danubecloud.org/user-guide/howto/)</sup>
-  - **[API Reference](https://docs.danubecloud.org/api-reference/)**
+  - *[API Reference](https://docs.danubecloud.org/api-reference/)*
   - [*es* - Danube Cloud CLI](https://docs.danubecloud.org/api-reference/es.html)
   - [[FAQ]]
   - [[Known Issues|known-issues]]
