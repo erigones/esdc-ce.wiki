@@ -1,6 +1,8 @@
 ## Network down in VMs after update of cloud-init or CentOS
 
-After updating the cloud-init package to version >=0.7.7, which is used in our official CentOS images, the **network interface name in your VMs may change**. **WARNING: This may lead to network interfaces being down after reboot!** Please be aware, that this may also affect correct operation of your **firewall** and **applications**.
+After updating the cloud-init package to version >=0.7.7, which is used in our official CentOS images, the **network interface name in your VMs may change**. 
+
+**WARNING: This may lead to network interfaces being down after reboot!** Please be aware, that this may also affect correct operation of your **firewall** and **applications**.
 
 ### Cause
 
