@@ -8,7 +8,7 @@ After updating the cloud-init package to version >=0.7.7, which is used in our o
 
 The new cloud-init package reads the interface name from the VM configuration on SmartOS. The default name of network interfaces in KVM virtual machines in Danube Cloud is **`net<id>`**. However, the old cloud-init ignored this and usually the NICs were named **`eth<id>`** in your Linux guest OS. Our old CentOS images have a network auto-configuration in `/etc/rc.d/rc.local`, which expects only interfaces named **`eth<id>`**.
 
-Additionally, the newer cloud-init (at least version 0.7.9) attempts to configure the network interfaces automatically. However, it tries to use a static IP configuration (read from the SmartOS datasource), which is wrong - the NICs in the guest OS should be configured via DHCP.
+Additionally, the newer cloud-init package (at least version 0.7.9) attempts to configure the network interfaces automatically. However, it tries to use a static IP configuration (read from the SmartOS datasource), which is wrong - the NICs in the guest OS should be configured via DHCP.
 
 ### Affected Danube Cloud appliances
 
