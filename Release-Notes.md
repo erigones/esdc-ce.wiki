@@ -2,7 +2,8 @@
 
 - Codename: **Tuttlingen**
 - Platform: 20170624T192838Z (upstream/release-20170622)
-- **2.6.4** released on: **2017-09-11**
+- **2.6.5** released on: **2017-10-04**
+- 2.6.4 released on: 2017-09-11
 - 2.6.3 released on: 2017-08-21
 - 2.6.2 released on: 2017-08-09
 - 2.6.1 released on: 2017-08-07
@@ -16,12 +17,12 @@ The monitoring (Zabbix) synchronization code was completely refactored for poten
 
 > **NOTE:** After updating the mgmt software (`es set /system/update`) all compute nodes must be updated to the *2.6.x* version (`es set /system/node/<hostname>/update`).
 
-### [Download](Download#263)
+### [Download](Download#265)
 
 ### Changelogs
 
-- [esdc-ce - 2.6 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#264-released-on-2017-09-11)
-- [USB image 2.6 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#264-released-on-2017-09-11)
+- [esdc-ce - 2.6 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#265-released-on-2017-10-04)
+- [USB image 2.6 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#265-released-on-2017-10-04)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
 
 
