@@ -123,5 +123,5 @@ Overlays will continue to exist even after last VM connected to the overlay is d
 ```
 dladm delete-overlay my_overlay1
 ```
-
+The above command will remove already existing overlay. To remove overlay completely, i.e. so that no new VM can be connected to it, remove it from `/var/run/smartdc/networking/overlay_rules.json` configuration file.
 
