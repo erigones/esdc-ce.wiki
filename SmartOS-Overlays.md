@@ -1,5 +1,3 @@
-# WORK IN PROGRESS
-
 # Overlays
 Definition from overlay man page:
 
