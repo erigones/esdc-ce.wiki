@@ -12,7 +12,7 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 # Versions
 
-* ~~[2.6.6](#266)~~
+* [2.6.6](#266)
 * ~~[2.6.5](#265)~~
 * ~~[2.6.4](#264)~~
 * ~~[2.6.3](#263)~~
