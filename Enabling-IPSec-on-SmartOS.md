@@ -22,8 +22,6 @@ Tools that you will encounter during setup:
 ## `ikeadm`
 
 > ikeadm set debug <flag>
-
-The available 
 >                Description          Flag    Nickname
 >           -------------------------------------------
 >           Certificate management   0x0001   cert
