@@ -11,7 +11,6 @@ Tools that you will encounter during setup:
 * `ikeadm` - used for inspecting and administration of the `in.iked`
 ** ikeadm set debug 0x3ff -> will enable all debug flags
 
-``
 
 ## IKE - Internet Key Exchange
 
