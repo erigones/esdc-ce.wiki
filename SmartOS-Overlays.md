@@ -25,9 +25,9 @@ First of all you need to define properties of the overlays to be created. This i
 `/var/run/smartdc/networking/overlay_rules.json` example configuration:
 ```
 {
-"my_overlay1": "-e vxlan -p vxlan/listen_ip=192.168.100.100,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay1.json -p mtu=1400",
-"my_overlay2": "-e vxlan -p vxlan/listen_ip=192.168.200.200,vxlan/listen_port=4791 -s files -p files/config=/var/run/smartdc/networking/my_overlay2.json -p mtu=1400",
-"my_overlay3": "-e vxlan -p vxlan/listen_ip=0.0.0.0,vxlan/listen_port=4790 -s files -p files/config=/var/run/smartdc/networking/my_overlay3.json -p mtu=1400"
+"my_overlay1": "-e vxlan -p vxlan/listen_ip=192.168.100.100,vxlan/listen_port=4790 -s files -p files/config=/opt/custom/networking/my_overlay1.json -p mtu=1400",
+"my_overlay2": "-e vxlan -p vxlan/listen_ip=192.168.200.200,vxlan/listen_port=4791 -s files -p files/config=/opt/custom/networking/my_overlay2.json -p mtu=1400",
+"my_overlay3": "-e vxlan -p vxlan/listen_ip=0.0.0.0,vxlan/listen_port=4790 -s files -p files/config=/opt/custom/networking/my_overlay3.json -p mtu=1400"
 }
 ```
 Here is the summary of the used parameters, so you don't have to go running to `man dladm` :)
@@ -49,12 +49,12 @@ Search plugin is managed by the service called `varpd` i.e. virtual ARP daemon. 
 If the entry is added or deleted from **files/config**, the `varpd` service MUST be restarted, not just refreshed (refresh is not implemented in the service config anyhow, but svcadm refresh network/varpd will not fail).
 
 ***
-WARNING: Both files (`/var/run/smartdc/networking/overlay_rules.json` and `/var/run/smartdc/networking/my_overlay.json`) must be valid JSON files, otherwise your `varpd` service will fail to start. The error message isn't going to tell you that JSON is invalid :)
+WARNING: Both files (`/var/run/smartdc/networking/overlay_rules.json` and `/opt/custom/networking/my_overlay.json`) must be valid JSON files, otherwise your `varpd` service will fail to start. The error message isn't going to tell you that JSON is invalid :)
 Check your files with `json` command on SmartOS before deploying any VMs.
 ***
 
 ***
-WARNING: The `/var/run/smartdc/networking/overlay_rules.json` and `/var/run/smartdc/networking/my_overlay.json` are not persistent. To make your overlays persistent over reboots place this file in `/opt/custom/networking/` and right after the system boots, but before you create any VMs, do one of the following:
+WARNING: The `/var/run/smartdc/networking/overlay_rules.json` is not persistent. To make your overlays persistent over reboots place this file in `/opt/custom/networking/` and right after the system boots, but before you create any VMs, do one of the following:
 1. Create symbolic link to this file
 2. Copy file from permanent location to `/var/run/smartdc/networking/overlay_rules.json`
 3. ~Set Variables `OVERLAY_RULES`, `OVERLAY_RULES_FILE`, and `OVERLAY_RULES_DIR`~ This is not an option, since some tools (e.g. `nictagadm`) have hard-coded path to the overlay_fules.json file. Thus they will not be able to list overlays defined in some other file location.
@@ -97,7 +97,7 @@ vmadm create -f vm_properties.json
 
 ## Adding VM to file/config
 
-When your VM is up and running, you need to tell other VMs how to reach it. This is done by creating/editing `/var/run/smartdc/networking/fileoverlay.json`, which was specified in the `overlay_file.json` definition file. 
+When your VM is up and running, you need to tell other VMs how to reach it. This is done by creating/editing `/opt/custom/networking/fileoverlay.json`, which was specified in the `overlay_file.json` definition file. 
 It's important to know: 
 * the file MUST be valid JSON, otherwise `varpd` service will not read it properly. 
 * new VM entry must be added on every SmartOS host, which has the overlay defined (on the host with the VM you don't have to add this entry, however it doesn't hurt to do so :) )
