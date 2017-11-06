@@ -30,6 +30,8 @@ First of all you need to define properties of the overlays to be created. This i
 "other_overlay": "-e vxlan -p vxlan/listen_ip=0.0.0.0,vxlan/listen_port=4790 -s files -p files/config=/opt/custom/networking/other_overlay.json -p mtu=1400"
 }
 ```
+Names of the overlays cannot end with number. "`my_overlay1`" wouldn't be recognized as overlay. 
+
 Here is the summary of the used parameters, so you don't have to go running to `man dladm` :)
 
 * `-e` - encapsulation method (*vxlan* in this case)
