@@ -25,9 +25,11 @@ First of all you need to define properties of the overlays to be created. This i
 `/var/run/smartdc/networking/overlay_rules.json` example configuration:
 ```
 {
-"my_overlay1": "-e vxlan -p vxlan/listen_ip=192.168.100.100,vxlan/listen_port=4790 -s files -p files/config=/opt/custom/networking/my_overlay1.json -p mtu=1400",
-"my_overlay2": "-e vxlan -p vxlan/listen_ip=192.168.200.200,vxlan/listen_port=4791 -s files -p files/config=/opt/custom/networking/my_overlay2.json -p mtu=1400",
-"my_overlay3": "-e vxlan -p vxlan/listen_ip=0.0.0.0,vxlan/listen_port=4790 -s files -p files/config=/opt/custom/networking/my_overlay3.json -p mtu=1400"
+"my_overlay": "-e vxlan -p vxlan/listen_ip=192.168.100.100,vxlan/listen_port=4790 -s files -p files/config=/opt/custom/networking/my_overlay1.json -p mtu=1400",
+~"my_overlay2": "-e vxlan -p vxlan/listen_ip=192.168.200.200,vxlan/listen_port=4791 -s files -p files/config=/opt/custom/networking/my_overlay2.json -p mtu=1400",~
+~"my_overlay3": "-e vxlan -p vxlan/listen_ip=0.0.0.0,vxlan/listen_port=4790 -s files -p files/config=/opt/custom/networking/my_overlay3.json -p mtu=1400"~
+"another_overlay": "-e vxlan -p vxlan/listen_ip=192.168.200.200,vxlan/listen_port=4791 -s files -p files/config=/opt/custom/networking/another_overlay.json -p mtu=1400",
+"other_overlay": "-e vxlan -p vxlan/listen_ip=0.0.0.0,vxlan/listen_port=4790 -s files -p files/config=/opt/custom/networking/other_overlay.json -p mtu=1400"
 }
 ```
 Here is the summary of the used parameters, so you don't have to go running to `man dladm` :)
