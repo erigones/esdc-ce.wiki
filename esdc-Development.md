@@ -72,6 +72,7 @@ DEBUG = True
 
 - bash >= 3.1
 - tabs indentation
+- [shellcheck](https://github.com/koalaman/shellcheck)
 
 ### Imports and Dependencies
 
