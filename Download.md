@@ -9,6 +9,8 @@ The USB image must be properly [copied onto an empty USB flash drive](https://do
 
 Please do read the user guide before using Danube Cloud: https://docs.danubecloud.org/
 
+We would really appreciate you letting us know about your experience with Danube Cloud: https://danubecloud.com/contact-us/
+
 
 # Versions
 
@@ -36,13 +38,13 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 ### First compute node USB image
 
-- USB Image: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.6.7.img.gz
-- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.6.7.notes
+- USB Image: `wget` `http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.6.7.img.gz`
+- Release notes and checksum: `wget` `http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.6.7.notes`
 
 ### Compute node USB image
 
-- USB Image: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.6.7.img.gz
-- Release notes and checksum: http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.6.7.notes
+- USB Image: `wget` `http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.6.7.img.gz`
+- Release notes and checksum: `wget` `http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.6.7.notes`
 
 
 #### 2.6.6
