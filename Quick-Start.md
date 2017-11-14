@@ -1,4 +1,4 @@
-# Danube Cloud Quick Start Guide: First compute node installation
+# Danube Cloud Quick Start Guide: First Compute Node Installation
 
 
 This tutorial should get you from zero, to running your first Danube Cloud Community Edition compute node.
@@ -11,7 +11,7 @@ To set up a Danube Cloud compute node you will need the following items:
 
 1. One free range physical server connected to a network (NTP, DNS)
 2. USB drive with at least 4GB capacity
-3. First compute node image
+3. First Compute Node image
 4. Configuration information for your new Compute node (see list below)
 
 ## Physical server
@@ -31,7 +31,7 @@ However, any reasonably new server should work.
 
 _We assume you are using a Linux machine to prepare the bootable USB drive. To prepare the bootable USB drive on different operating systems check our [USB preparation guide](https://docs.danubecloud.org/user-guide/install/before.html#creating-a-bootable-usb-flash-drive)._  
 
-First, download the latest First compute node (*hn*) image from <http://download.erigones.org/esdc/usb/stable/>. 
+First, download the latest First Compute Node (*hn*) image from a link in the [[Download]] section. 
 Note that First compute node images have a `esdc-ce-hn-*` prefix as opposed to normal Compute nodes, which are denoted by `esdc-ce-cn-*`.
 
 ```
