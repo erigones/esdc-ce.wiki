@@ -1,17 +1,12 @@
 # Download Danube Cloud Community Edition
 
-> All Danube Cloud Community Edition USB images can be downloaded from http://download.erigones.org/esdc/usb
-
-> All Danube Cloud Community Edition USB images can also be downloaded via https://danubecloud.com/demo/, where you can sign up and receive additional news and stay in touch for future support.
-
-
-The USB image must be properly [copied onto an empty USB flash drive](https://docs.danubecloud.org/user-guide/install/before.html#creating-a-bootable-usb-flash-drive) and can be [installed](https://docs.danubecloud.org/user-guide/install/compute-node.html) on a physical server with an Intel CPU with VT-x and EPT support.
+After downloading, the USB image must be properly [copied onto an empty USB flash drive](https://docs.danubecloud.org/user-guide/install/before.html#creating-a-bootable-usb-flash-drive) and can be [installed](https://docs.danubecloud.org/user-guide/install/compute-node.html) on a physical server with an Intel CPU with VT-x and EPT support.
 
 Please do read the user guide before using Danube Cloud: https://docs.danubecloud.org/
 
 ---- 
 
-We would really appreciate you letting us know about your experience with Danube Cloud: https://danubecloud.com/contact-us/
+> We would really appreciate you letting us know about your experience with Danube Cloud: https://danubecloud.com/contact-us/
 
 ---
 
