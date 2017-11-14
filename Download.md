@@ -6,7 +6,7 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 ---- 
 
-> We would really appreciate you letting us know your experience with Danube Cloud: https://danubecloud.com/contact-us/
+> We would really appreciate you letting us know your thoughts about Danube Cloud: https://danubecloud.com/contact-us/
 
 ---
 
