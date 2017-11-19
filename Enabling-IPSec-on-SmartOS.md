@@ -14,8 +14,42 @@ Tools that you will encounter during setup:
 
 ## IKE - Internet Key Exchange
 
+IKE is used to negotiate SA between the hosts. 
+First of all to define overall configuration of the IPSec, you need to edit `/etc/inet/ike/config`. Based on this file the keys for IPSec encryption are exchanged. You specify the phase 1 and 2 parameters.
 
+This is the file where you also define if you will be using certificates or pre-shared keys, if IKE will be using main of quick mode. The file operates by having 4 types of parameters:
+1. global params
+2. IKE phaase 1 transform defaults
+3. IKE rules defaults
+4. IKE rules 
 
+The following configuration sets global phase 1 and phase 2 configuration, and then more specific for the two hosts listed by `local_addr` and `remote_addr`. `local_addr` and `remote_addr` can also define specific subnet to which the IKE rule will apply.
+```
+p1_xform
+  { auth_method preshared oakley_group 5 auth_alg sha encr_alg 3des }
+p2_pfs 2
+{ label "test1-test2" local_addr 10.0.60.185 remote_addr 10.0.60.188 p1_xform { auth_method preshared oakley_group 5 auth_alg sha256 encr_alg aes } p2_pfs 5 }
+```
+The above defines following: default P1 transform will be using preshared keys as authorization method, and Oakley DH group for deriving keys for SA (security association) with number `5`, which based on values on man page is `MODP 1356-bit`. The authorization algorithm is SHA and encryption algorithm is 3des. For P2 we define PFS (perfect forward secrecy) to be oakley group 1024-bit.
+Between curly braces, starting with `label...` is the IKE rule for two specific hosts. What is different are authentication algorithm (SHA256) and encryption algorithm (AES), and for PFS we use oakley group 1536-bit. 
+
+Next we need to define our pre-shared keys for IKE. This How To does not tell you how to do authentication using PKI, but it can be found in man page of `ikecert`. But as general guide you will need to edit/provide following files
+``` 
+/etc/inet/secret/ike.privatekeys/
+/etc/inet/ike/publickeys/
+/etc/inet/ike/crls/
+```
+And of course, you need to reconfigure `/etc/inet/ike/config` to be aware that it should use certificates, instead of preshared keys.
+
+Lets look at the configuration of the preshared key for the above IKE config:  
+{
+    localidtype IP
+    localid 10.0.60.185
+    remoteidtype IP
+    remoteid 10.0.60.188
+    key "<replace-your-secret-key-here>"
+}
+You need to specify local and remote hosts' IPs, that will use this preshared key. If you don't use quotes, the value will be interpreted as hex-string.
 
 
 ### Debugging IKE configuration
