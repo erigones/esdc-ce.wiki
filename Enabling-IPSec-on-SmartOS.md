@@ -65,15 +65,32 @@ Finally, you need to configure IPSec policies using `/etc/inet/ipsecinit.conf` f
 ```
 The first line means that all outgoing traffic with destination port 4789 is subject to IPSec policy.
 Second line does the same, but for incoming traffic on port 4789.
-Third rule 
-
+Third rule says, that any traffic (both directions) with remote address from the defined subnet will bypass the IPSec. Bypass rules come before other rules, so this would mean that servers will communicate without IPSec on 10.0.60.0/24 network.
 The last line, commented out here, (`#` is used for comments) is example how to encrypt communication between two hosts explicitly.
 
 To display order in which rules will be applied use `-l` or `-L` with `ipsecconf` command:
 ```
 ipsecconf -l
 ```
-Using `ipsecconf` without any arguments will display current set of rules loaded by ipsec:policy SMF.
+Using `ipsecconf` without any arguments will display current set of rules loaded by ipsec:policy SMF. For the above configuration you would see something like this:
+```
+[root@smartos ~]# ipsecconf
+#INDEX 90 
+{ rport 4789 } ipsec {encr_algs aes encr_auth_algs sha512 sa shared}
+
+#INDEX 94 
+{ lport 4789 } ipsec {encr_algs aes encr_auth_algs sha512 sa shared}
+
+#INDEX 96 
+{ raddr 10.0.60.0/24
+    dir both
+} bypass {}
+```
+After this restart IPsec SMF services:
+```
+svc:/network/ipsec/ike:default
+svc:/network/ipsec/policy:default
+```
 
 
 ### Debugging IKE configuration
