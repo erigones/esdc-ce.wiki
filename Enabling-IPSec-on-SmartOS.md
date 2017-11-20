@@ -42,6 +42,7 @@ Next we need to define our pre-shared keys for IKE. This How To does not tell yo
 And of course, you need to reconfigure `/etc/inet/ike/config` to be aware that it should use certificates, instead of preshared keys.
 
 Lets look at the configuration of the preshared key for the above IKE config:  
+```
 {
     localidtype IP
     localid 10.0.60.185
@@ -49,7 +50,30 @@ Lets look at the configuration of the preshared key for the above IKE config:
     remoteid 10.0.60.188
     key "<replace-your-secret-key-here>"
 }
+```
 You need to specify local and remote hosts' IPs, that will use this preshared key. If you don't use quotes, the value will be interpreted as hex-string.
+
+Finally, you need to configure IPSec policies using `/etc/inet/ipsecinit.conf` file. You can think of this file as IP filter rules file. This is where you define which traffic gets encrypted by IPSec. The file enables very precise definition of what gets encrypted, but here is the simple configuration that I used for PoC:
+```
+{ rport 4789 } ipsec {encr_algs aes encr_auth_algs sha512 sa shared}
+{ lport 4789 } ipsec {encr_algs aes encr_auth_algs sha512 sa shared}
+{ raddr 10.0.60.0/24
+    dir both
+} bypass {}
+
+# {laddr 10.0.60.185 raddr 10.0.60.188} ipsec {encr_algs aes encr_auth_algs sha512 sa shared}
+```
+The first line means that all outgoing traffic with destination port 4789 is subject to IPSec policy.
+Second line does the same, but for incoming traffic on port 4789.
+Third rule 
+
+The last line, commented out here, (`#` is used for comments) is example how to encrypt communication between two hosts explicitly.
+
+To display order in which rules will be applied use `-l` or `-L` with `ipsecconf` command:
+```
+ipsecconf -l
+```
+Using `ipsecconf` without any arguments will display current set of rules loaded by ipsec:policy SMF.
 
 
 ### Debugging IKE configuration
