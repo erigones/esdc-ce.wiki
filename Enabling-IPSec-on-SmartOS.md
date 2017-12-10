@@ -53,7 +53,7 @@ Next we need to define our pre-shared keys for IKE. This howto will not tell you
 ```
 And of course, you need to reconfigure `/etc/inet/ike/config` to be aware that it should use certificates, instead of pre-shared keys.
 
-Lets look at the configuration of the pre-shared key for the above IKE config:  
+Lets look at the configuration of the pre-shared key for the above IKE config in `/etc/inet/secret/ike.preshared`:  
 ```
 {
     localidtype IP
