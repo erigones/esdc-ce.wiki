@@ -1,4 +1,4 @@
-# [2.6](Download#266)
+# [2.6](Download#267)
 
 - Codename: **Tuttlingen**
 - Platform: 20170624T192838Z (upstream/release-20170622)
