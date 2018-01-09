@@ -13,7 +13,7 @@ Let's start with some theory:
 
 ----
 
-At Erigones, we are building images daily. Mainly because some images are part of our [headnode USB image](https://github.com/erigones/esdc-ce/wiki/Project-Overview#esdc-factory). And of course, we do this automatically by using our Ansible-based project - [esdc-factory](https://github.com/erigones/esdc-factory). The hardest thing when creating images is that you have to take care of them and release new versions periodically. That's why automation is so important here. And the best thing with esdc-factory is that by using Ansible roles and tasks, image build scripts can share a lot of code and the code can be re-used for making other images as well.
+At Erigones, we are building images daily. Mainly because some images are part of our [first compute node USB image](https://github.com/erigones/esdc-ce/wiki/Project-Overview#esdc-factory). And of course, we do this automatically by using our Ansible-based project - [esdc-factory](https://github.com/erigones/esdc-factory). The hardest thing when creating images is that you have to take care of them and release new versions periodically. That's why automation is so important here. And the best thing with esdc-factory is that by using Ansible roles and tasks, image build scripts can share a lot of code and the code can be re-used for making other images as well.
 
 ----
 
