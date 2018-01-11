@@ -4,6 +4,6 @@ Currently, there isn't any global changelog and the changes are being documented
 
 - [USB VM appliances](https://github.com/erigones/esdc-factory) (integrated service VMs) - [esdc-factory/docs/appliances.rst](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
 
-- [USB image](https://github.com/erigones/esdc-factory) (changes in the installer and USB image build scripts) - [esdc-factory/docs/usb-image.rst#changelog](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#changelog)
+- [USB image](https://github.com/erigones/esdc-factory) (platform image, installer and USB image build scripts) - [esdc-factory/docs/usb-image.rst#changelog](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#changelog)
 
 Also see [release notes](Release-Notes).
