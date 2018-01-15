@@ -23,8 +23,8 @@ The monitoring (Zabbix) synchronization code was completely refactored for poten
 
 ### Changelogs
 
-- [esdc-ce - 2.6 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#267-released-on-2017-11-06)
-- [USB image 2.6 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#267-released-on-2017-11-06)
+- [esdc-ce - 2.6 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#267)
+- [USB image 2.6 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#267)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
 
 
@@ -43,8 +43,8 @@ This release adds compute node monitoring graphs into the API and GUI. CPU, Memo
 
 ### Changelogs
 
-- [esdc-ce - 2.5 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#253-released-on-2017-05-16)
-- [USB image 2.5 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#253-released-on-2017-05-16)
+- [esdc-ce - 2.5 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#253)
+- [USB image 2.5 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#253)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
 
 
@@ -61,8 +61,8 @@ The most visible changes are improvements of the UX in the GUI (UI elements are 
 
 ### Changelogs
 
-- [esdc-ce - 2.4 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#240-released-on-2017-02-22)
-- [USB image 2.4 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#240-released-on-2017-02-22)
+- [esdc-ce - 2.4 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#240)
+- [USB image 2.4 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#240)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
 
 
@@ -81,6 +81,6 @@ Initial open source release.
 
 ### Changelogs
 
-- [esdc-ce - 2.3 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#233-released-on-2017-02-04)
-- [USB image 2.3 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#233-released-on-2017-02-04)
+- [esdc-ce - 2.3 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#233)
+- [USB image 2.3 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#233)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
