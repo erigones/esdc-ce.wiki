@@ -11,7 +11,7 @@
 
 > **NOTE**: This version relates to a new platform version. [The platform image should be also updated](https://docs.danubecloud.org/user-guide/maintenance/update.html#updating-platform-image-on-compute-nodes). It is **required** when you plan to use: KVM live migration, network overlays or ~~want protection against the [Meltdown/Spectre](http://meltdownattack.com/) attacks~~ (TBD).
 
-> **NOTE**: The 3.x compute node cannot be installed into a Danube Cloud deployment with a 2.x management virtual server. The management virtual server has to be updated first.
+> **NOTE**: The 3.x compute node cannot be installed into a Danube Cloud deployment with a 2.x management virtual server. The [management server](https://docs.danubecloud.org/user-guide/install/admin-dc.html) has to be updated first.
 
 ----
 
