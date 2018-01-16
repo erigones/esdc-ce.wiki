@@ -1,3 +1,40 @@
+# [3.0](Download#300)
+
+- Codename: **TBD**
+- Platform: 20180105T193033Z (upstream/release-20180104)
+    - NOTE: The platform version will most likely change in the final release.
+- **3.0.0-beta1** released on: **2018-01-16**
+
+----
+
+> **NOTE**: When upgrading from 2.x, [the software update **must** be performed manually](https://docs.danubecloud.org/user-guide/maintenance/update.html#updating-danube-cloud-software-manually); first on the management server and then on all compute nodes.
+
+> **NOTE**: This version relates to a new platform version. [The platform image should be also updated](https://docs.danubecloud.org/user-guide/maintenance/update.html#updating-platform-image-on-compute-nodes). It is **required** when you plan to use: KVM live migration, network overlays or ~~want protection against the [Meltdown/Spectre](http://meltdownattack.com/) attacks~~ (TBD).
+
+> **NOTE**: The 3.x compute node cannot be installed into a Danube Cloud deployment with a 2.x management virtual server. The management virtual server has to be updated first.
+
+----
+
+The Danube Cloud Team is pleased to announce the preview release of [Danube Cloud](https://danubecloud.org) version 3.0.
+
+The new major version of Danube Cloud includes plenty of new features. The most interesting one will be definitely the introduction of **Live Migration** for KVM virtual machines. The Live Migration capability in Danube Cloud does not depend on shared storage. The decision to implement this feature was mostly based on wishes and needs of our users. This feature should be considered experimental for now.
+
+Another important feature inspired by requirements of our customers are **Network Overlays** and **VXLANs**. With this feature integrated into Danube Cloud it is much easier to interconnect compute nodes residing in various datacenters. It is now possible to control compute nodes in other physical locations connected via internet (without the need of a L2 connection). Virtual machines in different datacenters can see each other as if they were connected locally into the same local private switch.
+
+Version 3.0 also adds another major feature: Zabbix **Alert Management**. *Who* should receive alerts for *which* servers can be now configured via Danube Cloud. Listing of current and historical monitoring alerts is available from the Danube Cloud web management console.
+
+Besides many features and bug fixes, the official [User Guide](https://docs.danubecloud.org/user-guide) got also some interesting updates. Most notably there is now a **[Disaster Recovery HOWTO](https://docs.danubecloud.org/user-guide/howto/disaster-recovery.html)** and a new **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
+
+The 3.0 release includes a new system menu intended for Danube Cloud operators and the software update functionality was completely re-implemented. Therefore the upgrade from 2.x should be performed [manually](https://docs.danubecloud.org/user-guide/maintenance/update.html#updating-danube-cloud-software-manually).
+
+### [Download](Download#300)
+
+### Changelogs
+
+- [esdc-ce - 3.0 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#300)
+- [USB image 3.0 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#300)
+- [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
+
 # [2.6](Download#267)
 
 - Codename: **Tuttlingen**
