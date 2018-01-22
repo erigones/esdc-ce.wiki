@@ -4,8 +4,8 @@
 - Platform: 20180105T193033Z (upstream/release-20180104)
     - NOTE: The platform version will most likely change in the final release.
 - **3.0.0-beta3** released on: **2018-01-23**
-- **3.0.0-beta2** released on: **2018-01-22**
-- **3.0.0-beta1** released on: **2018-01-16**
+- 3.0.0-beta2 released on: 2018-01-22
+- 3.0.0-beta1 released on: 2018-01-16
 
 ----
 
