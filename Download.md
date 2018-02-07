@@ -39,13 +39,13 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 ### First compute node USB image
 
-- USB Image: `wget` `http://download.erigones.org/esdc/usb/unstable/esdc-ce-hn-3.0.0-beta3.img.gz`
-- Release notes and checksum: `http://download.erigones.org/esdc/usb/unstable/esdc-ce-hn-3.0.0-beta3.notes`
+- USB Image: `wget` `http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-3.0.0-rc1.img.gz`
+- Release notes and checksum: `http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-3.0.0-rc1.notes`
 
 ### Compute node USB image
 
-- USB Image: `wget` `http://download.erigones.org/esdc/usb/unstable/esdc-ce-cn-3.0.0-beta3.img.gz`
-- Release notes and checksum: `http://download.erigones.org/esdc/usb/unstable/esdc-ce-cn-3.0.0-beta3.notes`
+- USB Image: `wget` `http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-3.0.0-rc1.img.gz`
+- Release notes and checksum: `http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-3.0.0-rc1.notes`
 
 ## 2.6.7
 
