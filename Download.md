@@ -35,7 +35,7 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 [[Release notes|release-notes#30]]
 
-> **NOTE**: This is an **unstable/preview** release of the 3.0 version. Please read the [[release notes|release-notes#30]] before installing/upgrading.
+> **NOTE**: This is an **preview** release of the 3.0 version. Please read the [[release notes|release-notes#30]] before installing/upgrading.
 
 ### First compute node USB image
 
