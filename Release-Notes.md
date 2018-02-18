@@ -1,12 +1,13 @@
 # [3.0](Download#300)
 
 - Codename: **Vienna**
-- Platform: 20180105T193033Z (upstream/release-20180104)
+- Platform: **20180218T102008Z** (upstream/release-20180215)
     - NOTE: The platform version will most likely change in the final release.
-- **3.0.0-rc1** released on: **2018-02-07**
-- 3.0.0-beta3 released on: 2018-01-23
-- 3.0.0-beta2 released on: 2018-01-22
-- 3.0.0-beta1 released on: 2018-01-16
+- **3.0.0-rc2 <sup>platform: 20180218T102008Z (upstream/release-20180215)</sup> released on: 2018-02-19**
+- 3.0.0-rc1 <sup>platform: 20180105T193033Z [upstream/release-20180104)</sup> released on: 2018-02-07
+- 3.0.0-beta3 <sup>platform: 20180105T193033Z (upstream/release-20180104)</sup> released on: 2018-01-23
+- 3.0.0-beta2 <sup>platform: 20180105T193033Z (upstream/release-20180104)</sup> released on: 2018-01-22
+- 3.0.0-beta1 <sup>platform: 20180105T193033Z (upstream/release-20180104)</sup> released on: 2018-01-16
 
 ----
 
