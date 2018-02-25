@@ -1,3 +1,5 @@
+[![](https://danubecloud.org/img/danubecloud-logo-social.png)](https://danubecloud.org)
+
 - [Homepage](https://danubecloud.org)
 - [[Download]]
 - [[Release Notes]]
