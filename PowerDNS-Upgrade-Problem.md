@@ -6,7 +6,7 @@ PowerDNS is the integrated DNS service running on the [dns01.local](https://docs
 
 ### Affected users
 
-- Anyone who has installed a first Danube Cloud compute node using the USB image esdc-hn version **3.0.0-rc1** or **3.0.0-rc2**.
+- Anyone who has installed a first Danube Cloud compute node using the USB image **esdc-hn-** version **3.0.0-rc1** or **3.0.0-rc2**.
 - Anyone who has updated PowerDNS on the dns01.local VM to version **>=4.0**.
 
 You can run `svcs -x` and examine the `/var/adm/messages` log in the dns01.local VM to find out whether PowerDNS is working correctly.
