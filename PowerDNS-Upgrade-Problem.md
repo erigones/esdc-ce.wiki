@@ -34,7 +34,7 @@ Due to our wrong assumptions about the pkgsrc release process, we have fully upd
     [root@dns01 ~] svcadm {restart,clear} pdns pdns-recursor
     ```
     - If DNS does not work, add some working DNS server temporarily into `/etc/resolv.conf` (e.g. `8.8.8.8`).
-    - Use `cat /etc/pkgsrc_version` to find out the used pkgsrc release (only `2017Q4` and `2016Q4` are supported).
+    - You can check `/etc/pkgsrc_version` to find out the used pkgsrc release (only `2017Q4` and `2016Q4` are supported).
 
 #### Details:
 
