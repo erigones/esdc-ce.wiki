@@ -33,7 +33,8 @@ Due to our wrong assumptions about the pkgsrc release process, we have fully upd
                          https://pkgsrc.erigones.org/packages/SmartOS/<pkgsrc_release>/x86_64/All/powerdns40-recursor-4.0.8.tgz
     [root@dns01 ~] pkgin remove powerdns powerdns-pgsql pdns-recursor
     [root@dns01 ~] pkg_add powerdns40-4.0.5nb1.tgz powerdns40-pgsql-4.0.5.tgz owerdns40-recursor-4.0.8.tgz
-    [root@dns01 ~] svcadm {restart,clear} pdns pdns-recursor
+    [root@dns01 ~] svcadm restart pdns pdns-recursor
+    [root@dns01 ~] svcadm clear pdns pdns-recursor
     ```
     - If DNS does not work, add some working DNS server temporarily into `/etc/resolv.conf` (e.g. `8.8.8.8`).
     - You can check `/etc/pkgsrc_version` to find out the used pkgsrc release (only 2017Q4 and 2016Q4 are supported).
