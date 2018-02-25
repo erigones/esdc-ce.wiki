@@ -18,7 +18,7 @@
   - [*es* - Danube Cloud CLI](https://docs.danubecloud.org/api-reference/es.html)
   - [[FAQ]]
   - [[Known Issues|known-issues]]
-- [[Development and Contributing|Development]]
+- [[Development & Contributing|Development]]
   - [[Project Overview]]
   - [[Contribution Guide]]
   - [[Danube Cloud Architecture|esdc-architecture]]
