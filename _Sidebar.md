@@ -1,4 +1,4 @@
-[![](https://danubecloud.org/img/danubecloud-logo-social.png)](https://danubecloud.org)
+[![](https://raw.githubusercontent.com/erigones/esdc-docs/master/user-guide/esdc/img/danubecloud-logo.png)](https://danubecloud.org)
 
 - [Homepage](https://danubecloud.org)
 - [[Download]]
