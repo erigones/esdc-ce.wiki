@@ -1,13 +1,13 @@
 PowerDNS is the integrated DNS service running on the [dns01.local](https://docs.danubecloud.org/user-guide/install/admin-dc.html) (esdc-dns) zone in the admin virtual datacenter of your Danube Cloud deployment.
 
-- PowerDNS in version **>=4.1** is not currently compatible with Danube Cloud
-- PowerDNS in version **4.0.x** does not work correctly with the database running on [mgmt01.local](https://docs.danubecloud.org/user-guide/install/admin-dc.html) with Danube Cloud **<=3.0.0-rc2**
+- PowerDNS in version **>=4.1** is not currently compatible with Danube Cloud.
+- PowerDNS in version **4.0.x** does not work correctly with the database running on [mgmt01.local](https://docs.danubecloud.org/user-guide/install/admin-dc.html) VM with Danube Cloud **<=3.0.0-rc2**.
 
 
 ### Affected users
 
-- Anyone who has installed a first Danube Cloud compute node using the USB image esdc-hn version **3.0.0-rc1** or **3.0.0-rc2**
-- Anyone who has updated PowerDNS on the dns01.local to version **>=4.0**
+- Anyone who has installed a first Danube Cloud compute node using the USB image esdc-hn version **3.0.0-rc1** or **3.0.0-rc2**.
+- Anyone who has updated PowerDNS on the dns01.local VM to version **>=4.0**.
 
 
 ### Cause
