@@ -27,6 +27,7 @@ Due to our wrong assumptions about the pkgsrc release process, we have fully upd
 2. SSH into the first compute node and from there SSH or zlogin to the dns01.local zone.
 3. Inside dns01.local: 
     ```bash
+    [root@dns01 ~] cat /etc/pkgsrc_version
     [root@dns01 ~] wget https://pkgsrc.erigones.org/packages/SmartOS/<pkgsrc_release>/x86_64/All/powerdns40-4.0.5nb1.tgz \
                          https://pkgsrc.erigones.org/packages/SmartOS/<pkgsrc_release>/x86_64/All/powerdns40-pgsql-4.0.5.tgz \
                          https://pkgsrc.erigones.org/packages/SmartOS/<pkgsrc_release>/x86_64/All/powerdns40-recursor-4.0.8.tgz
