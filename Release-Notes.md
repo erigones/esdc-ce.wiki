@@ -1,10 +1,10 @@
 # [3.0](Download#300)
 
 - Codename: **Vienna**
-- Platform: **20180218T102008Z** (upstream/release-20180215)
+- Platform: **20180318T095138Z** (upstream/release-20180215)
     - NOTE: The platform version will most likely change in the final release.
-- 3.0.0-rc4 <sup>platform: 20180318T095138Z (upstream/release-20180315)</sup> released on: 2018-03-21
-- **3.0.0-rc3** <sup>platform: 20180218T102008Z (upstream/release-20180215)</sup> released on: **2018-02-25**
+- **3.0.0-rc4** <sup>platform: 20180318T095138Z (upstream/release-20180315)</sup> released on: **2018-03-21**
+- 3.0.0-rc3 <sup>platform: 20180218T102008Z (upstream/release-20180215)</sup> released on: 2018-02-25
 - 3.0.0-rc2 <sup>platform: 20180218T102008Z (upstream/release-20180215)</sup> released on: 2018-02-19 - This and previous releases were shipped with a [broken PowerDNS integration within Danube Cloud](PowerDNS-Upgrade-Problem) (affects only new installations)
 - 3.0.0-rc1 <sup>platform: 20180105T193033Z [upstream/release-20180104)</sup> released on: 2018-02-07
 - 3.0.0-beta3 <sup>platform: 20180105T193033Z (upstream/release-20180104)</sup> released on: 2018-01-23
@@ -15,7 +15,7 @@
 
 > **NOTE**: When upgrading from 2.x, [the software update **must** be performed manually](https://docs.danubecloud.org/user-guide/maintenance/update.html#updating-danube-cloud-software-manually); first on the management server and then on all compute nodes.
 
-> **NOTE**: This version relates to a new platform version. [The platform image should be also updated](https://docs.danubecloud.org/user-guide/maintenance/update.html#updating-platform-image-on-compute-nodes). It is **required** when you plan to use: KVM live migration, network overlays or ~~want protection against the [Meltdown/Spectre](https://meltdownattack.com/) attacks~~ (TBD).
+> **NOTE**: This version relates to a new platform version. [The platform image should be also updated](https://docs.danubecloud.org/user-guide/maintenance/update.html#updating-platform-image-on-compute-nodes). It is **required** when you plan to use: KVM live migration, network overlays or want protection against the [Meltdown/Spectre](https://meltdownattack.com/) attacks.
 
 > **NOTE**: The 3.x compute node cannot be connected into a Danube Cloud installation with a 2.x management virtual server. The [management server](https://docs.danubecloud.org/user-guide/install/admin-dc.html) has to be updated first.
 
