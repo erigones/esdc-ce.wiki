@@ -20,7 +20,7 @@
 
 ----
 
-The Danube Cloud Team is pleased to announce the preview release of [Danube Cloud](https://danubecloud.org) version 3.0.
+The Danube Cloud Team is pleased to announce the release of [Danube Cloud](https://danubecloud.org) version 3.0.
 
 The new major version of Danube Cloud includes plenty of new features. The most interesting one will be definitely the introduction of **Live Migration** for KVM virtual machines. The Live Migration capability in Danube Cloud does not depend on shared storage. The decision to implement this feature was mostly based on wishes and needs of our users. This feature should be considered experimental for now.
 
