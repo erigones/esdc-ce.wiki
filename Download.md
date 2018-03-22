@@ -6,14 +6,10 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 ---- 
 
-> We would really appreciate you letting us know your thoughts about Danube Cloud: https://danubecloud.com/contact-us/
-
----
-
 # Versions
 
 * [3.0.0](#300)
-* [2.6.7](#267)
+* ~~[2.6.7](#267)~~
 * ~~[2.6.6](#266)~~
 * ~~[2.6.5](#265)~~
 * ~~[2.6.4](#264)~~
@@ -35,7 +31,7 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 [[Release notes|release-notes#30]]
 
-> **NOTE**: This is an **preview** release of the 3.0 version. Please read the [[release notes|release-notes#30]] before installing/upgrading.
+> **NOTE**: Please read the [[release notes|release-notes#30]] before installing/upgrading.
 
 ### First compute node USB image
 
@@ -47,21 +43,7 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 - USB Image: `wget` `http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-3.0.0-rc4.img.gz`
 - Release notes and checksum: `http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-3.0.0-rc4.notes`
 
-## 2.6.7
-
-[[Release notes|release-notes#26]]
-
-### First compute node USB image
-
-- USB Image: `wget` `http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.6.7.img.gz`
-- Release notes and checksum: `http://download.erigones.org/esdc/usb/stable/esdc-ce-hn-2.6.7.notes`
-
-### Compute node USB image
-
-- USB Image: `wget` `http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.6.7.img.gz`
-- Release notes and checksum: `http://download.erigones.org/esdc/usb/stable/esdc-ce-cn-2.6.7.notes`
-
-
+#### 2.6.7
 #### 2.6.6
 #### 2.6.5
 #### 2.6.4
