@@ -2,7 +2,8 @@
 
 - Codename: **Vienna**
 - Platform: **20180318T095138Z** (upstream/release-20180315)
-- **3.0.0-rc4** <sup>platform: 20180318T095138Z (upstream/release-20180315)</sup> released on: **2018-03-21**
+- **3.0.0-rc5** <sup>platform: 20180318T095138Z (upstream/release-20180315)</sup> released on: **2018-04-16**
+- 3.0.0-rc4 <sup>platform: 20180318T095138Z (upstream/release-20180315)</sup> released on: 2018-03-21
 - 3.0.0-rc3 <sup>platform: 20180218T102008Z (upstream/release-20180215)</sup> released on: 2018-02-25
 - 3.0.0-rc2 <sup>platform: 20180218T102008Z (upstream/release-20180215)</sup> released on: 2018-02-19 - This and previous releases were shipped with a [broken PowerDNS integration within Danube Cloud](PowerDNS-Upgrade-Problem) (affects only new installations)
 - 3.0.0-rc1 <sup>platform: 20180105T193033Z [upstream/release-20180104)</sup> released on: 2018-02-07
