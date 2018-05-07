@@ -14,7 +14,7 @@
 
 ----
 
-> **NOTE**: When upgrading from 2.x, [the software update **must** be performed manually](https://docs.danubecloud.org/user-guide/maintenance/update.html#updating-danube-cloud-software-manually); first on the management server and then on all compute nodes.
+> **NOTE**: When upgrading from 2.x, [the software update **must** be performed manually](https://docs.danubecloud.org/user-guide/maintenance/update.html#updating-danube-cloud-software-manually); first on the management server and then on all compute nodes. On compute nodes, first, upgrade the software (using `esdc-git-update`) and only after that you can upgrade the platform.
 
 > **NOTE**: This version relates to a new platform version. [The platform image should be also updated](https://docs.danubecloud.org/user-guide/maintenance/update.html#updating-platform-image-on-compute-nodes). It is **required** when you plan to use: KVM live migration, network overlays or want protection against the [Meltdown](https://meltdownattack.com/) attack.
 
