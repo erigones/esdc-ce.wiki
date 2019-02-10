@@ -7,4 +7,7 @@
 | PowerDNS | 4.0 | ??? |
 | PostgreSQL | 9.5 | 2021Q1 |
 | Python | 2.7 | 2020Q1 |
-| ESDC Python deps | xxx | xxx |
+
+### Python dependencies
+
+- Django 1.8 - EOL
