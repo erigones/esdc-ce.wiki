@@ -11,3 +11,4 @@
 ### Python dependencies
 
 - Django 1.8 - EOL
+- Celery 3.1 - EOL
