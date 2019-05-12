@@ -1,4 +1,4 @@
-# [4.0](Download#400)
+# [4.0](Download#40)
 - Codename: **Bratislava**
 - Platform: **20190314T022406Z** (upstream/release-20190314)
 - Released on: TBD
@@ -18,7 +18,7 @@ Next big enterprise version feature is **High availability** of the management G
 
 Interesting change is also increasing number of possible vNICs for VMs from 6 to 16.
 
-For full list of smaller changes and fixes, please see the [Changelog](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#400).
+For full list of smaller changes and fixes, please see the [Changelog](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#40).
 
 > **Upgrading note**: Althrough it is not directly related to the Danube Cloud upgrade, you should know it because Danube Cloud CentOS images use the cloud-init.
 New version of cloud-init package (v18.2) changes behavior when setting a hostname. Now it tries to set an OS hostname even if the hostname is not present in the VM metadata settings. Consequently, after you upgrade OS in the VM and reboot, you might end up with hostname set to VM's UUID string. To avoid it, please go to VM settings and create a metadata key *hostname* with the desired value.
