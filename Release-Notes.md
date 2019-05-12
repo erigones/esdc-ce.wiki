@@ -22,7 +22,7 @@ For full list of smaller changes and fixes, please see the [Changelog](https://g
 
 > **Upgrading note 1**: You need a working internet connection from nodes and management VMs for upgrade to succeed.
 
-> **Upgrading note 2**: Upgrade steps: management server, node software, node platform.
+> **Upgrading note 2**: Upgrade steps: management server, node software, node platform, OS in mgmt VMs (*yum update* / *pkgin full-upgrade*), packages on each node (*pkgin full-upgrade*). See also **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
 
 > **Upgrading note 3**: Althrough it is not directly related to the Danube Cloud upgrade, you should know it because Danube Cloud CentOS images use the cloud-init.
 New version of cloud-init package (v18.2) changes behavior when setting a hostname. Now it tries to set an OS hostname even if the hostname is not present in the VM metadata settings. Consequently, after you upgrade OS in the VM and reboot, you might end up with hostname set to VM's UUID string. To avoid it, please go to VM settings and create a metadata key *hostname* with the desired value.
