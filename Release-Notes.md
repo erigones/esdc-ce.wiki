@@ -1,3 +1,30 @@
+# [4.0](Download#400)
+- Codename: **Bratislava**
+- Platform: **20190314T022406Z** (upstream/release-20190314)
+- Released on: TBD
+
+-----
+
+The Danube Cloud Team is pleased to announce the release of Danube Cloud version 4.0. 
+
+Big change is that all features from the *Enterprise version* were merged into this *Community version*. We value the power of open source and this was the last step towards it. We still offer the support for both versions to help you to get the most from our software and to help you in unexpected situations.
+
+One of these enterprise features is **VM replication** that allows you continuously incrementally and consistently replicate VM disk to other selected compute node, allowing an instant one-click VM restore on the other compute node in case of the original compute node failure.
+
+Next big enterprise version feature is **High availability** of the management GUI/API. The helper scripts *ha-prepare* and *ha-deploy* will walk you through the steps of
+ deploying additional VMs *mgmt02* and *mgmt03* and ansible-based playbook will cluster them together with corosync/pacemaker stack. Please note that this is not an install-and-forget feature. It is important to know at least something about managing the pacemaker clusters so you know what to do in case of failure. Support can be helpful here.
+
+*Live migration* code has also received improvements. SmartOS has implemented better VM system clock handling and therefore you can use default OS configuration inside VMs during migrations (before this release, we have recommended to use HPET clock source instead of TSC).
+
+Interesting change is also increasing number of possible vNICs for VMs from 6 to 16.
+
+For full list of smaller changes and fixes, please see the [Changelog](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#400).
+
+> **Upgrading note**: Althrough it is not directly related to the Danube Cloud upgrade, you should know it because Danube Cloud CentOS images use the cloud-init.
+New version of cloud-init package (v18.2) changes behavior when setting a hostname. Now it tries to set an OS hostname even if the hostname is not present in the VM metadata settings. Consequently, after you upgrade OS in the VM and reboot, you might end up with hostname set to VM's UUID string. To avoid it, please go to VM settings and create a metadata key *hostname* with the desired value.
+From Danube Cloud 4.0, this metadata entry is added automatically for all newly created VMs.
+
+
 # [3.0](Download#300)
 
 - Codename: **Vienna**
