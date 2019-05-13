@@ -1,6 +1,6 @@
 # [4.0](Download#40)
 - Codename: **Bratislava**
-- Platform: **20190314T022406Z** (upstream/release-20190314)
+- Platform: **20190422T104439Z** (upstream/release-20190314)
 - Released on: TBD
 
 -----
@@ -11,7 +11,7 @@ The biggest change is that all features from the *Enterprise edition* were merge
 
 One of these enterprise features is **VM replication** which enables continuously, incrementally and consistently replicate VM disks onto other compute nodes, allowing an instant one-click VM restore on the other compute node in case of a failure of the original compute node.
 
-The next big enterprise version feature is **High availability** of the management GUI/API. The helper scripts *ha-prepare* and *ha-deploy* will walk you through the steps of deploying additional VMs *mgmt02* and *mgmt03* and an ansible-based playbook will cluster them together with a corosync/pacemaker stack. Please note that this is not an install-and-forget feature. It is important to know at least something about managing pacemaker clusters so you know what to do in case of a failure. Support can be helpful here.
+The next big enterprise version feature is **High availability** of the management GUI/API. The helper scripts *ha-prepare* and *ha-deploy* will walk you through the steps of deploying additional VMs *mgmt02* and *mgmt03* and an ansible-based playbook will cluster them together by a corosync/pacemaker stack. Please note that this is not an install-and-forget feature. It is important to know at least something about managing pacemaker clusters so you know what to do in case of a failure. Support can be helpful here.
 
 *Live migration* code has also received improvements. SmartOS has implemented better VM system clock handling and therefore you can use default OS configuration inside VMs during migrations (before this release, we have recommended to use HPET clock source instead of TSC).
 
@@ -24,7 +24,7 @@ For a full list of smaller changes and fixes, please see the [Changelog](https:/
 > **Upgrading note 2**: Upgrade steps: management server, node software, node platform, OS in mgmt VMs (*yum update* / *pkgin full-upgrade*), packages on each node (*pkgin full-upgrade*). See also **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
 
 > **Upgrading note 3**: Although, it is not directly related to the Danube Cloud upgrade, you should know it because Danube Cloud CentOS images use the cloud-init.
-New version of the cloud-init package (v18.2) changes behavior when setting a hostname. Now it tries to set an OS hostname even if the hostname is not present in the VM metadata settings. Consequently, after you upgrade the OS in a VM and reboot, you might end up with hostname set to VM's UUID string. To avoid it, please go to VM settings and create a metadata key *hostname* with the desired value.
+New version of the cloud-init package (v18.2) changes behavior in setting a hostname. Now it tries to set an OS hostname even if the hostname is not present in the VM metadata settings. Consequently, after you upgrade the OS in a VM and reboot, you might end up with a hostname set to VM's UUID string. To avoid it, please go to [VM settings](https://docs.danubecloud.org/user-guide/gui/servers/details.html#managing-a-virtual-server) and create a [metadata](https://docs.danubecloud.org/user-guide/howto/mdata.html#metadata) key *hostname* with the desired value.
 Starting with Danube Cloud 4.0, this metadata entry is added automatically for all newly created VMs.
 
 
