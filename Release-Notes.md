@@ -1,7 +1,7 @@
 # [4.0](Download#40)
 - Codename: **Bratislava**
 - Platform: **20190422T104439Z** (upstream/release-20190328)
-- Released on: TBD
+- Released on: 2019-05-14
 
 -----
 
