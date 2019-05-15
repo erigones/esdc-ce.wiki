@@ -19,11 +19,11 @@ Interesting change is also increasing number of possible vNICs for VMs from 6 to
 
 For a full list of smaller changes and fixes, please see the [Changelog](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#40).
 
+> **Quick upgrade steps**: snapshot of admin VMs (recommended), upgrade management server, node software, node platform, (optional) OS in mgmt VMs (*yum update* / *pkgin full-upgrade*), (optional) packages on each node (*pkgin full-upgrade*). See also **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
+
 > **Upgrading note 1**: You need a working internet connection from nodes and management VMs for upgrade to succeed.
 
-> **Upgrading note 2**: Upgrade steps: management server, node software, node platform, OS in mgmt VMs (*yum update* / *pkgin full-upgrade*), packages on each node (*pkgin full-upgrade*). See also **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
-
-> **Upgrading note 3**: Although, it is not directly related to the Danube Cloud upgrade, you should know it because Danube Cloud CentOS images use the cloud-init.
+> **Upgrading note 2**: Although, it is not directly related to the Danube Cloud upgrade, you should know it because Danube Cloud CentOS images use the cloud-init.
 New version of the cloud-init package (v18.2) changes behavior in setting a hostname. Now it tries to set an OS hostname even if the hostname is not present in the VM metadata settings. Consequently, after you upgrade the OS in a VM and reboot, you might end up with a hostname set to VM's UUID string. To avoid it, please go to [VM settings](https://docs.danubecloud.org/user-guide/gui/servers/details.html#managing-a-virtual-server) and create a [metadata](https://docs.danubecloud.org/user-guide/howto/mdata.html#metadata) key *hostname* with the desired value.
 Starting with Danube Cloud 4.0, this metadata entry is added automatically for all newly created VMs.
 
