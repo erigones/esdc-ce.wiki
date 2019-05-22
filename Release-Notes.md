@@ -5,7 +5,7 @@
 
 -----
 
-The Danube Cloud Team is pleased to announce the release of Danube Cloud version 4.0. 
+The Danube Cloud Team is pleased to announce the release of Danube Cloud version 4. 
 
 The biggest change is that all features from the *Enterprise edition* were merged into this *Community edition*. We value the power of open source and this was the final step towards it. We still offer support for both editions to help you to get the most out of Danube Cloud and to help you in unexpected situations.
 
