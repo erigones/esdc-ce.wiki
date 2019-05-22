@@ -8,7 +8,8 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 # Versions
 
-* [4.0](#40)
+* [4.1](#41)
+* ~~[4.0](#40)~~
 * ~~[3.0.0](#300)~~
 * ~~[2.6.7](#267)~~
 * ~~[2.6.6](#266)~~
@@ -27,6 +28,20 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 * ~~[2.3.2](#232)~~
 * ~~[2.3.1](#231)~~
 * ~~[2.3.0](#230)~~
+
+## 4.1
+
+> **NOTE**: Please read the [[release notes|release-notes#41]] before installing/upgrading.
+
+### First compute node USB image
+
+- USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.1.img.gz (2.9G)
+- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.0.notes
+
+### Compute node USB image
+
+- USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.1.img.gz (1G)
+- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.0.notes
 
 ## 4.0
 
