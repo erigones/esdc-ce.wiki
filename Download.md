@@ -36,12 +36,12 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 ### First compute node USB image
 
 - USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.1.img.gz (2.9G)
-- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.0.notes
+- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.1.notes
 
 ### Compute node USB image
 
 - USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.1.img.gz (1G)
-- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.0.notes
+- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.1.notes
 
 ## 4.0
 
