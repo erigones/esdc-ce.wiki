@@ -19,7 +19,7 @@ Interesting change is also increasing number of possible vNICs for VMs from 6 to
 
 For a full list of smaller changes and fixes, please see the [Changelog](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#40).
 
-> **Quick upgrade steps**: snapshot of admin VMs (recommended), upgrade of management server, nodes, node platform, (optional) OS in mgmt VMs (*yum update* / *pkgin full-upgrade*), (optional) packages on each node (*pkgin full-upgrade*). See also **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
+> **Quick upgrade steps**: create a snapshot of admin VMs (recommended), upgrade of management server, upgrade of nodes software, upgrade the node SmartOS platform, (optional) upgrade OS in mgmt VMs (*yum update* / *pkgin full-upgrade*). See also **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
 
 > **Upgrading note 1**: You need a working internet connection from nodes and management VMs for upgrade to succeed.
 
