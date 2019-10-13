@@ -21,6 +21,8 @@
 
 * [[Building Danube Cloud|building-danube-cloud]]
 
+* [[How to add new files into the DC platform|add-files-into-platform]]
+
 * [[Python requirements|python-requirements]]
 
 * [[TODO]]
