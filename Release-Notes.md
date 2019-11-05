@@ -25,13 +25,13 @@ The biggest change is that all features from the *Enterprise edition* were merge
 
 One of these enterprise features is **VM replication** which enables continuously, incrementally and consistently replicate VM disks onto other compute nodes, allowing an instant one-click VM restore on the other compute node in case of a failure of the original compute node.
 
-The next big enterprise version feature is **High availability** of the management GUI/API. The helper scripts *ha-prepare* and *ha-deploy* will walk you through the steps of deploying additional VMs *mgmt02* and *mgmt03* and an ansible-based playbook will cluster them together by a corosync/pacemaker stack. Please note that this is not an install-and-forget feature. It is important to know at least something about managing pacemaker clusters so you know what to do in case of a failure. Support can be helpful here.
+The next big enterprise version feature is **High availability** of the management GUI/API. The helper scripts *ha-prepare* and *ha-deploy* will walk you through the steps of deploying additional VMs *mgmt02* and *mgmt03* and an ansible-based playbook will cluster them together by a corosync/pacemaker stack. Please note that this is not an install-and-forget feature. It is important to know at least something about managing pacemaker clusters so you know what to do in case of a failure. Paid support can be very helpful here.
 
 *Live migration* code has also received improvements. SmartOS has implemented better VM system clock handling and therefore you can use default OS configuration inside VMs during migrations (before this release, we have recommended to use HPET clock source instead of TSC).
 
-Interesting change is also increasing number of possible vNICs for VMs from 6 to 16.
+Interesting change is also increased number of possible vNICs for VMs from 6 to 16.
 
-For a full list of smaller changes and fixes, please see the [Changelog](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#40).
+For a full list of smaller changes and fixes, please see the [Changelog](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst).
 
 > **Quick upgrade steps**: create a snapshot of admin VMs (recommended), upgrade of management server, upgrade of nodes software, upgrade the node SmartOS platform, (optional) upgrade OS in mgmt VMs (*yum update* / *pkgin full-upgrade*). See also **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
 
