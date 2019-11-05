@@ -1,7 +1,21 @@
-# [4.x](Download#41)
+# [4.x](Download#42)
+- Last release: 2019-11-03
 - Codename: **Bratislava**
+
+### Changelogs
+- [esdc-ce - 4.2 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#42)
+- [USB image 4.2 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#42)
+- [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
+
+# [4.2](Download#42)
+- Platform: **20191019T085327Z** (upstream/release-20191010)
+- Release: 2019-11-03
+
+From now on, Danube Cloud supports hybrid UEFI/BIOS boot. You can boot both ways using the same USB image. Fresh disk installs of `v4.2` and later also support hybrid boot.
+
+# [4.1](Download#41)
 - Platform: **20190422T104439Z** (upstream/release-20190328)
-- Last release: 2019-05-22
+- Release: 2019-05-22
 
 -----
 
