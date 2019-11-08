@@ -30,6 +30,11 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 * ~~[2.3.1](#231)~~
 * ~~[2.3.0](#230)~~
 
+**Download mirrors:**<br>
+https://download.erigones.org/esdc/usb/stable/<br>
+http://download.coredc.ru/esdc/usb/stable/
+
+
 ## 4.2
 
 > **NOTE**: Please read the [[release notes|release-notes#42]] before installing/upgrading.
