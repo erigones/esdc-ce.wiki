@@ -43,12 +43,12 @@ https://download.anani.be/esdc/usb/stable/
 ### First compute node USB image
 
 - USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.2.img.gz (3.1G)
-- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.2.notes
+- Image info and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.2.notes
 
 ### Compute node USB image
 
 - USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.2.img.gz (1.1G)
-- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.2.notes
+- Image info and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.2.notes
 
 ## 4.1
 
