@@ -6,13 +6,12 @@
 - Add 428 HTTP status code into sphinxcontrib-httpdomain (dano)
 - Add AD/LDAP auth support (janci)
 - Improve Sphinx documentation search (palo)
-- Improve VM import (create import script and update user guide) (janci)
-   - include image conversion script directly to image server (janci) - related to #140
+- Include image conversion script directly to image server (janci) - related to #140
 - Snapshots and checkpoints...
 
 ## Big issues
 
-- libcloud (janci)
+- ~~libcloud (janci)~~
 - INSTALLER: allow creating multiple networks, aggregations and nic tags at install time (janci)
 - Build PFSense image - [inspiration](https://nullworks.wordpress.com/2013/12/19/pfsense-on-smartos-kvm-zone/) and [bonus objective](https://github.com/ndejong/pfsense_fauxapi) (janci)
 - Flot chart is misleading when there are no data for some time range (line should be not approximate but invisible when there are no data (palo)
@@ -23,8 +22,6 @@
 - Add metadata column to bulk VM import using xls file (janci)
 - Simple virtual datacenter wizard (ricco)
 - Simple virtual datacenter removal (detaching shouldn't be done piece by piece) (?)
-- NEW qemu / KVM2 branch (dano)
-- Live migration (janci)
 - Switch Django AutoField to BigAutoField in some models (dano) 
 - Authentication using client SSL certificate (otis)
 - Support for a graceful shutdown from UPS (NetworkUPSTools, APCUPSD, ...) (?)
@@ -37,12 +34,11 @@
 - ~~Upload ISO images via GUI (dano)~~
 - ~~Upload VM images via GUI/API (janci); Bonus: auto convert of vmdk or vdi images after upload~~
 - Add Gmail-like keyboard shortcuts to GUI (miro)
-- Debug data collector (collect anonymized information from log files and command output) (otis)
+- Debug data collector (scritp to collect anonymized information from log files and command outputs on demand) (otis)
 - Flat GUI design, sharp corners, etc... (dano)
 - Create VM snapshots from the server list, so they can be synchronized.. e.g: app+db consistency (janci)
 - Zabbix webcheck integration (dano)
 - Add progress bar for image import (into image server, onto compute node) (janci)
 - Add progress bar for VM migration (janci)
 - [Fix DELETE /task/(task_id)](https://github.com/erigones/esdc-ce/issues/42) (palo, dano)
-- Document `answers.json` install file (dano)
 - Dashboard (dano)
