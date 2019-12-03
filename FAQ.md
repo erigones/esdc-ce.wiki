@@ -13,7 +13,7 @@ Generated key that can be used instead of user/password authentication. It is vi
 
 ## What is a callback key?
 
-Generated key which is used to verify, if a callback response comes from you Danube Cloud installation.
+This key is used to verify whether a callback response comes from your Danube Cloud installation.
 
 ## How shall I verify callbacks with a callback key?
 
@@ -21,8 +21,8 @@ The callback response will contain a random token and a verification string. You
 
 ## How to upload a custom ISO image?
 
-Unfortunately, this feature is not built into Danube Cloud yet, but Danube Cloud supports custom ISO images. These images need to be distributed manually onto your compute node(s) into the `/iso` folder.
+Unfortunately, this feature is not built into Danube Cloud yet. However Danube Cloud supports custom ISO images. These images need to be distributed manually onto your compute node(s) into the `/iso` folder.
 
 ## How to enable built-in monitoring and better alerts and graphs?
 
-Monitoring and more accurate VM resource graphs can be turned on by enabling a monitoring agent, which is preconfigured in our VM disk images.
+Monitoring and more accurate VM resource graphs can be turned on by enabling a monitoring agent, which is preconfigured in our VM disk images. The agent has to be reachable by a monitoring server (`mon01.local` or a [dedicated monitoring server](https://docs.danubecloud.org/user-guide/monitoring/dc-monitoring-server.html#dc-monitoring)).
