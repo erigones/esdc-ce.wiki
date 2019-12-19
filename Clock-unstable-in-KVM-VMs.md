@@ -1,4 +1,14 @@
-There's an issue in SmartOS `kvm-clock` implementation that sometimes causes an OS clock to jump forward and then quickly backwards.
+There's an issue in SmartOS `kvm-clock` implementation that with some CPUs under (un)certain circumstances causes an OS clock to jump forward and then quickly backwards.
+```
+$ date
+Thu Dec 19 16:03:58 UTC 2019
+$ date
+Thu Dec 19 16:18:43 UTC 2019
+$ date
+Thu Dec 19 16:03:59 UTC 2019
+$ date
+Thu Dec 19 16:04:00 UTC 2019
+```
 
 One workaround is to set OS clocksource inside VM to `HPET`.
 
