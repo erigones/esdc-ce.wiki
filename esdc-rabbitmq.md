@@ -8,7 +8,7 @@ http://www.rabbitmq.com/
 
 ## Install
 
-We will use the [epel](https://fedoraproject.org/wiki/EPEL) repository and install the newest version (3.3):
+We will use the [epel](https://fedoraproject.org/wiki/EPEL) repository and install the newest version (>=3.3):
 ```
 yum install epel-release
 
