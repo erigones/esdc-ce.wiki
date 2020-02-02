@@ -15,6 +15,15 @@ yum install epel-release
 yum install rabbitmq-server
 ```
 
+## Enable and start
+
+Once installed start the service and enable so it starts automatically after reboot:
+```
+systemctl start rabbitmq-server
+
+systemctl enable rabbitmq-server
+```
+
 ## Configure
 
 [Start rabbitmq](#run), create a rabbitmq user with custom password, create a rabbitmq vhost and set permissions. Adjust the firewall.
