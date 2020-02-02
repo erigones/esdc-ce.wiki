@@ -46,11 +46,10 @@ firewall-cmd --reload
 ```
 
 
-## Run
+## Restart
 
 ```
-systemctl enable rabbitmq-server
-systemctl start rabbitmq-server
+systemctl restart rabbitmq-server
 ```
 
 
