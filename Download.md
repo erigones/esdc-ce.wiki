@@ -31,7 +31,7 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 * ~~[2.3.0](#230)~~
 
 **Download mirrors:**<br>
-https://download.erigones.org/esdc/usb/stable/<br>
+https://download.danube.cloud/esdc/usb/stable/<br>
 http://download.coredc.ru/esdc/usb/stable/<br>
 https://download.anani.be/esdc/usb/stable/
 
@@ -56,13 +56,13 @@ https://download.anani.be/esdc/usb/stable/
 
 ### First compute node USB image
 
-- USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.1.img.gz (2.9G)
-- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.1.notes
+- USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-hn-4.1.img.gz (2.9G)
+- Release notes and checksum: https://download.danube.cloud/esdc/usb/stable/esdc-ce-hn-4.1.notes
 
 ### Compute node USB image
 
-- USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.1.img.gz (1G)
-- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.1.notes
+- USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-4.1.img.gz (1G)
+- Release notes and checksum: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-4.1.notes
 
 ## 4.0
 
@@ -70,13 +70,13 @@ https://download.anani.be/esdc/usb/stable/
 
 ### First compute node USB image
 
-- USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.0.img.gz (2.9G)
-- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-4.0.notes
+- USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-hn-4.0.img.gz (2.9G)
+- Release notes and checksum: https://download.danube.cloud/esdc/usb/stable/esdc-ce-hn-4.0.notes
 
 ### Compute node USB image
 
-- USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.0.img.gz (1G)
-- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-4.0.notes
+- USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-4.0.img.gz (1G)
+- Release notes and checksum: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-4.0.notes
 
 ## 3.0.0
 
@@ -84,13 +84,13 @@ https://download.anani.be/esdc/usb/stable/
 
 ### First compute node USB image
 
-- USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-3.0.0.img.gz (3.2G)
-- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-hn-3.0.0.notes
+- USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-hn-3.0.0.img.gz (3.2G)
+- Release notes and checksum: https://download.danube.cloud/esdc/usb/stable/esdc-ce-hn-3.0.0.notes
 
 ### Compute node USB image
 
-- USB Image: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-3.0.0.img.gz (1.2G)
-- Release notes and checksum: https://download.erigones.org/esdc/usb/stable/esdc-ce-cn-3.0.0.notes
+- USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-3.0.0.img.gz (1.2G)
+- Release notes and checksum: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-3.0.0.notes
 
 #### 2.6.7
 #### 2.6.6
@@ -111,4 +111,4 @@ https://download.anani.be/esdc/usb/stable/
 #### 2.3.0
 ## Archive
 
-- Old USB images: http://download.erigones.org/esdc/usb/stable/
+- Old USB images: http://download.danube.cloud/esdc/usb/stable/
