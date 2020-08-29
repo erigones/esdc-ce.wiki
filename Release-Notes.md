@@ -12,11 +12,11 @@
 - Release: 2020-08-29
 
 Release highlights:
-* Bugfix for platform ``kvm-clock`` clocksource
-* Possibility to deploy `OPNSense VM <https://github.com/erigones/esdc-factory/blob/master/docs/contrib/opnsense.rst>`__ to serve as a router from ``admin`` to ``external`` network
+* With this release you can deploy [OPNSense VM](https://github.com/erigones/esdc-factory/blob/master/docs/contrib/opnsense.rst>) to serve as a router from ``admin`` to ``external`` network
 * Image size for the first compute node has increased from ``4GB` to ``6GB`` (the image for other compute nodes is still ``2GB``)
-* Redesign of embedded PowerDNS infrastructure, recursion is enabled only for networks defined in Danube Cloud.
 * From now on, installer generates ``/usbkey/answers.json`` file so you can do unattended installation more easily (just update ommited passwords and copy it to ``private/answers.json`` on installation USB key.
+* Bugfix for platform ``kvm-clock`` clocksource
+* Redesign of embedded PowerDNS infrastructure, recursion is enabled only for networks defined in Danube Cloud.
 * Changed default value of ``MON_ZABBIX_TEMPLATES_VM_RESTRICT``: now it is allowed by default to apply any Zabbix monitoring template to a VM from Danube Cloud GUI/API.
 
 > **Quick upgrade steps**: create a snapshot of admin VMs (recommended), upgrade of management server, upgrade of nodes software, upgrade the node SmartOS platform. See also **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
