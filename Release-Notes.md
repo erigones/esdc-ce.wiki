@@ -1,11 +1,25 @@
 # [4.x](Download#42)
-- Last release: 2019-11-03
+- Last release: 2020-08-29
 - Codename: **Bratislava**
 
 ### Changelogs
-- [esdc-ce - 4.2 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#42)
-- [USB image 4.2 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#42)
+- [esdc-ce - 4.3 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#43)
+- [USB image 4.3 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#43)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
+
+# [4.3](Download#43)
+- Platform: **20200715T230801Z** (upstream/release-20200715)
+- Release: 2020-08-29
+
+Release highlights:
+* Bugfix for platform ``kvm-clock`` clocksource
+* Possibility to deploy `OPNSense VM <https://github.com/erigones/esdc-factory/blob/master/docs/contrib/opnsense.rst>`__ to serve as a router from ``admin`` to ``external`` network
+* Image size for the first compute node has increased from ``4GB` to ``6GB`` (the image for other compute nodes is still ``2GB``)
+* Redesign of embedded PowerDNS infrastructure, recursion is enabled only for networks defined in Danube Cloud.
+* From now on, installer generates ``/usbkey/answers.json`` file so you can do unattended installation more easily (just update ommited passwords and copy it to ``private/answers.json`` on installation USB key.
+* Changed default value of ``MON_ZABBIX_TEMPLATES_VM_RESTRICT``: now it is allowed by default to apply any Zabbix monitoring template to a VM from Danube Cloud GUI/API.
+
+> **Quick upgrade steps**: create a snapshot of admin VMs (recommended), upgrade of management server, upgrade of nodes software, upgrade the node SmartOS platform. See also **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
 
 # [4.2](Download#42)
 - Platform: **20191019T085327Z** (upstream/release-20191010)
