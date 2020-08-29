@@ -14,7 +14,7 @@
 Release highlights:
 * With this release you can deploy [OPNSense VM](https://github.com/erigones/esdc-factory/blob/master/docs/contrib/opnsense.rst) to serve as a router from ``admin`` to ``external`` network
 * Image size for the first compute node has increased from ``4GB`` to ``6GB`` (the image for other compute nodes is still ``2GB``)
-* From now on, installer generates ``/usbkey/answers.json`` file so you can do unattended installation more easily (just update ommited passwords and copy it to ``private/answers.json`` on installation USB key.
+* From now on, installer generates ``/usbkey/answers.json`` file so you can do unattended installation more easily (just update passwords (because they were not written) and copy it to ``private/answers.json`` on installation USB key.
 * Bugfix for platform ``kvm-clock`` clocksource
 * Redesign of embedded PowerDNS infrastructure, recursion is enabled only for networks defined in Danube Cloud.
 * Changed default value of ``MON_ZABBIX_TEMPLATES_VM_RESTRICT``: now it is allowed by default to apply any Zabbix monitoring template to a VM from Danube Cloud GUI/API.
