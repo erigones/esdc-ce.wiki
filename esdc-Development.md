@@ -14,8 +14,12 @@ The esdc-ce project requires following application to be up and running, ideally
 
 Your workstation will also require some packages to be installed (dependencies for esdc-ce python requirements):
 
-- python, virtualenv
-- python-devel on Centos/Fedora (python-pip, python-virtualenv, libffi-dev and python-dev in Ubuntu)
+** WIP: Migrationg to Python3**
+
+- python, virtualenv -> Not required in future release
+- python3, virtualenv
+- python-devel on Centos/Fedora (python-pip, python-virtualenv, libffi-dev and python-dev in Ubuntu)   -> Not required in future release
+- python3-devel on Centos/Fedora (python3-pip, python3-virtualenv, libffi-dev and python3-dev in Ubuntu)
 - libffi-devel
 - openssl-devel
 - gcc, make, patch
