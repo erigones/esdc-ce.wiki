@@ -1,4 +1,4 @@
-## Note: fixed in DC release **v4.3**.
+## Note: fixed in DC release **v4.3** (platform 20200715T230801Z).
 
 There's an issue in SmartOS `kvm-clock` implementation that with some CPUs under (un)certain circumstances causes an OS clock to jump forward and then quickly backwards.
 ```
