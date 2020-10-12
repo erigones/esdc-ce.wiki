@@ -25,4 +25,4 @@ Unfortunately, this feature is not built into Danube Cloud yet. However Danube C
 
 ## How to enable built-in monitoring and better alerts and graphs?
 
-Monitoring and more accurate VM resource graphs can be turned on by enabling a monitoring agent, which is preconfigured in our VM disk images. The agent has to be reachable by a monitoring server (`mon01.local` or a [dedicated monitoring server](https://docs.danubecloud.org/user-guide/monitoring/dc-monitoring-server.html#dc-monitoring)).
+Monitoring and more accurate VM resource graphs can be turned on by enabling a monitoring agent, which is preconfigured in our VM disk images. The agent has to be reachable by a monitoring server (`mon01.local` or a [dedicated monitoring server](https://docs.danube.cloud/user-guide/monitoring/dc-monitoring-server.html#dc-monitoring)).
