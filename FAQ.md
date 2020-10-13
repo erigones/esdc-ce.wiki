@@ -1,3 +1,19 @@
+## How to clone a VM?
+There are two ways to do that:
+
+    1. Using image
+        0. (optional) Clean up the VM (remove ssh server keys, logs, unnecessary data, etc.)
+        1. Create snapshot of the VM you want to clone
+        2. In the list of VM snapshots, click on “Manage” button next to the snapshot you want to clone
+        3. Choose “Create Image”
+        4. Once the image is created, you have to attach it into destination virtual datacenter. 
+           Now you can use it to create one or more clones of the original VM.
+
+    2. Using the backup
+        1. Create a backup of the VM you want to clone
+        2. Create a new VM with empty disk (no image)
+        3. Clone the backup of the VM to the newly created VM
+
 
 ## Cannot connect to port after installing service XY on new VM, what's wrong?
 
