@@ -14,6 +14,25 @@ There are two ways to do that:
         2. Create a new VM with empty disk (no image)
         3. Clone the backup of the VM to the newly created VM
 
+## How to abort a hung task.
+Example: server is stuck in deploying status and nothing is being deployed.
+
+To cancel a running task, it is recommended to do it from command line. Download the [es command here](https://docs.danubecloud.org/api-reference/es.html#download).
+Before issuing the command, make sure the task is really not being processed to prevent half-done operations without a cleanup.
+
+```
+./es get /task           # find the pending task's uuid (visible also in GUI)
+./es put /task/(task_id)/cancel   # not all types of tasks can be canceled
+./es delete /task/(task_id) -force    # if the first command didn't succeed 
+```
+
+Use the last command with caution as it doesn't do a cleanup of what was already done.
+
+https://docs.danubecloud.org/api-reference/api/task.html#task-task-id-cancel
+
+https://docs.danubecloud.org/api-reference/api/task.html#delete--task-(task_id)
+
+By the way, the VM deploy task has timeout of 10 minutes. Sometimes it is worth to wait and it might resolve itself. The cause of hung tasks might be unsynchronized clock. Check the `ntpd` is working.
 
 ## Cannot connect to port after installing service XY on new VM, what's wrong?
 
