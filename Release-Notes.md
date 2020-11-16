@@ -1,11 +1,17 @@
-# [4.x](Download#43)
-- Last release: 2020-08-29
+# [4.x](Download#44)
+- Last release: 2020-11-16
 - Codename: **Bratislava**
 
 ### Changelogs
-- [esdc-ce - 4.3 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#43)
-- [USB image 4.3 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#43)
+- [esdc-ce - 4.4 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#44)
+- [USB image 4.4 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#44)
 - [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
+
+# [4.4](Download#44)
+- Platform: **20201111T142959Z** (upstream/release-20201105)
+- Release: 2020-11-16
+
+This release fixes the [security bug](https://www.illumos.org/issues/13242) in SmartOS and brings some minor platform bugfixes and GUI improvements. See [changelog](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst) for full list.
 
 # [4.3](Download#43)
 - Platform: **20200715T230801Z** (upstream/release-20200715)
