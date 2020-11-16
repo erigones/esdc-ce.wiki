@@ -39,7 +39,7 @@ https://download.anani.be/esdc/usb/stable/
 
 ## 4.4
 
-> **NOTE**: Please read the [[release notes|release-notes#43]] before installing/upgrading.
+> **NOTE**: Please read the [[release notes|release-notes#44]] before installing/upgrading.
 
 ### First compute node USB image
 
