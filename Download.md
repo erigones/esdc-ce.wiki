@@ -8,7 +8,8 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 
 # Versions
 
-* [4.3](#43)
+* [4.4](#44)
+* ~~[4.3](#43)~~
 * ~~[4.2](#42)~~
 * ~~[4.1](#41)~~
 * ~~[4.0](#40)~~
@@ -35,6 +36,21 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 https://download.danube.cloud/esdc/usb/stable/<br>
 http://download.coredc.ru/esdc/usb/stable/<br>
 https://download.anani.be/esdc/usb/stable/
+
+## 4.4
+
+> **NOTE**: Please read the [[release notes|release-notes#43]] before installing/upgrading.
+
+### First compute node USB image
+
+- USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-hn-4.4.img.gz (4.2G)
+- Image info and checksum: https://download.danube.cloud/esdc/usb/stable/esdc-ce-hn-4.4.notes
+
+### Compute node USB image
+
+- USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-4.4.img.gz (1.3G)
+- Image info and checksum: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-4.4.notes
+
 
 
 ## 4.3
