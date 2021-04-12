@@ -9,6 +9,10 @@
 - Include image conversion script directly to image server (janci) - related to #140
 - Snapshots and checkpoints...
 
+## GUI improvements
+- Replication modal: remove source node from list, remove nodes that don't support bhyve
+- Infra wiki (tab on `Servers` list?)
+
 ## Big issues
 
 - ~~libcloud (janci)~~
