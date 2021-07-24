@@ -1,14 +1,15 @@
 # Download Danube Cloud Community Edition
 
-After downloading, the USB image must be properly [copied onto an empty USB flash drive](https://docs.danubecloud.org/user-guide/install/before.html#creating-a-bootable-usb-flash-drive) and can be [installed](https://docs.danubecloud.org/user-guide/install/compute-node.html) on a physical server with an Intel CPU with VT-x and EPT support.
+After downloading, the USB image must be properly [copied onto an empty USB flash drive](https://docs.danube.cloud/user-guide/install/before.html#creating-a-bootable-usb-flash-drive) and can be [installed](https://docs.danube.cloud/user-guide/install/compute-node.html) on a physical server with an Intel CPU with VT-x and EPT support.
 
-Please do read the user guide before using Danube Cloud: https://docs.danubecloud.org/
+Please do read the user guide before using Danube Cloud: https://docs.danube.cloud/
 
 ---- 
 
 # Versions
 
-* [4.4](#44)
+* [4.5](#45)
+* ~~[4.4](#44)~~
 * ~~[4.3](#43)~~
 * ~~[4.2](#42)~~
 * ~~[4.1](#41)~~
@@ -36,6 +37,21 @@ Please do read the user guide before using Danube Cloud: https://docs.danubeclou
 https://download.danube.cloud/esdc/usb/stable/<br>
 http://download.coredc.ru/esdc/usb/stable/<br>
 https://download.anani.be/esdc/usb/stable/
+
+## 4.5
+
+> **NOTE**: Please read the [[release notes|release-notes#45]] before installing/upgrading.
+
+### First compute node USB image
+
+- USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-hn-4.5.img.gz (4.2G)
+- Image info and checksum: https://download.danube.cloud/esdc/usb/stable/esdc-ce-hn-4.5.notes
+
+### Compute node USB image
+
+- USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-4.5.img.gz (1.3G)
+- Image info and checksum: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-4.5.notes
+
 
 ## 4.4
 
