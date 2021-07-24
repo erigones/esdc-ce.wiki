@@ -1,11 +1,27 @@
 # [4.x](Download#44)
-- Last release: 2020-11-16
+- Last release: 2021-07-24
 - Codename: **Bratislava**
 
 ### Changelogs
-- [esdc-ce - 4.4 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#44)
-- [USB image 4.4 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#44)
-- [USB VM appliances](https://github.com/erigones/esdc-factory/blob/master/docs/appliances.rst)
+- [esdc-ce - 4.5 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#45)
+- [USB image 4.5 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#45)
+
+# [4.5](Download#45)
+- Platform: **20210711T112647Z** (upstream/release-20210701)
+- Release: 2021-07-24
+
+This release has received backported bhyve support from upcoming major version `v5.0` plus other interesting new features. 
+
+Release highlights:
+* **BHYVE support**
+* Live BHYVE disk resize without VM reboot
+* Restore snapshot into other VM - very handy way how to convert KVM into BHYVE
+* Support for zone transfers to external DNS slaves
+
+> **Quick upgrade steps**: create a snapshot of admin VMs (recommended), upgrade of management server, upgrade of nodes software, upgrade the node SmartOS platform. See also **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
+
+If you're upgrading from `v4.0` and older, you need to upgrade platform on the first compute node and reboot before main upgrade:
+* On the node that hosts `dns01` appliance run ``esdc-git-update v4.4 && esdc-platform-upgrade v4.5 && init 6``
 
 # [4.4](Download#44)
 - Platform: **20201111T142959Z** (upstream/release-20201105)
@@ -24,8 +40,6 @@ Release highlights:
 * Bugfix for platform ``kvm-clock`` clocksource
 * Redesign of embedded PowerDNS infrastructure, recursion is enabled only for networks defined in Danube Cloud.
 * Changed default value of ``MON_ZABBIX_TEMPLATES_VM_RESTRICT``: now it is allowed by default to apply any Zabbix monitoring template to a VM from Danube Cloud GUI/API.
-
-> **Quick upgrade steps**: create a snapshot of admin VMs (recommended), upgrade of management server, upgrade of nodes software, upgrade the node SmartOS platform. See also **[Upgrading Guide](https://docs.danubecloud.org/user-guide/maintenance/update.html)**.
 
 # [4.2](Download#42)
 - Platform: **20191019T085327Z** (upstream/release-20191010)
