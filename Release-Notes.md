@@ -3,8 +3,8 @@
 - Codename: **Bratislava**
 
 ### Changelogs
-- [esdc-ce - 4.5 changes of Danube Cloud Management](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#45)
-- [USB image 4.5 changes](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#45)
+- [4.5 Main Danube Cloud changelog](https://github.com/erigones/esdc-ce/blob/master/doc/changelog.rst#45)
+- [4.5 Platform changelog](https://github.com/erigones/esdc-factory/blob/master/docs/usb-image.rst#45)
 
 # [4.5](Download#45)
 - Platform: **20210711T112647Z** (upstream/release-20210701)
