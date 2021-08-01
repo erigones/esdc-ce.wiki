@@ -36,7 +36,6 @@ Please do read the user guide before using Danube Cloud: https://docs.danube.clo
 **Download mirrors:**<br>
 https://download.danube.cloud/esdc/usb/stable/<br>
 http://download.coredc.ru/esdc/usb/stable/<br>
-https://download.anani.be/esdc/usb/stable/
 
 ## 4.5
 
