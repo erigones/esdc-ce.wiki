@@ -10,7 +10,7 @@ DON'T PANIC :) you don't need to assemble the components by yourself, unless you
 To set up a Danube Cloud compute node you will need the following items:
 
 1. One free range physical server connected to a network (NTP, DNS)
-2. USB drive with at least 4GB capacity
+2. USB drive with at least 6GB capacity
 3. First Compute Node image
 4. Configuration information for your new Compute node (see list below)
 
