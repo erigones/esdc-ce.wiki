@@ -80,5 +80,5 @@ You will be greeted with a GRUB boot menu. Select the first option. Next you wil
 
 At the end of the installation, information about your current Danube Cloud configuration will be displayed.
 The important information, that you need to save for future use, is the monitoring username/password.  
-Navigate your web browser to the management IP address that you entered during installation and start [using Danube Cloud](https://docs.danubecloud.org/user-guide/install/first_steps.html).
+Navigate your web browser to the management IP address that you entered during installation and start [using Danube Cloud](https://docs.danubecloud.org/user-guide/install/first-steps.html).
 
