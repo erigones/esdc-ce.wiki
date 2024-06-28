@@ -8,7 +8,8 @@ Please do read the user guide before using Danube Cloud: https://docs.danube.clo
 
 # Versions
 
-* [4.5](#45)
+* [4.6](#46) (CN)
+* [4.5](#45) (FCN)
 * ~~[4.4](#44)~~
 * ~~[4.3](#43)~~
 * ~~[4.2](#42)~~
@@ -37,15 +38,24 @@ Please do read the user guide before using Danube Cloud: https://docs.danube.clo
 https://download.danube.cloud/esdc/usb/stable/<br>
 http://download.coredc.ru/esdc/usb/stable/<br>
 
-## 4.5
-
-> **NOTE**: Please read the [[release notes|release-notes#45]] before installing/upgrading.
+## 4.6
 
 > **NOTE**: New platform release available.
 
 > Disk install uplatform upgrades: `esdc-platform-upgrade 20240627T213014Z`
 
 > USB install upgrades: `/opt/erigones/bin/eslib/usb-platform-upgrade.sh -u https://download.danube.cloud/esdc/factory/platform/platform-20240627T213014Z.tgz`
+
+### Compute node USB image
+
+- USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-4.6.img.gz (1.3G)
+- Image info and checksum: https://download.danube.cloud/esdc/usb/stable/esdc-ce-cn-4.6.notes
+
+> **NOTE**: For 1st compute node install, use [image v4.5](#45).
+
+## 4.5
+
+> **NOTE**: Please read the [[release notes|release-notes#45]] before installing/upgrading.
 
 ### First compute node USB image
 
