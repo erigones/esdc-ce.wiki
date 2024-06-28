@@ -41,6 +41,12 @@ http://download.coredc.ru/esdc/usb/stable/<br>
 
 > **NOTE**: Please read the [[release notes|release-notes#45]] before installing/upgrading.
 
+> **NOTE**: New platform release available.
+
+> Disk install uplatform upgrades: `esdc-platform-upgrade 20240627T213014Z`
+
+> USB install upgrades: `/opt/erigones/bin/eslib/usb-platform-upgrade.sh -u https://download.danube.cloud/esdc/factory/platform/platform-20240627T213014Z.tgz`
+
 ### First compute node USB image
 
 - USB Image: https://download.danube.cloud/esdc/usb/stable/esdc-ce-hn-4.5.img.gz (4.2G)
